@@ -1,5 +1,7 @@
 # Strategy Research Factory
 
+> **This is a public copy of my private repo, taken on 29 December 2026.** I left out the old commit history, the market data and the saved runs.
+
 If you test thousands of trading rules, some will look great by luck. I wanted to see how much of a good backtest is luck, so I built a pipeline that makes thousands of simple ETF rules and then tries to prove them wrong.
 
 **None of the 9,256 rules passed.**
@@ -50,4 +52,4 @@ Market data and saved runs are not included, so the few tests that need them are
 - The overfitting correction was done per run, not across all three.
 - Paper trading only. Nothing here is investment advice.
 
-This is a clean copy of my private repo, so it has one commit instead of the full history. I built it with AI coding agents.
+I built this with AI coding agents.
