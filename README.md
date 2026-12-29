@@ -41,7 +41,7 @@ uv sync --locked
 uv run python -m unittest
 ```
 
-Market data and saved runs are not included, so the few tests that need them are skipped. The full study list and commands are in [docs/reference.md](docs/reference.md).
+Market data and saved runs are not included, so the few tests that need them are skipped. The full study list and commands are in [docs/reference.md](docs/reference.md). Links there into `runs/` point to saved reports that I kept private.
 
 ## Limits
 
