@@ -1,0 +1,148 @@
+{
+  "id": "recent-first",
+  "agent": "Codex example updated 2026-09-14 with research context; original 2026-09-11 universe/strategy choices retained for workflow reproduction, not a fresh investment nomination",
+  "rationale": "Prioritize the requested Nasdaq-specific hypotheses. Exercise the available-data pipeline with three unchanged ETF templates, not a new profitability search. Use the three equity-index ETFs as the pool because their discovery dollar volume exceeds the two cross-asset ETFs; daily selection still uses lagged liquidity. Existing performance has been seen by the researcher, so this replay is explicitly ineligible for independent validation. User authorized 2025 development with 2026 reserved. Repeat these frozen baselines and the same pool, newest year first, with no parameter change; prior results remain visible.",
+  "universe_decisions": {
+    "liquid_etfs": {
+      "decision": "selected",
+      "reason": "All five clear the discovery capacity filter. Choose SPY/QQQ/IWM as the economically comparable stock-index pool for a workflow replay; preserve TLT/GLD in the packet and common quality calendar. Packet medians: SPY $14.80bn, QQQ $4.25bn, IWM $2.21bn; no spread observation supplied."
+    },
+    "nasdaq_futures": {
+      "decision": "selected",
+      "reason": "User's instrument-specific example. CME contract specifications and authenticated Databento metadata support feasibility of obtaining the required history; data are not downloaded and the stock engine must not simulate futures."
+    },
+    "sp500_futures": {
+      "decision": "rejected",
+      "reason": "Keep this experiment bounded around Nasdaq. ES/MES could be a separately registered diagnostic comparison; do not require cross-market profitability."
+    },
+    "stock_events": {
+      "decision": "rejected",
+      "reason": "No point-in-time security master or verified historical announcement-time dataset in the current inventory. A present-day list of winners would create survivorship bias."
+    }
+  },
+  "strategies": [
+    {
+      "id": "etf-opening",
+      "universe": "liquid_etfs",
+      "family": "opening_range",
+      "symbols": [
+        "SPY",
+        "QQQ",
+        "IWM"
+      ],
+      "parameters": [
+        30
+      ],
+      "mechanism": "Opening order imbalance may persist beyond the initial range.",
+      "rules": "Reuse engine.signals opening_range, 30-minute range, completed five-minute decisions, persistent direction until opposite breakout, frozen catalogue execution/exit. Daily pool ranking uses the policy's previous five complete sessions.",
+      "failure_conditions": "False breakouts, noisy opens, movement below costs.",
+      "evidence": "Existing frozen CATALOGUE.md and engine.py; discovery.json measured prior volume. Previously tested baseline, not new evidence.",
+      "research_context": {
+        "references": ["etf-catalogue", "etf-context", "etf-recent-replay"],
+        "why_next": "Workflow reproduction only. Catalogue/control results failed advancement, and the positive 2025 base result failed stress. Reuse the exact rule to exercise registration and execution; this adds no independent economic evidence."
+      }
+    },
+    {
+      "id": "etf-trend",
+      "universe": "liquid_etfs",
+      "family": "trend",
+      "symbols": [
+        "SPY",
+        "QQQ",
+        "IWM"
+      ],
+      "parameters": [
+        12
+      ],
+      "mechanism": "Short intraday price persistence from gradual order execution.",
+      "rules": "Reuse engine.signals trend: sign of completed five-minute close minus the mean of the last 12 closes; this is the existing state rule, NOT the Nasdaq crossing rule. Frozen costs, session exits and causal liquidity selector.",
+      "failure_conditions": "Whipsaw, reversals, turnover overwhelms signal.",
+      "evidence": "Existing CATALOGUE.md and engine.py; discovery.json. Unchanged baseline.",
+      "research_context": {
+        "references": ["etf-catalogue", "etf-context", "etf-recent-replay"],
+        "why_next": "Workflow reproduction only. Earlier positive before-cost contributions did not cover costs and the 2025 replay lost heavily. Reusing trend 12 tests the workflow; no new mechanism or profitability claim is proposed."
+      }
+    },
+    {
+      "id": "etf-vwap",
+      "universe": "liquid_etfs",
+      "family": "vwap_reversion",
+      "symbols": [
+        "SPY",
+        "QQQ",
+        "IWM"
+      ],
+      "parameters": [
+        0.0015
+      ],
+      "mechanism": "Transient price pressure may reverse toward accumulated session VWAP.",
+      "rules": "Reuse engine.signals vwap_reversion: fade completed close deviations above 15 bps from cumulative volume-weighted session VWAP; flat inside threshold; frozen costs/exits and daily causal pool selection.",
+      "failure_conditions": "Information-driven repricing, persistent trends and frequent expensive rebalancing.",
+      "evidence": "Existing VWAP 15 bps baseline preserved; no optimization of earlier losses.",
+      "research_context": {
+        "references": ["etf-catalogue", "etf-context", "etf-recent-replay"],
+        "why_next": "Workflow reproduction only. VWAP contributions were overwhelmed by costs in the catalogues and the recent replay also lost. Exercise the unchanged execution path without treating repetition as fresh evidence."
+      }
+    },
+    {
+      "id": "mnq-ma-cross",
+      "universe": "nasdaq_futures",
+      "family": "mnq_ma_cross",
+      "symbols": [
+        "MNQ"
+      ],
+      "parameters": [
+        6,
+        12
+      ],
+      "mechanism": "Nasdaq morning order imbalance can persist across a moving-average crossing.",
+      "rules": "Exact rules, risk, sessions, timing, costs and sample are frozen in NASDAQ_EXPERIMENT.md, MA-cross continuation section.",
+      "failure_conditions": "Sideways whipsaw, gaps and costs larger than exploitable movement.",
+      "evidence": "https://www.reddit.com/r/algotrading/comments/1wd4gq8/comment/p9353ki/ is a hypothesis lead only; CME specifications and local data-access metadata.",
+      "research_context": {
+        "references": ["mnq-designs", "etf-catalogue", "etf-recent-replay"],
+        "why_next": "Retain this untested design while resolving contract history and futures accounting. The exact MA crossing rule and MNQ exposure differ from the losing ETF state rule, but that is not evidence of profit. It remains blocked, with no purchase or futures simulation authorized by this example."
+      }
+    },
+    {
+      "id": "mnq-opening",
+      "universe": "nasdaq_futures",
+      "family": "mnq_opening",
+      "symbols": [
+        "MNQ"
+      ],
+      "parameters": [
+        0,
+        0.1
+      ],
+      "mechanism": "Cash-market opening price discovery continues beyond the first 15-minute range.",
+      "rules": "NASDAQ_EXPERIMENT.md opening-range continuation; parameter is frozen ATR buffer, not another session/stop grid.",
+      "failure_conditions": "Exhaustion after boundary breakout, macro reversals and wide opening range.",
+      "evidence": "Mechanism-based hypothesis, not a claimed empirical finding. CME instrument specifications establish contract mechanics only.",
+      "research_context": {
+        "references": ["mnq-designs", "etf-catalogue", "etf-recent-replay"],
+        "why_next": "Retain the frozen MNQ breakout design pending data and simulator support. ETF breakout failures are relevant cautions but do not constitute a test of this contract-specific rule. The next unresolved step is feasibility, not another ETF parameter search."
+      }
+    },
+    {
+      "id": "mnq-failed-breakout",
+      "universe": "nasdaq_futures",
+      "family": "mnq_failed_breakout",
+      "symbols": [
+        "MNQ"
+      ],
+      "parameters": [
+        0,
+        0.1
+      ],
+      "mechanism": "Failed opening price discovery and temporary liquidity demand can reverse.",
+      "rules": "NASDAQ_EXPERIMENT.md failed opening-range reversal; parameter is required penetration in frozen ATR units.",
+      "failure_conditions": "Persistent informed trend, repeated range-boundary noise and adverse selection.",
+      "evidence": "Mechanism-based opposing hypothesis; no futures backtest results inspected.",
+      "research_context": {
+        "references": ["mnq-designs", "etf-catalogue", "etf-context"],
+        "why_next": "Retain the untested MNQ reversal design pending contract data and futures accounting. The ETF failed-breakout results were parameter-sensitive and fragile; that does not settle this distinct specification. Resolve the explicit blockers before any registered futures pilot."
+      }
+    }
+  ]
+}

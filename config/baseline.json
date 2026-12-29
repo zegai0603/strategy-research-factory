@@ -1,0 +1,26 @@
+{
+  "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"],
+  "initial_cash": 100000,
+  "gross_limit": 0.95,
+  "per_symbol_limit": 0.2,
+  "bar_minutes": 5,
+  "commission_per_share": 0.0035,
+  "minimum_commission": 0.35,
+  "service_tax_rate": 0.09,
+  "execution_bps_per_side": 2.0,
+  "other_fees_per_share": 0.001,
+  "annual_short_borrow_rate": 0.03,
+  "short_borrow_convention": "one_day_per_short_cover",
+  "development_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "holdout_end": "2026-08-31",
+  "train_years": 3,
+  "evaluation_years": 1,
+  "max_drawdown_gate": 0.15,
+  "families": {
+    "opening_range": [15, 30, 60],
+    "trend": [3, 6, 12],
+    "vwap_reversion": [0.0015, 0.003, 0.006],
+    "relative_value": [0.0015, 0.003, 0.006]
+  }
+}

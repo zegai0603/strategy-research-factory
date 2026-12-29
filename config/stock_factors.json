@@ -1,0 +1,64 @@
+{
+  "name": "slow price factors on point-in-time S&P 500 members",
+  "registered": "2026-10-19",
+  "membership": {
+    "path": "data/sp500-membership/history-20261019.csv",
+    "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  },
+  "data": {
+    "total_return": "data/sp500-daily-2015-2025-all",
+    "price": "data/sp500-daily-2015-2025-split",
+    "benchmark": "data/daily-2016-2025"
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": ["2017-01-03", "2022-12-30"],
+    "validation": ["2023-01-03", "2025-12-31"]
+  },
+  "holdout": {"window": ["2026-01-01", "2026-09-30"], "status": "reserved, not downloaded"},
+  "eligibility": {"history": 252, "max_missing_share": 0.05, "min_eligible": 200},
+  "factors": {
+    "momentum": {"lookback": 252, "skip": 21},
+    "low_volatility": {"lookback": 252}
+  },
+  "selection": {
+    "count": 50,
+    "schedule": "rank at each month-end close, trade at the next open, no trades in between"
+  },
+  "variants": {
+    "momentum-long": {"score": "momentum", "long_short": false, "side_weight": 1.0},
+    "lowvol-long": {"score": "low_volatility", "long_short": false, "side_weight": 1.0},
+    "momentum-lowvol-long": {"score": "combined", "long_short": false, "side_weight": 1.0},
+    "momentum-long-short": {"score": "momentum", "long_short": true, "side_weight": 0.5}
+  },
+  "benchmark": "equal weight of every eligible member, same schedule, account and costs",
+  "controls": {"seeds": 20, "rule": "random stocks from the same eligible set at each month end"},
+  "pass": {
+    "long_only": {
+      "min_validation_stress_active_ir": 0.3,
+      "validation_stress_beats_benchmark": true,
+      "development_base_active_ir_positive": true,
+      "gross_active_sharpe_beats_every_control": true
+    },
+    "long_short": {
+      "min_validation_stress_sharpe": 0.5,
+      "validation_stress_net_pnl_positive": true,
+      "development_base_sharpe_positive": true,
+      "max_abs_spy_correlation": 0.3,
+      "gross_sharpe_beats_every_control": true
+    }
+  },
+  "costs": {
+    "slippage_bps": {"base": 2.0, "stress": 5.0},
+    "commission_per_share": 0.0035,
+    "minimum_commission": 0.35,
+    "service_tax_rate": 0.09,
+    "other_fees_per_share": 0.001
+  },
+  "portfolio": {
+    "initial_equity": 100000,
+    "min_trade_notional": 100,
+    "borrow_rate": 0.005,
+    "max_gross": 2.0
+  }
+}

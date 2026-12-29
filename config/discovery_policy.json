@@ -1,0 +1,118 @@
+{
+  "study": "recent-first-development-2025",
+  "purpose": "2025 first development screen, then older fixed robustness windows; no automatic deployment",
+  "discovery": {
+    "folder": "data/catalogue-20260910/2019-10",
+    "start": "2019-10-01",
+    "end": "2019-10-31"
+  },
+  "evaluation": [
+    {
+      "folder": "data/recent-2025",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    {
+      "folder": "data/volume-extension/2024-04",
+      "start": "2024-04-01",
+      "end": "2024-04-30"
+    },
+    {
+      "folder": "data/volume-extension/2024-05",
+      "start": "2024-05-01",
+      "end": "2024-05-31"
+    },
+    {
+      "folder": "data/volume-extension/2024-06",
+      "start": "2024-06-01",
+      "end": "2024-06-30"
+    },
+    {
+      "folder": "data/catalogue-20260910/2023-11",
+      "start": "2023-11-01",
+      "end": "2023-11-30"
+    },
+    {
+      "folder": "data/catalogue-20260910/2022-06",
+      "start": "2022-06-01",
+      "end": "2022-06-30"
+    },
+    {
+      "folder": "data/catalogue-20260910/2020-03",
+      "start": "2020-03-01",
+      "end": "2020-03-31"
+    }
+  ],
+  "pilot": {
+    "folder": "data/sample",
+    "start": "2024-01-02",
+    "end": "2024-01-05"
+  },
+  "universes": {
+    "liquid_etfs": {
+      "asset_class": "equity",
+      "symbols": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT",
+        "GLD"
+      ],
+      "status": "available",
+      "requirements": "Existing SIP snapshots; quotes and historical borrow availability remain incomplete"
+    },
+    "nasdaq_futures": {
+      "asset_class": "futures",
+      "symbols": [
+        "NQ",
+        "MNQ"
+      ],
+      "status": "blocked",
+      "requirements": "NQ/MNQ contract-level history, definitions and futures simulator; see NASDAQ_EXPERIMENT.md"
+    },
+    "sp500_futures": {
+      "asset_class": "futures",
+      "symbols": [
+        "ES",
+        "MES"
+      ],
+      "status": "blocked",
+      "requirements": "Contract-level history, definitions and futures simulator; independent experiment required"
+    },
+    "stock_events": {
+      "asset_class": "equity",
+      "symbols": [],
+      "status": "blocked",
+      "requirements": "Point-in-time listed/delisted security master, announcement timestamps, prior liquidity and intraday history; today's constituents are insufficient"
+    }
+  },
+  "templates": {
+    "opening_range": [
+      15,
+      30
+    ],
+    "trend": [
+      6,
+      12
+    ],
+    "vwap_reversion": [
+      0.0015,
+      0.003
+    ]
+  },
+  "max_universes": 3,
+  "max_strategies_per_universe": 3,
+  "max_variants_per_strategy": 2,
+  "total_variant_budget": 18,
+  "prior_comparison_floor": 171,
+  "selector": {
+    "lookback_sessions": 5,
+    "minimum_median_dollar_volume": 100000000,
+    "maximum_selected_symbols": 2
+  },
+  "min_discovery_sessions": 15,
+  "holdout_start": "2026-01-01",
+  "holdout_end": "2026-08-31",
+  "data_purchase_budget_usd": 0,
+  "replay_order": "newest_year_first"
+}

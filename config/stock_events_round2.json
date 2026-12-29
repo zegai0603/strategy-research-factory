@@ -1,0 +1,90 @@
+{
+  "name": "single-stock factory round 2: short-sale pressure, group capitulation, one learned ranker",
+  "registered": "2026-10-24",
+  "membership": {
+    "path": "data/sp500-membership/history-20261019.csv",
+    "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  },
+  "data": {
+    "bars": "data/sp500-daily-2015-2025-all",
+    "bars_sha256": "f2cbd46b228c26139674f3c30d0975eec349e6a9debe2565b48d2d254fb93bac",
+    "spy": "data/daily-2016-2025/SPY.parquet",
+    "groups": "config/stock_groups_2016_2020.json",
+    "groups_registration": "config/stock_groups.json",
+    "news": "data/alpaca-news-2015-2025",
+    "filings": "data/sec-filings-2015-2025",
+    "identity": "config/sec_identity.json",
+    "short_volume": "data/finra-short-2015-2025b"
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": ["2017-01-03", "2020-12-31"],
+    "development_learned": ["2018-01-02", "2020-12-31"],
+    "heldout": ["2021-01-04", "2025-12-31"],
+    "final_check": {"window": ["2026-01-01", "2026-09-30"], "status": "reserved, not downloaded"}
+  },
+  "decision": "at a session's close from bars through that close, news and filings counted up to 15:40 New York, and FINRA short-sale figures through the previous session (a day's file appears in the evening)",
+  "eligible": "member, has a bar, close above 5, and bars on at least 240 of the last 252 sessions (as stock_rsi2)",
+  "short_pressure": {
+    "ratio": "short-sale volume over total volume, summed over FINRA's FNSQ, FNYX, FORF and FNQC files, for the session",
+    "abnormal": "a_s = (ratio_s - mean of ratio over the 60 sessions before s) / their standard deviation, at least 50 of them",
+    "pressure": "p_t = mean of a over sessions t-5 to t-1, at least 4 of them",
+    "numbers": {"trade_at": 2.0, "dip_skip_at": 1.0},
+    "variants": {
+      "D1-short-pressure": "every eligible member with p_t >= 2 is shorted and every one with p_t <= -2 is bought at the close; largest |p| first",
+      "D2-quiet-dip-shorts": "stock_rsi2 exactly as round 1's plain rule, skipping candidates with p_t >= 1 (short sellers leaning on the dip); close fill"
+    },
+    "controls": {
+      "D1-short-pressure": "20 seeds: on each session, p is shuffled among the eligible members that have it, then the same rule",
+      "D2-quiet-dip-shorts": "20 seeds: on each session the same number of candidates is skipped at random (round 1's control)"
+    },
+    "comparator": {"D2-quiet-dip-shorts": "the plain stock_rsi2 rule, close fill; held-out extra gate as round 1's dip variants"}
+  },
+  "capitulation": {
+    "group_return": "m_t = mean session return of the group's active members, when at least 5 are active",
+    "z": "(m_t + m_t-1 + m_t-2) / (standard deviation of m over the 60 sessions ending at t-3, at least 50, times the square root of 3)",
+    "breadth": "share of active members with a negative sum of their last 3 session returns",
+    "event": "z <= -2.5 and breadth >= 0.8, and the group had no event in the previous 5 sessions",
+    "numbers": {"z": -2.5, "breadth": 0.8, "gap_sessions": 5, "laggards": 5},
+    "variants": {
+      "E1-capitulation-group": "on an event, every active member is bought at the close, the largest 3-session fall first",
+      "E2-capitulation-laggards": "on an event, the 5 active members whose 3-session return is furthest below the group mean are bought at the close"
+    },
+    "control": "20 seeds: for each group and calendar year, the same number of event sessions placed at random on sessions of that year when the group had at least 5 active members and a z value",
+    "long_only": "both variants are long-only books"
+  },
+  "learned": {
+    "variant": "M1-learned-ranker",
+    "target": "the member's return from close t to close t+5 less the mean of eligible members over the same span, as a cross-sectional rank in [0, 1]",
+    "features": ["r1", "r5", "r20", "r60", "momentum_120_ex_20", "gap", "range1", "range5", "vol20", "vol60", "dist200", "rsi2", "volume_z_prev", "log_dollar_volume_60", "beta120", "group_r1", "group_r5", "news2", "news20", "filings5", "results5", "pressure", "ratio_prev"],
+    "feature_definitions": "intraday_research/stock_events2.py learned_features; every feature is ranked across eligible members each session to [0, 1], missing as 0.5; volume and short-sale figures use the previous session only",
+    "numbers": {"every": 5, "per_side": 10, "horizon": 5},
+    "model": {"kind": "sklearn HistGradientBoostingRegressor", "learning_rate": 0.05, "max_iter": 300, "max_depth": 3, "min_samples_leaf": 1000, "l2_regularization": 1.0, "early_stopping": false, "random_state": 0},
+    "training": "refit before each calendar year on every 5th session from the first session with features, using only sessions whose 5-session target ends before that year; no tuning",
+    "portfolio": "each session, the 10 eligible members with the highest prediction are bought and the 10 with the lowest are shorted, largest distance from the median prediction first",
+    "control": "20 seeds: the same refits with the target shuffled among members within each training session, then the same portfolio",
+    "development_window": "2018-2020, because 2017 has too little earlier data to train on"
+  },
+  "positions": {"weight": 0.05, "max_positions": 20, "hold_sessions": 5, "reentry": "a stock already held is not entered again"},
+  "costs": {
+    "slippage_bps": {"gross": 0.0, "base": 2.0, "stress": 5.0, "harsh": 10.0},
+    "commission": 0.0,
+    "sell_fee_bps": 0.3,
+    "borrow": {"base": 0.005, "stress": 0.03, "harsh": 0.03},
+    "delay": "the same decisions filled at the next session's open with base slippage, reported for every variant"
+  },
+  "gates": {
+    "development": "gross mean daily return over the variant's development window above every one of its 20 controls; a variant that fails stops here",
+    "heldout": {
+      "scenario": "stress",
+      "sharpe_above_spy": 0.2,
+      "alpha_t_min": 2.0,
+      "alpha_t_method": "daily OLS on SPY total returns, Newey-West standard errors with 5 lags",
+      "alpha_positive_each_half": "2021-01-04 to 2023-06-30 and 2023-07-01 to 2025-12-31",
+      "dip_beats_plain_t_min": 2.0,
+      "dip_beats_plain_method": "Newey-West (5 lags) t statistic of the mean daily return difference, variant minus plain rule, stress costs"
+    },
+    "multiple_tests": "5 variants in this round and 7 in round 1; the held-out run reports how many were run and how many pass"
+  },
+  "data_rules": "short-sale variants and M1 run only after the short-volume coverage report in docs/protocols/stock-events-round2.md is published; a year whose share of member-days with a FINRA figure falls below half of its 2021-2025 median is left out of the statistics of every variant that uses it, as are news and filing years under round 1's rule"
+}

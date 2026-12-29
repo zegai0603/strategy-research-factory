@@ -1,0 +1,72 @@
+{
+  "name": "noise-band cost amendment: per-symbol friction measured from historical quotes before the held-out run",
+  "registered": "2026-10-26",
+  "amends": "config/noise_band.json costs.friction_bps_per_side only",
+  "why": "the registered 2 bp (base) and 4 bp (stress) friction were general assumptions from the earlier intraday pilot; development then showed break-even friction of about 0.8 bp a side for SPY and 1.9 bp for QQQ, and quoted half-spreads near 0.1-0.3 bp in the few quotes held. This rule was fixed and committed before any quote was downloaded, but after development results were seen",
+  "fills": "every order the rule places in development (2016-02-01 to 2024-05-31) for N1 (SPY) and N2 (QQQ) on the base-scenario equity path: fill time (the open of the bar starting at the check), side and shares; final-minute closes are included and a reversal is one order for the difference",
+  "quotes": {
+    "source": "Alpaca historical SIP quotes (/v2/stocks/quotes, feed sip), read-only",
+    "window_seconds": [
+      -5,
+      5
+    ],
+    "pick": "the last valid quote at or before the fill time; if none in the window, the first valid one after",
+    "valid": "bid and ask prices and sizes above zero and ask above bid (crossed or locked quotes are dropped and the next valid one is used)",
+    "nbbo": "before measuring, check Alpaca's documentation and the data for whether the records are the consolidated NBBO; if they are not, rebuild the NBBO from the per-exchange records in the window (best bid and ask over each exchange's latest quote) and record which was used",
+    "nbbo_used": "records as delivered: Alpaca's SIP quotes are NBBO updates showing one exchange per side (Alpaca staff, forum); in sample windows the bid moved more than one cent between consecutive records in under 0.2% of records, which per-exchange quotes interleaved would not show; crossed and locked records are dropped",
+    "last_date": "2024-05-31"
+  },
+  "fill_price": "a buy of q shares fills the touch size at the ask and each further block of the same size one more cent higher; a sell is the mirror image at the bid; sizes are in round lots (100 shares) before Alpaca's November 2025 change",
+  "cost": "buy: (average fill price - mid) / mid; sell: (mid - average fill price) / mid; in bp of notional",
+  "measured": {
+    "result": "runs/noise-band/costs.json",
+    "code": "intraday_research/noise_band_quotes.py",
+    "SPY": {
+      "fills": 3692,
+      "covered": 3691,
+      "share_missing": 0.0003,
+      "cost_bp_weighted_mean": 0.2595602069331624,
+      "cost_bp_median": 0.195072469422213,
+      "cost_bp_p90": 0.37741029765985923,
+      "share_past_touch": 0.22432945001354646,
+      "half_spread_bp_median": 0.17962028272216163
+    },
+    "QQQ": {
+      "fills": 3583,
+      "covered": 3581,
+      "share_missing": 0.0006,
+      "cost_bp_weighted_mean": 0.510561076760099,
+      "cost_bp_median": 0.34956479183384853,
+      "cost_bp_p90": 0.7913411628898251,
+      "share_past_touch": 0.4174811505166155,
+      "half_spread_bp_median": 0.28152360575488655
+    },
+    "rule": "per symbol, the notional-weighted mean cost over all measured fills; the median, 90th percentile, share of fills past the touch, and results by year and by check time are reported"
+  },
+  "coverage_stop": "if more than 5% of fills have no valid quote in the window, stop and report; the window is not widened",
+  "friction_bps_per_side": {
+    "rule": "base = measured cost, stress = 2 x measured, harsh = 3 x measured; delay uses base",
+    "SPY": {
+      "base": 0.2596,
+      "stress": 0.5192,
+      "harsh": 0.7788
+    },
+    "QQQ": {
+      "base": 0.5106,
+      "stress": 1.0212,
+      "harsh": 1.5318
+    }
+  },
+  "unchanged": "commission, other fees and borrow and their scenario multiples; the rule, sizing, periods, controls and gates (stress Sharpe at least SPY's + 0.2, alpha t at least 2, alpha positive in each half, June 2024 to December 2025)",
+  "heldout_guard": "runs/noise-band/development-fixed.json, where both variants pass after the control-sizing fix (commit 47416eb)",
+  "applies_to": "the held-out run only; development stays reproducible with the registered friction",
+  "data": {
+    "quotes": "data/noise-band-quotes-2016-2024",
+    "hashes": {
+      "quotes_manifest": "data/noise-band-quotes-2016-2024/manifest.json"
+    },
+    "sha256": {
+      "quotes_manifest": "afa590d0ecff0ec7c0bdbe3aef4b4c1c3f9f8d16554a731886326dd73b7ac48d"
+    }
+  }
+}

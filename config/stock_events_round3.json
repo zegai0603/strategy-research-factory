@@ -1,0 +1,179 @@
+{
+  "name": "single-stock factory round 3: 8-K filing events held for weeks",
+  "registered": "2026-10-25",
+  "membership": {
+    "path": "data/sp500-membership/history-20261019.csv",
+    "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  },
+  "data": {
+    "bars": "data/sp500-daily-2015-2025-all",
+    "bars_sha256": "f2cbd46b228c26139674f3c30d0975eec349e6a9debe2565b48d2d254fb93bac",
+    "spy": "data/daily-2016-2025/SPY.parquet",
+    "groups": "config/stock_groups_2016_2020.json",
+    "groups_registration": "config/stock_groups.json",
+    "news": "data/alpaca-news-2015-2025",
+    "filings": "data/sec-filings-2015-2025",
+    "identity": "config/sec_identity.json"
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": [
+      "2017-01-03",
+      "2020-12-31"
+    ],
+    "heldout": [
+      "2021-01-04",
+      "2025-12-31"
+    ],
+    "final_check": {
+      "window": [
+        "2026-01-01",
+        "2026-09-30"
+      ],
+      "status": "reserved, not downloaded"
+    }
+  },
+  "decision": "at a session's close from bars through that close; an 8-K counts for the first session whose 15:40 New York decision time is after EDGAR's acceptance time",
+  "eligible": "member, has a bar, close above 5, and bars on at least 240 of the last 252 sessions (as stock_rsi2)",
+  "filings": "form 8-K only (8-K/A amendments are left out); each CIK only within its identity mapping's sessions and only on sessions when the ticker is a member; one entry per ticker and session",
+  "unscheduled_items": [
+    "1.01",
+    "1.02",
+    "2.01",
+    "2.03",
+    "2.04",
+    "2.05",
+    "2.06",
+    "3.01",
+    "3.02",
+    "3.03",
+    "4.01",
+    "4.02",
+    "5.01",
+    "5.02",
+    "5.04",
+    "5.05",
+    "8.01"
+  ],
+  "unscheduled_note": "material events a company does not schedule: agreements, acquisitions and disposals, financing, impairments and restructuring, listing, securities and auditor changes, restatements, control and officer changes, and other events (8.01). Left out: results (2.02), shareholder votes (5.07), Regulation FD material (7.01), bylaw changes (5.03) and exhibits (9.01)",
+  "reaction": {
+    "definition": "z_s = (r_s - beta_s * spy_s) / standard deviation of the residuals over the 60 sessions before s (at least 50); beta_s from the 120 sessions before s (at least 100); r is the member ticker's close-to-close return",
+    "session": "the session the filing counts for, so a filing accepted after one close is measured over the next session"
+  },
+  "variants": {
+    "H1-unscheduled-drift": {
+      "rule": {
+        "any": [
+          "1.01",
+          "1.02",
+          "2.01",
+          "2.03",
+          "2.04",
+          "2.05",
+          "2.06",
+          "3.01",
+          "3.02",
+          "3.03",
+          "4.01",
+          "4.02",
+          "5.01",
+          "5.02",
+          "5.04",
+          "5.05",
+          "8.01"
+        ],
+        "exclude": [
+          "2.02"
+        ],
+        "z": 2.0
+      },
+      "hold_sessions": 20,
+      "text": "an unscheduled 8-K without results, whose reaction is at least 2 in absolute value: bought if the reaction is positive, shorted if negative, at the close; largest |z| first"
+    },
+    "H2-earnings-drift": {
+      "rule": {
+        "any": [
+          "2.02"
+        ],
+        "z": 2.0
+      },
+      "hold_sessions": 40,
+      "text": "a results 8-K (2.02) whose reaction is at least 2 in absolute value, in its direction; the known post-earnings drift, as a baseline"
+    },
+    "H3-weekend-drift": {
+      "rule": {
+        "any": [
+          "1.01",
+          "1.02",
+          "2.01",
+          "2.03",
+          "2.04",
+          "2.05",
+          "2.06",
+          "3.01",
+          "3.02",
+          "3.03",
+          "4.01",
+          "4.02",
+          "5.01",
+          "5.02",
+          "5.04",
+          "5.05",
+          "8.01"
+        ],
+        "exclude": [
+          "2.02"
+        ],
+        "z": 1.0,
+        "weekend": true
+      },
+      "hold_sessions": 20,
+      "text": "an unscheduled 8-K accepted after the close of a session followed by two or more days without one (Friday evenings, weekends, before holidays) and before the next open, whose reaction is at least 1, in its direction"
+    },
+    "H4-equity-issue-shorts": {
+      "rule": {
+        "any": [
+          "3.02"
+        ],
+        "side": -1
+      },
+      "hold_sessions": 60,
+      "text": "an 8-K reporting unregistered sales of equity (3.02) is shorted at the close of the session it counts for"
+    }
+  },
+  "control": "20 seeds: each entry is moved to a random session of the same calendar year when the same ticker is eligible, with the same side and score, then the same account",
+  "positions": {
+    "weight": 0.05,
+    "max_positions": 20,
+    "hold_sessions": "per variant",
+    "reentry": "a stock already held is not entered again"
+  },
+  "costs": {
+    "slippage_bps": {
+      "gross": 0.0,
+      "base": 2.0,
+      "stress": 5.0,
+      "harsh": 10.0
+    },
+    "commission": 0.0,
+    "sell_fee_bps": 0.3,
+    "borrow": {
+      "base": 0.005,
+      "stress": 0.03,
+      "harsh": 0.03
+    },
+    "delay": "the same decisions filled at the next session's open with base slippage, reported for every variant"
+  },
+  "gates": {
+    "development": "gross mean daily return over the variant's development window above every one of its 20 controls; a variant that fails stops here",
+    "heldout": {
+      "scenario": "stress",
+      "sharpe_above_spy": 0.2,
+      "alpha_t_min": 2.0,
+      "alpha_t_method": "daily OLS on SPY total returns, Newey-West standard errors with 5 lags",
+      "alpha_positive_each_half": "2021-01-04 to 2023-06-30 and 2023-07-01 to 2025-12-31"
+    },
+    "multiple_tests": "4 variants in this round, 5 in round 2 and 7 in round 1; the held-out run reports how many were run and how many pass"
+  },
+  "data_rules": "a year whose share of member-days with an 8-K falls below half of its 2021-2025 median is left out of every variant's statistics (round 1's rule); the 8-K profile of 25 October 2026 counted filings by item and year and computed no returns"
+}

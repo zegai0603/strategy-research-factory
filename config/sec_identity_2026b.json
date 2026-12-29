@@ -1,0 +1,8501 @@
+{
+  "built": "2026-10-24T16:43:53.508412+00:00",
+  "draft": "2026-10-24T16:21:58.628591+00:00",
+  "hand_sha256": "e88848d373f831f7243a0bfd7b5095d7eb3795fa8022098325f61756c8438780",
+  "mappings": [
+    {
+      "ticker": "A",
+      "cik": 1090872,
+      "name": "AGILENT TECHNOLOGIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AAL",
+      "cik": 6201,
+      "name": "American Airlines Group Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AAP",
+      "cik": 1158449,
+      "name": "ADVANCE AUTO PARTS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AAPL",
+      "cik": 320193,
+      "name": "Apple Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ABBV",
+      "cik": 1551152,
+      "name": "AbbVie Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ABC",
+      "cik": 1140859,
+      "name": "Cencora, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ABNB",
+      "cik": 1559720,
+      "name": "Airbnb, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ABT",
+      "cik": 1800,
+      "name": "ABBOTT LABORATORIES",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ACGL",
+      "cik": 947484,
+      "name": "ARCH CAPITAL GROUP LTD.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ACN",
+      "cik": 1467373,
+      "name": "Accenture plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ADBE",
+      "cik": 796343,
+      "name": "ADOBE INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ADI",
+      "cik": 6281,
+      "name": "ANALOG DEVICES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ADM",
+      "cik": 7084,
+      "name": "Archer-Daniels-Midland Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ADP",
+      "cik": 8670,
+      "name": "AUTOMATIC DATA PROCESSING INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ADSK",
+      "cik": 769397,
+      "name": "Autodesk, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AEE",
+      "cik": 1002910,
+      "name": "AMEREN CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AEP",
+      "cik": 4904,
+      "name": "AMERICAN ELECTRIC POWER CO INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AES",
+      "cik": 874761,
+      "name": "AES CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AFL",
+      "cik": 4977,
+      "name": "AFLAC INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AIG",
+      "cik": 5272,
+      "name": "AMERICAN INTERNATIONAL GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AIV",
+      "cik": 922864,
+      "name": "APARTMENT INVESTMENT & MANAGEMENT CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AIZ",
+      "cik": 1267238,
+      "name": "ASSURANT, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AJG",
+      "cik": 354190,
+      "name": "Arthur J. Gallagher & Co.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AKAM",
+      "cik": 1086222,
+      "name": "AKAMAI TECHNOLOGIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ALB",
+      "cik": 915913,
+      "name": "ALBEMARLE CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ALGN",
+      "cik": 1097149,
+      "name": "ALIGN TECHNOLOGY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ALK",
+      "cik": 766421,
+      "name": "ALASKA AIR GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ALL",
+      "cik": 899051,
+      "name": "ALLSTATE CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ALLE",
+      "cik": 1579241,
+      "name": "Allegion plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMAT",
+      "cik": 6951,
+      "name": "APPLIED MATERIALS INC /DE",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMCR",
+      "cik": 1748790,
+      "name": "Amcor plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMD",
+      "cik": 2488,
+      "name": "ADVANCED MICRO DEVICES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AME",
+      "cik": 1037868,
+      "name": "AMETEK INC/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMG",
+      "cik": 1004434,
+      "name": "AFFILIATED MANAGERS GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMGN",
+      "cik": 318154,
+      "name": "AMGEN INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMP",
+      "cik": 820027,
+      "name": "AMERIPRISE FINANCIAL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMT",
+      "cik": 1053507,
+      "name": "AMERICAN TOWER CORP /MA/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMTM",
+      "cik": 2011286,
+      "name": "Amentum Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AMZN",
+      "cik": 1018724,
+      "name": "AMAZON COM INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AN",
+      "cik": 350698,
+      "name": "AUTONATION, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ANET",
+      "cik": 1596532,
+      "name": "Arista Networks, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ANTM",
+      "cik": 1156039,
+      "name": "Elevance Health, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AON",
+      "cik": 315293,
+      "name": "Aon plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AOS",
+      "cik": 91142,
+      "name": "SMITH A O CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APD",
+      "cik": 2969,
+      "name": "Air Products & Chemicals, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APH",
+      "cik": 820313,
+      "name": "AMPHENOL CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APO",
+      "cik": 1858681,
+      "name": "Apollo Global Management, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APP",
+      "cik": 1751008,
+      "name": "AppLovin Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APTV",
+      "cik": 1521332,
+      "name": "Aptiv PLC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ARE",
+      "cik": 1035443,
+      "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ARES",
+      "cik": 1176948,
+      "name": "Ares Management Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ATO",
+      "cik": 731802,
+      "name": "ATMOS ENERGY CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AVY",
+      "cik": 8818,
+      "name": "Avery Dennison Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AWK",
+      "cik": 1410636,
+      "name": "American Water Works Company, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AXON",
+      "cik": 1069183,
+      "name": "AXON ENTERPRISE, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AXP",
+      "cik": 4962,
+      "name": "AMERICAN EXPRESS CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AYI",
+      "cik": 1144215,
+      "name": "ACUITY INC. (DE)",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AZO",
+      "cik": 866787,
+      "name": "AUTOZONE INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BA",
+      "cik": 12927,
+      "name": "BOEING CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BAC",
+      "cik": 70858,
+      "name": "BANK OF AMERICA CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BALL",
+      "cik": 9389,
+      "name": "BALL Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BAX",
+      "cik": 10456,
+      "name": "BAXTER INTERNATIONAL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BBT",
+      "cik": 92230,
+      "name": "TRUIST FINANCIAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BBWI",
+      "cik": 701985,
+      "name": "Bath & Body Works, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BBY",
+      "cik": 764478,
+      "name": "BEST BUY CO INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BDX",
+      "cik": 10795,
+      "name": "BECTON DICKINSON & CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BEN",
+      "cik": 38777,
+      "name": "FRANKLIN TEMPLETON INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BF.B",
+      "cik": 14693,
+      "name": "BROWN FORMAN CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BHF",
+      "cik": 1685040,
+      "name": "Brighthouse Financial, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BIIB",
+      "cik": 875045,
+      "name": "BIOGEN INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BIO",
+      "cik": 12208,
+      "name": "BIO-RAD LABORATORIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BKNG",
+      "cik": 1075531,
+      "name": "Booking Holdings Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BKR",
+      "cik": 1701605,
+      "name": "Baker Hughes Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BLDR",
+      "cik": 1316835,
+      "name": "Builders FirstSource, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BLL",
+      "cik": 9389,
+      "name": "BALL Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BMY",
+      "cik": 14272,
+      "name": "BRISTOL MYERS SQUIBB CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BR",
+      "cik": 1383312,
+      "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BRK.B",
+      "cik": 1067983,
+      "name": "BERKSHIRE HATHAWAY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BRO",
+      "cik": 79282,
+      "name": "BROWN & BROWN, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BSX",
+      "cik": 885725,
+      "name": "BOSTON SCIENTIFIC CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BWA",
+      "cik": 908255,
+      "name": "BORGWARNER INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BX",
+      "cik": 1393818,
+      "name": "Blackstone Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BXP",
+      "cik": 1037540,
+      "name": "BXP, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "C",
+      "cik": 831001,
+      "name": "CITIGROUP INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CAG",
+      "cik": 23217,
+      "name": "CONAGRA BRANDS INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CAH",
+      "cik": 721371,
+      "name": "CARDINAL HEALTH INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CARR",
+      "cik": 1783180,
+      "name": "CARRIER GLOBAL Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CAT",
+      "cik": 18230,
+      "name": "CATERPILLAR INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CB",
+      "cik": 896159,
+      "name": "Chubb Ltd",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CBOE",
+      "cik": 1374310,
+      "name": "Cboe Global Markets, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CBRE",
+      "cik": 1138118,
+      "name": "CBRE GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CCI",
+      "cik": 1051470,
+      "name": "CROWN CASTLE INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CCL",
+      "cik": 815097,
+      "name": "Carnival Corp Ltd.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CDNS",
+      "cik": 813672,
+      "name": "CADENCE DESIGN SYSTEMS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CDW",
+      "cik": 1402057,
+      "name": "CDW Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CE",
+      "cik": 1306830,
+      "name": "Celanese Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CEG",
+      "cik": 1868275,
+      "name": "Constellation Energy Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CF",
+      "cik": 1324404,
+      "name": "CF Industries Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CFG",
+      "cik": 759944,
+      "name": "CITIZENS FINANCIAL GROUP INC/RI",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CHD",
+      "cik": 313927,
+      "name": "CHURCH & DWIGHT CO INC /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CHRW",
+      "cik": 1043277,
+      "name": "C. H. ROBINSON WORLDWIDE, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CHTR",
+      "cik": 1091667,
+      "name": "CHARTER COMMUNICATIONS, INC. /MO/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CINF",
+      "cik": 20286,
+      "name": "CINCINNATI FINANCIAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CL",
+      "cik": 21665,
+      "name": "COLGATE PALMOLIVE CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CLX",
+      "cik": 21076,
+      "name": "CLOROX CO /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CMCSA",
+      "cik": 1166691,
+      "name": "COMCAST CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CME",
+      "cik": 1156375,
+      "name": "CME GROUP INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CMG",
+      "cik": 1058090,
+      "name": "CHIPOTLE MEXICAN GRILL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CMI",
+      "cik": 26172,
+      "name": "CUMMINS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CMS",
+      "cik": 811156,
+      "name": "CMS ENERGY CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CNC",
+      "cik": 1071739,
+      "name": "CENTENE CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CNP",
+      "cik": 1130310,
+      "name": "CENTERPOINT ENERGY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CNX",
+      "cik": 1070412,
+      "name": "CNX Resources Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COF",
+      "cik": 927628,
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COIN",
+      "cik": 1679788,
+      "name": "Coinbase Global, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COO",
+      "cik": 711404,
+      "name": "COOPER COMPANIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COP",
+      "cik": 1163165,
+      "name": "CONOCOPHILLIPS",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COR",
+      "cik": 1140859,
+      "name": "Cencora, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COST",
+      "cik": 909832,
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COTY",
+      "cik": 1024305,
+      "name": "COTY INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CPAY",
+      "cik": 1175454,
+      "name": "CORPAY, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CPB",
+      "cik": 16732,
+      "name": "CAMPBELL'S Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CPRI",
+      "cik": 1530721,
+      "name": "Capri Holdings Ltd",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CPRT",
+      "cik": 900075,
+      "name": "COPART INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CPT",
+      "cik": 906345,
+      "name": "CAMDEN PROPERTY TRUST",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CRH",
+      "cik": 849395,
+      "name": "CRH PUBLIC LTD CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CRL",
+      "cik": 1100682,
+      "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CRM",
+      "cik": 1108524,
+      "name": "Salesforce, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CRWD",
+      "cik": 1535527,
+      "name": "CrowdStrike Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CSCO",
+      "cik": 858877,
+      "name": "CISCO SYSTEMS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CSGP",
+      "cik": 1057352,
+      "name": "COSTAR GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CSX",
+      "cik": 277948,
+      "name": "CSX CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CTAS",
+      "cik": 723254,
+      "name": "CINTAS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CTSH",
+      "cik": 1058290,
+      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CTVA",
+      "cik": 1755672,
+      "name": "Corteva, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CVNA",
+      "cik": 1690820,
+      "name": "CARVANA CO.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CVS",
+      "cik": 64803,
+      "name": "CVS HEALTH Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CVX",
+      "cik": 93410,
+      "name": "CHEVRON CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CZR",
+      "cik": 1590895,
+      "name": "Caesars Entertainment, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "D",
+      "cik": 715957,
+      "name": "DOMINION ENERGY, INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DAL",
+      "cik": 27904,
+      "name": "DELTA AIR LINES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DASH",
+      "cik": 1792789,
+      "name": "DoorDash, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DDOG",
+      "cik": 1561550,
+      "name": "Datadog, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DE",
+      "cik": 315189,
+      "name": "DEERE & CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DECK",
+      "cik": 910521,
+      "name": "DECKERS OUTDOOR CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DELL",
+      "cik": 1571996,
+      "name": "Dell Technologies Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DG",
+      "cik": 29534,
+      "name": "DOLLAR GENERAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DGX",
+      "cik": 1022079,
+      "name": "QUEST DIAGNOSTICS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DHI",
+      "cik": 882184,
+      "name": "HORTON D R INC /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DHR",
+      "cik": 313616,
+      "name": "DANAHER CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DLR",
+      "cik": 1297996,
+      "name": "DIGITAL REALTY TRUST, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DLTR",
+      "cik": 935703,
+      "name": "DOLLAR TREE, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DOC",
+      "cik": 765880,
+      "name": "HEALTHPEAK PROPERTIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DOV",
+      "cik": 29905,
+      "name": "DOVER Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DPZ",
+      "cik": 1286681,
+      "name": "DOMINOS PIZZA INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DRI",
+      "cik": 940944,
+      "name": "DARDEN RESTAURANTS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DTE",
+      "cik": 936340,
+      "name": "DTE ENERGY CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DUK",
+      "cik": 1326160,
+      "name": "Duke Energy CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DVA",
+      "cik": 927066,
+      "name": "DAVITA INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DVN",
+      "cik": 1090012,
+      "name": "DEVON ENERGY CORP/DE",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DXC",
+      "cik": 1688568,
+      "name": "DXC Technology Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DXCM",
+      "cik": 1093557,
+      "name": "DEXCOM INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EBAY",
+      "cik": 1065088,
+      "name": "EBAY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ECL",
+      "cik": 31462,
+      "name": "ECOLAB INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ED",
+      "cik": 1047862,
+      "name": "CONSOLIDATED EDISON INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EFX",
+      "cik": 33185,
+      "name": "EQUIFAX INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EG",
+      "cik": 1095073,
+      "name": "EVEREST GROUP, LTD.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EIX",
+      "cik": 827052,
+      "name": "EDISON INTERNATIONAL",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EL",
+      "cik": 1001250,
+      "name": "ESTEE LAUDER COMPANIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ELV",
+      "cik": 1156039,
+      "name": "Elevance Health, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EME",
+      "cik": 105634,
+      "name": "EMCOR Group, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EMN",
+      "cik": 915389,
+      "name": "EASTMAN CHEMICAL CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EMR",
+      "cik": 32604,
+      "name": "EMERSON ELECTRIC CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ENPH",
+      "cik": 1463101,
+      "name": "Enphase Energy, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EOG",
+      "cik": 821189,
+      "name": "EOG RESOURCES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EPAM",
+      "cik": 1352010,
+      "name": "EPAM Systems, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EQIX",
+      "cik": 1101239,
+      "name": "EQUINIX INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EQT",
+      "cik": 33213,
+      "name": "EQT Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ERIE",
+      "cik": 922621,
+      "name": "ERIE INDEMNITY CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ES",
+      "cik": 72741,
+      "name": "EVERSOURCE ENERGY",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ESS",
+      "cik": 920522,
+      "name": "ESSEX PROPERTY TRUST, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ETN",
+      "cik": 1551182,
+      "name": "Eaton Corp plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ETR",
+      "cik": 65984,
+      "name": "ENTERGY CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ETSY",
+      "cik": 1370637,
+      "name": "ETSY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EVRG",
+      "cik": 1711269,
+      "name": "Evergy, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EW",
+      "cik": 1099800,
+      "name": "Edwards Lifesciences Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EXC",
+      "cik": 1109357,
+      "name": "EXELON CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EXE",
+      "cik": 895126,
+      "name": "EXPAND ENERGY Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EXPD",
+      "cik": 746515,
+      "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EXPE",
+      "cik": 1324424,
+      "name": "Expedia Group, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EXR",
+      "cik": 1289490,
+      "name": "Extra Space Storage Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "F",
+      "cik": 37996,
+      "name": "FORD MOTOR CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FANG",
+      "cik": 1539838,
+      "name": "Diamondback Energy, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FAST",
+      "cik": 815556,
+      "name": "FASTENAL CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FB",
+      "cik": 1326801,
+      "name": "Meta Platforms, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FCX",
+      "cik": 831259,
+      "name": "FREEPORT-MCMORAN INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FDS",
+      "cik": 1013237,
+      "name": "FACTSET RESEARCH SYSTEMS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FDX",
+      "cik": 1048911,
+      "name": "FEDEX CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FE",
+      "cik": 1031296,
+      "name": "FIRSTENERGY CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FFIV",
+      "cik": 1048695,
+      "name": "F5, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FI",
+      "cik": 798354,
+      "name": "FISERV INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FICO",
+      "cik": 814547,
+      "name": "FAIR ISAAC CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FIS",
+      "cik": 1136893,
+      "name": "Fidelity National Information Services, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FISV",
+      "cik": 798354,
+      "name": "FISERV INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FITB",
+      "cik": 35527,
+      "name": "FIFTH THIRD BANCORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FIX",
+      "cik": 1035983,
+      "name": "COMFORT SYSTEMS USA INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FLR",
+      "cik": 1124198,
+      "name": "FLUOR CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FLS",
+      "cik": 30625,
+      "name": "FLOWSERVE CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FLT",
+      "cik": 1175454,
+      "name": "CORPAY, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FMC",
+      "cik": 37785,
+      "name": "FMC CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FOSL",
+      "cik": 883569,
+      "name": "Fossil Group, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FRT",
+      "cik": 34903,
+      "name": "FEDERAL REALTY INVESTMENT TRUST",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FSLR",
+      "cik": 1274494,
+      "name": "FIRST SOLAR, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FTNT",
+      "cik": 1262039,
+      "name": "Fortinet, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FTV",
+      "cik": 1659166,
+      "name": "Fortive Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GD",
+      "cik": 40533,
+      "name": "GENERAL DYNAMICS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GDDY",
+      "cik": 1609711,
+      "name": "GoDaddy Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GE",
+      "cik": 40545,
+      "name": "GENERAL ELECTRIC CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GEHC",
+      "cik": 1932393,
+      "name": "GE HealthCare Technologies Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GEN",
+      "cik": 849399,
+      "name": "Gen Digital Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GEV",
+      "cik": 1996810,
+      "name": "GE Vernova Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GILD",
+      "cik": 882095,
+      "name": "GILEAD SCIENCES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GIS",
+      "cik": 40704,
+      "name": "GENERAL MILLS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GL",
+      "cik": 320335,
+      "name": "GLOBE LIFE INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GLW",
+      "cik": 24741,
+      "name": "CORNING INC /NY",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GM",
+      "cik": 1467858,
+      "name": "General Motors Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GME",
+      "cik": 1326380,
+      "name": "GameStop Corp.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GNRC",
+      "cik": 1474735,
+      "name": "GENERAC HOLDINGS INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GOOG",
+      "cik": 1652044,
+      "name": "Alphabet Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GOOGL",
+      "cik": 1652044,
+      "name": "Alphabet Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GPC",
+      "cik": 40987,
+      "name": "GENUINE PARTS CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GPN",
+      "cik": 1123360,
+      "name": "GLOBAL PAYMENTS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GRMN",
+      "cik": 1121788,
+      "name": "GARMIN LTD",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GS",
+      "cik": 886982,
+      "name": "GOLDMAN SACHS GROUP INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GT",
+      "cik": 42582,
+      "name": "GOODYEAR TIRE & RUBBER CO /OH/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GWW",
+      "cik": 277135,
+      "name": "W.W. GRAINGER, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HAL",
+      "cik": 45012,
+      "name": "HALLIBURTON CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HAS",
+      "cik": 46080,
+      "name": "HASBRO, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HBAN",
+      "cik": 49196,
+      "name": "HUNTINGTON BANCSHARES INC /MD/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HCA",
+      "cik": 860730,
+      "name": "HCA Healthcare, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HD",
+      "cik": 354950,
+      "name": "HOME DEPOT, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HIG",
+      "cik": 874766,
+      "name": "HARTFORD INSURANCE GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HII",
+      "cik": 1501585,
+      "name": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HLT",
+      "cik": 1585689,
+      "name": "Hilton Worldwide Holdings Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HOG",
+      "cik": 793952,
+      "name": "HARLEY-DAVIDSON, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HON",
+      "cik": 773840,
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HOOD",
+      "cik": 1783879,
+      "name": "Robinhood Markets, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HP",
+      "cik": 46765,
+      "name": "Helmerich & Payne, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HPE",
+      "cik": 1645590,
+      "name": "Hewlett Packard Enterprise Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HPQ",
+      "cik": 47217,
+      "name": "HP INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HRB",
+      "cik": 12659,
+      "name": "H&R BLOCK INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HRL",
+      "cik": 48465,
+      "name": "HORMEL FOODS CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HSIC",
+      "cik": 1000228,
+      "name": "HENRY SCHEIN INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HST",
+      "cik": 1070750,
+      "name": "HOST HOTELS & RESORTS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HSY",
+      "cik": 47111,
+      "name": "HERSHEY CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HUBB",
+      "cik": 48898,
+      "name": "HUBBELL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HUM",
+      "cik": 49071,
+      "name": "HUMANA INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HWM",
+      "cik": 4281,
+      "name": "Howmet Aerospace Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IBKR",
+      "cik": 1381197,
+      "name": "Interactive Brokers Group, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IBM",
+      "cik": 51143,
+      "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ICE",
+      "cik": 1571949,
+      "name": "Intercontinental Exchange, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IDXX",
+      "cik": 874716,
+      "name": "IDEXX LABORATORIES INC /DE",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IEX",
+      "cik": 832101,
+      "name": "IDEX CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IFF",
+      "cik": 51253,
+      "name": "INTERNATIONAL FLAVORS & FRAGRANCES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ILMN",
+      "cik": 1110803,
+      "name": "ILLUMINA, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "INCY",
+      "cik": 879169,
+      "name": "INCYTE CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "INTC",
+      "cik": 50863,
+      "name": "INTEL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "INTU",
+      "cik": 896878,
+      "name": "INTUIT INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "INVH",
+      "cik": 1687229,
+      "name": "Invitation Homes Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IP",
+      "cik": 51434,
+      "name": "INTERNATIONAL PAPER CO /NEW/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IPGP",
+      "cik": 1111928,
+      "name": "IPG PHOTONICS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IQV",
+      "cik": 1478242,
+      "name": "IQVIA HOLDINGS INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IRM",
+      "cik": 1020569,
+      "name": "IRON MOUNTAIN INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ISRG",
+      "cik": 1035267,
+      "name": "INTUITIVE SURGICAL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IT",
+      "cik": 749251,
+      "name": "GARTNER INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ITW",
+      "cik": 49826,
+      "name": "ILLINOIS TOOL WORKS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IVZ",
+      "cik": 914208,
+      "name": "Invesco Ltd.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "J",
+      "cik": 52988,
+      "name": "JACOBS SOLUTIONS INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JBHT",
+      "cik": 728535,
+      "name": "HUNT J B TRANSPORT SERVICES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JBL",
+      "cik": 898293,
+      "name": "JABIL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JCI",
+      "cik": 833444,
+      "name": "Johnson Controls International plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JEC",
+      "cik": 52988,
+      "name": "JACOBS SOLUTIONS INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JEF",
+      "cik": 96223,
+      "name": "Jefferies Financial Group Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JKHY",
+      "cik": 779152,
+      "name": "JACK HENRY & ASSOCIATES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JNJ",
+      "cik": 200406,
+      "name": "JOHNSON & JOHNSON",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JPM",
+      "cik": 19617,
+      "name": "JPMORGAN CHASE & CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KDP",
+      "cik": 1418135,
+      "name": "Keurig Dr Pepper Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KEY",
+      "cik": 91576,
+      "name": "KEYCORP /NEW/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KEYS",
+      "cik": 1601046,
+      "name": "Keysight Technologies, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KHC",
+      "cik": 1637459,
+      "name": "Kraft Heinz Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KIM",
+      "cik": 879101,
+      "name": "KIMCO REALTY CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KKR",
+      "cik": 1404912,
+      "name": "KKR & Co. Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KLAC",
+      "cik": 319201,
+      "name": "KLA CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KMB",
+      "cik": 55785,
+      "name": "KIMBERLY CLARK CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KMI",
+      "cik": 1506307,
+      "name": "KINDER MORGAN, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KMX",
+      "cik": 1170010,
+      "name": "CARMAX INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KO",
+      "cik": 21344,
+      "name": "COCA COLA CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KR",
+      "cik": 56873,
+      "name": "KROGER CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KSS",
+      "cik": 885639,
+      "name": "KOHLS Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KVUE",
+      "cik": 1944048,
+      "name": "Kenvue Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "L",
+      "cik": 60086,
+      "name": "LOEWS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LDOS",
+      "cik": 1336920,
+      "name": "Leidos Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LEN",
+      "cik": 920760,
+      "name": "LENNAR CORP /NEW/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LH",
+      "cik": 920148,
+      "name": "LABCORP HOLDINGS INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LHX",
+      "cik": 202058,
+      "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LII",
+      "cik": 1069202,
+      "name": "LENNOX INTERNATIONAL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LIN",
+      "cik": 1707925,
+      "name": "LINDE PLC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LKQ",
+      "cik": 1065696,
+      "name": "LKQ CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LLY",
+      "cik": 59478,
+      "name": "ELI LILLY & Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LMT",
+      "cik": 936468,
+      "name": "LOCKHEED MARTIN CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LNC",
+      "cik": 59558,
+      "name": "LINCOLN NATIONAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LNT",
+      "cik": 352541,
+      "name": "ALLIANT ENERGY CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LOW",
+      "cik": 60667,
+      "name": "LOWES COMPANIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LRCX",
+      "cik": 707549,
+      "name": "LAM RESEARCH CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LULU",
+      "cik": 1397187,
+      "name": "lululemon athletica inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LUMN",
+      "cik": 18926,
+      "name": "Lumen Technologies, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LUV",
+      "cik": 92380,
+      "name": "SOUTHWEST AIRLINES CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LVS",
+      "cik": 1300514,
+      "name": "LAS VEGAS SANDS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LW",
+      "cik": 1679273,
+      "name": "Lamb Weston Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LYB",
+      "cik": 1489393,
+      "name": "LyondellBasell Industries N.V.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LYV",
+      "cik": 1335258,
+      "name": "Live Nation Entertainment, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "M",
+      "cik": 794367,
+      "name": "Macy's, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MA",
+      "cik": 1141391,
+      "name": "Mastercard Inc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MAA",
+      "cik": 912595,
+      "name": "MID AMERICA APARTMENT COMMUNITIES INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MAC",
+      "cik": 912242,
+      "name": "MACERICH CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MAR",
+      "cik": 1048286,
+      "name": "MARRIOTT INTERNATIONAL INC /MD/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MAS",
+      "cik": 62996,
+      "name": "MASCO CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MAT",
+      "cik": 63276,
+      "name": "MATTEL INC /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MCD",
+      "cik": 63908,
+      "name": "MCDONALDS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MCHP",
+      "cik": 827054,
+      "name": "MICROCHIP TECHNOLOGY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MCK",
+      "cik": 927653,
+      "name": "MCKESSON CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MCO",
+      "cik": 1059556,
+      "name": "MOODYS CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MDLZ",
+      "cik": 1103982,
+      "name": "Mondelez International, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MDT",
+      "cik": 1613103,
+      "name": "Medtronic plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MET",
+      "cik": 1099219,
+      "name": "METLIFE INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "META",
+      "cik": 1326801,
+      "name": "Meta Platforms, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MGM",
+      "cik": 789570,
+      "name": "MGM Resorts International",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MHK",
+      "cik": 851968,
+      "name": "MOHAWK INDUSTRIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MKC",
+      "cik": 63754,
+      "name": "MCCORMICK & CO INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MKTX",
+      "cik": 1278021,
+      "name": "MARKETAXESS HOLDINGS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MLM",
+      "cik": 916076,
+      "name": "MARTIN MARIETTA MATERIALS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MMM",
+      "cik": 66740,
+      "name": "3M CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MNST",
+      "cik": 865752,
+      "name": "Monster Beverage Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MO",
+      "cik": 764180,
+      "name": "ALTRIA GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MOH",
+      "cik": 1179929,
+      "name": "MOLINA HEALTHCARE, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MOS",
+      "cik": 1285785,
+      "name": "MOSAIC CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MPC",
+      "cik": 1510295,
+      "name": "Marathon Petroleum Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MPWR",
+      "cik": 1280452,
+      "name": "MONOLITHIC POWER SYSTEMS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MRK",
+      "cik": 310158,
+      "name": "Merck & Co., Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MRNA",
+      "cik": 1682852,
+      "name": "Moderna, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MS",
+      "cik": 895421,
+      "name": "MORGAN STANLEY",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MSCI",
+      "cik": 1408198,
+      "name": "MSCI Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MSFT",
+      "cik": 789019,
+      "name": "MICROSOFT CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MSI",
+      "cik": 68505,
+      "name": "Motorola Solutions, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MTB",
+      "cik": 36270,
+      "name": "M&T BANK CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MTCH",
+      "cik": 891103,
+      "name": "Match Group, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MTD",
+      "cik": 1037646,
+      "name": "METTLER TOLEDO INTERNATIONAL INC/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MU",
+      "cik": 723125,
+      "name": "MICRON TECHNOLOGY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MUR",
+      "cik": 717423,
+      "name": "MURPHY OIL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NAVI",
+      "cik": 1593538,
+      "name": "NAVIENT CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NCLH",
+      "cik": 1513761,
+      "name": "Norwegian Cruise Line Holdings Ltd.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NDAQ",
+      "cik": 1120193,
+      "name": "NASDAQ, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NDSN",
+      "cik": 72331,
+      "name": "NORDSON CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NEE",
+      "cik": 753308,
+      "name": "NEXTERA ENERGY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NEM",
+      "cik": 1164727,
+      "name": "NEWMONT Corp /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NFLX",
+      "cik": 1065280,
+      "name": "NETFLIX INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NI",
+      "cik": 1111711,
+      "name": "NISOURCE INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NKE",
+      "cik": 320187,
+      "name": "NIKE, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NKTR",
+      "cik": 906709,
+      "name": "NEKTAR THERAPEUTICS",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NLOK",
+      "cik": 849399,
+      "name": "Gen Digital Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NOC",
+      "cik": 1133421,
+      "name": "NORTHROP GRUMMAN CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NOV",
+      "cik": 1021860,
+      "name": "NOV Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NOW",
+      "cik": 1373715,
+      "name": "ServiceNow, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NRG",
+      "cik": 1013871,
+      "name": "NRG ENERGY, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NSC",
+      "cik": 702165,
+      "name": "NORFOLK SOUTHERN CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NTAP",
+      "cik": 1002047,
+      "name": "NetApp, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NTRS",
+      "cik": 73124,
+      "name": "NORTHERN TRUST CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NUE",
+      "cik": 73309,
+      "name": "NUCOR CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NVDA",
+      "cik": 1045810,
+      "name": "NVIDIA CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NVR",
+      "cik": 906163,
+      "name": "NVR INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NWL",
+      "cik": 814453,
+      "name": "NEWELL BRANDS INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NWS",
+      "cik": 1564708,
+      "name": "NEWS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NWSA",
+      "cik": 1564708,
+      "name": "NEWS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NXPI",
+      "cik": 1413447,
+      "name": "NXP Semiconductors N.V.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "O",
+      "cik": 726728,
+      "name": "REALTY INCOME CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ODFL",
+      "cik": 878927,
+      "name": "OLD DOMINION FREIGHT LINE, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "OGN",
+      "cik": 1821825,
+      "name": "Organon & Co.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "OI",
+      "cik": 812074,
+      "name": "O-I Glass, Inc. /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "OKE",
+      "cik": 1039684,
+      "name": "ONEOK INC /NEW/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "OMC",
+      "cik": 29989,
+      "name": "OMNICOM GROUP INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ON",
+      "cik": 1097864,
+      "name": "ON SEMICONDUCTOR CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ORCL",
+      "cik": 1341439,
+      "name": "ORACLE CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ORLY",
+      "cik": 898173,
+      "name": "O REILLY AUTOMOTIVE INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "OTIS",
+      "cik": 1781335,
+      "name": "Otis Worldwide Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "OXY",
+      "cik": 797468,
+      "name": "OCCIDENTAL PETROLEUM CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PANW",
+      "cik": 1327567,
+      "name": "Palo Alto Networks Inc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PARA",
+      "cik": 813828,
+      "name": "Paramount Global",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PAYC",
+      "cik": 1590955,
+      "name": "Paycom Software, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PAYX",
+      "cik": 723531,
+      "name": "PAYCHEX INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PBI",
+      "cik": 78814,
+      "name": "PITNEY BOWES INC /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PCAR",
+      "cik": 75362,
+      "name": "PACCAR INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PCG",
+      "cik": 1004980,
+      "name": "PG&E Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PEAK",
+      "cik": 765880,
+      "name": "HEALTHPEAK PROPERTIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PEG",
+      "cik": 788784,
+      "name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PENN",
+      "cik": 921738,
+      "name": "PENN Entertainment, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PEP",
+      "cik": 77476,
+      "name": "PEPSICO INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PFE",
+      "cik": 78003,
+      "name": "PFIZER INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PFG",
+      "cik": 1126328,
+      "name": "PRINCIPAL FINANCIAL GROUP INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PG",
+      "cik": 80424,
+      "name": "PROCTER & GAMBLE Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PGR",
+      "cik": 80661,
+      "name": "PROGRESSIVE CORP/OH/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PH",
+      "cik": 76334,
+      "name": "Parker-Hannifin Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PHM",
+      "cik": 822416,
+      "name": "PULTEGROUP INC/MI/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PKG",
+      "cik": 75677,
+      "name": "PACKAGING CORP OF AMERICA",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PKI",
+      "cik": 31791,
+      "name": "REVVITY, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PLD",
+      "cik": 1045609,
+      "name": "Prologis, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PLTR",
+      "cik": 1321655,
+      "name": "Palantir Technologies Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PM",
+      "cik": 1413329,
+      "name": "Philip Morris International Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PNC",
+      "cik": 713676,
+      "name": "PNC FINANCIAL SERVICES GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PNR",
+      "cik": 77360,
+      "name": "PENTAIR plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PNW",
+      "cik": 764622,
+      "name": "PINNACLE WEST CAPITAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PODD",
+      "cik": 1145197,
+      "name": "INSULET CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "POOL",
+      "cik": 945841,
+      "name": "POOL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PPG",
+      "cik": 79879,
+      "name": "PPG INDUSTRIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PPL",
+      "cik": 922224,
+      "name": "PPL Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PRGO",
+      "cik": 1585364,
+      "name": "PERRIGO Co plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PRU",
+      "cik": 1137774,
+      "name": "PRUDENTIAL FINANCIAL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PSA",
+      "cik": 1393311,
+      "name": "Public Storage",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PSX",
+      "cik": 1534701,
+      "name": "Phillips 66",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PTC",
+      "cik": 857005,
+      "name": "PTC INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PVH",
+      "cik": 78239,
+      "name": "PVH CORP. /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PWR",
+      "cik": 1050915,
+      "name": "QUANTA SERVICES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PYPL",
+      "cik": 1633917,
+      "name": "PayPal Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "Q",
+      "cik": 2058873,
+      "name": "Qnity Electronics, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "QCOM",
+      "cik": 804328,
+      "name": "QUALCOMM INC/DE",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "R",
+      "cik": 85961,
+      "name": "RYDER SYSTEM INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RCL",
+      "cik": 884887,
+      "name": "ROYAL CARIBBEAN CRUISES LTD",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RE",
+      "cik": 1095073,
+      "name": "EVEREST GROUP, LTD.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "REG",
+      "cik": 910606,
+      "name": "REGENCY CENTERS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "REGN",
+      "cik": 872589,
+      "name": "REGENERON PHARMACEUTICALS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RF",
+      "cik": 1281761,
+      "name": "REGIONS FINANCIAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RHI",
+      "cik": 315213,
+      "name": "ROBERT HALF INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RIG",
+      "cik": 1451505,
+      "name": "Transocean Ltd.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RJF",
+      "cik": 720005,
+      "name": "RAYMOND JAMES FINANCIAL INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RL",
+      "cik": 1037038,
+      "name": "RALPH LAUREN CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RMD",
+      "cik": 943819,
+      "name": "RESMED INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ROK",
+      "cik": 1024478,
+      "name": "ROCKWELL AUTOMATION, INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ROL",
+      "cik": 84839,
+      "name": "ROLLINS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ROP",
+      "cik": 882835,
+      "name": "ROPER TECHNOLOGIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ROST",
+      "cik": 745732,
+      "name": "ROSS STORES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RRC",
+      "cik": 315852,
+      "name": "RANGE RESOURCES CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RSG",
+      "cik": 1060391,
+      "name": "REPUBLIC SERVICES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RTX",
+      "cik": 101829,
+      "name": "RTX Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RVTY",
+      "cik": 31791,
+      "name": "REVVITY, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SBAC",
+      "cik": 1034054,
+      "name": "SBA COMMUNICATIONS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SBUX",
+      "cik": 829224,
+      "name": "STARBUCKS CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SCHW",
+      "cik": 316709,
+      "name": "SCHWAB CHARLES CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SEDG",
+      "cik": 1419612,
+      "name": "SOLAREDGE TECHNOLOGIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SHW",
+      "cik": 89800,
+      "name": "SHERWIN WILLIAMS CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SIG",
+      "cik": 832988,
+      "name": "SIGNET JEWELERS LTD",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SJM",
+      "cik": 91419,
+      "name": "J M SMUCKER Co",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SLB",
+      "cik": 87347,
+      "name": "SLB LIMITED/NV",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SLG",
+      "cik": 1040971,
+      "name": "SL GREEN REALTY CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SMCI",
+      "cik": 1375365,
+      "name": "Super Micro Computer, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SNA",
+      "cik": 91440,
+      "name": "Snap-on Inc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SNPS",
+      "cik": 883241,
+      "name": "SYNOPSYS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SO",
+      "cik": 92122,
+      "name": "SOUTHERN CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SOLS",
+      "cik": 2064953,
+      "name": "Solstice Advanced Materials Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SOLV",
+      "cik": 1964738,
+      "name": "Solventum Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SPG",
+      "cik": 1063761,
+      "name": "SIMON PROPERTY GROUP INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SPGI",
+      "cik": 64040,
+      "name": "S&P Global Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SRE",
+      "cik": 1032208,
+      "name": "SEMPRA",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "STE",
+      "cik": 1757898,
+      "name": "STERIS plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "STLD",
+      "cik": 1022671,
+      "name": "STEEL DYNAMICS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "STT",
+      "cik": 93751,
+      "name": "STATE STREET CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "STX",
+      "cik": 1137789,
+      "name": "Seagate Technology Holdings plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "STZ",
+      "cik": 16918,
+      "name": "CONSTELLATION BRANDS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SW",
+      "cik": 2005951,
+      "name": "Smurfit Westrock plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SWK",
+      "cik": 93556,
+      "name": "STANLEY BLACK & DECKER, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SWKS",
+      "cik": 4127,
+      "name": "SKYWORKS SOLUTIONS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SYF",
+      "cik": 1601712,
+      "name": "Synchrony Financial",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SYK",
+      "cik": 310764,
+      "name": "STRYKER CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SYY",
+      "cik": 96021,
+      "name": "SYSCO CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "T",
+      "cik": 732717,
+      "name": "AT&T INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TAP",
+      "cik": 24545,
+      "name": "MOLSON COORS BEVERAGE CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TDC",
+      "cik": 816761,
+      "name": "TERADATA CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TDG",
+      "cik": 1260221,
+      "name": "TransDigm Group INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TDY",
+      "cik": 1094285,
+      "name": "TELEDYNE TECHNOLOGIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TECH",
+      "cik": 842023,
+      "name": "BIO-TECHNE Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TEL",
+      "cik": 1385157,
+      "name": "TE Connectivity plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TER",
+      "cik": 97210,
+      "name": "TERADYNE, INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TFC",
+      "cik": 92230,
+      "name": "TRUIST FINANCIAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TFX",
+      "cik": 96943,
+      "name": "TELEFLEX INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TGT",
+      "cik": 27419,
+      "name": "TARGET CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "THC",
+      "cik": 70318,
+      "name": "TENET HEALTHCARE CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TJX",
+      "cik": 109198,
+      "name": "TJX COMPANIES INC /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TKO",
+      "cik": 1973266,
+      "name": "TKO Group Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TMO",
+      "cik": 97745,
+      "name": "THERMO FISHER SCIENTIFIC INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TMUS",
+      "cik": 1283699,
+      "name": "T-Mobile US, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TPL",
+      "cik": 1811074,
+      "name": "Texas Pacific Land Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TPR",
+      "cik": 1116132,
+      "name": "TAPESTRY, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TRGP",
+      "cik": 1389170,
+      "name": "Targa Resources Corp.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TRIP",
+      "cik": 1526520,
+      "name": "TripAdvisor, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TRMB",
+      "cik": 864749,
+      "name": "TRIMBLE INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TROW",
+      "cik": 1113169,
+      "name": "PRICE T ROWE GROUP INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TRV",
+      "cik": 86312,
+      "name": "TRAVELERS COMPANIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TSCO",
+      "cik": 916365,
+      "name": "TRACTOR SUPPLY CO /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TSLA",
+      "cik": 1318605,
+      "name": "Tesla, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TSN",
+      "cik": 100493,
+      "name": "TYSON FOODS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TT",
+      "cik": 1466258,
+      "name": "Trane Technologies plc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TTD",
+      "cik": 1671933,
+      "name": "Trade Desk, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TTWO",
+      "cik": 946581,
+      "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2018",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TXN",
+      "cik": 97476,
+      "name": "TEXAS INSTRUMENTS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TXT",
+      "cik": 217346,
+      "name": "TEXTRON INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TYL",
+      "cik": 860731,
+      "name": "TYLER TECHNOLOGIES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UA",
+      "cik": 1336917,
+      "name": "Under Armour, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UAA",
+      "cik": 1336917,
+      "name": "Under Armour, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UAL",
+      "cik": 100517,
+      "name": "United Airlines Holdings, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UBER",
+      "cik": 1543151,
+      "name": "Uber Technologies, Inc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UDR",
+      "cik": 74208,
+      "name": "UDR, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UHS",
+      "cik": 352915,
+      "name": "UNIVERSAL HEALTH SERVICES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ULTA",
+      "cik": 1403568,
+      "name": "Ulta Beauty, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UNH",
+      "cik": 731766,
+      "name": "UNITEDHEALTH GROUP INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UNM",
+      "cik": 5513,
+      "name": "Unum Group",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UNP",
+      "cik": 100885,
+      "name": "UNION PACIFIC CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UPS",
+      "cik": 1090727,
+      "name": "UNITED PARCEL SERVICE INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "URBN",
+      "cik": 912615,
+      "name": "URBAN OUTFITTERS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "URI",
+      "cik": 1067701,
+      "name": "UNITED RENTALS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "USB",
+      "cik": 36104,
+      "name": "US BANCORP \\DE\\",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "V",
+      "cik": 1403161,
+      "name": "VISA INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VFC",
+      "cik": 103379,
+      "name": "V F CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VICI",
+      "cik": 1705696,
+      "name": "VICI PROPERTIES INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VLO",
+      "cik": 1035002,
+      "name": "VALERO ENERGY CORP/TX",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VLTO",
+      "cik": 1967680,
+      "name": "Veralto Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VMC",
+      "cik": 1396009,
+      "name": "Vulcan Materials CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VNO",
+      "cik": 899689,
+      "name": "VORNADO REALTY TRUST",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VNT",
+      "cik": 1786842,
+      "name": "Vontier Corp",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VRSK",
+      "cik": 1442145,
+      "name": "Verisk Analytics, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VRSN",
+      "cik": 1014473,
+      "name": "VERISIGN INC/CA",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VRTX",
+      "cik": 875320,
+      "name": "VERTEX PHARMACEUTICALS INC / MA",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VST",
+      "cik": 1692819,
+      "name": "Vistra Corp.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VTR",
+      "cik": 740260,
+      "name": "Ventas, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VTRS",
+      "cik": 1792044,
+      "name": "Viatris Inc",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VZ",
+      "cik": 732712,
+      "name": "VERIZON COMMUNICATIONS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WAB",
+      "cik": 943452,
+      "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WAT",
+      "cik": 1000697,
+      "name": "WATERS CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WDAY",
+      "cik": 1327811,
+      "name": "Workday, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WDC",
+      "cik": 106040,
+      "name": "WESTERN DIGITAL CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WEC",
+      "cik": 783325,
+      "name": "WEC ENERGY GROUP, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WELL",
+      "cik": 766704,
+      "name": "WELLTOWER INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WFC",
+      "cik": 72971,
+      "name": "WELLS FARGO & COMPANY/MN",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WHR",
+      "cik": 106640,
+      "name": "WHIRLPOOL CORP /DE/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WLTW",
+      "cik": 1140536,
+      "name": "WILLIS TOWERS WATSON PLC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WM",
+      "cik": 823768,
+      "name": "WASTE MANAGEMENT INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WMB",
+      "cik": 107263,
+      "name": "WILLIAMS COMPANIES, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WMT",
+      "cik": 104169,
+      "name": "Walmart Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WRB",
+      "cik": 11544,
+      "name": "BERKLEY W R CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WSM",
+      "cik": 719955,
+      "name": "WILLIAMS SONOMA INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WST",
+      "cik": 105770,
+      "name": "WEST PHARMACEUTICAL SERVICES INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2020",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WTW",
+      "cik": 1140536,
+      "name": "WILLIS TOWERS WATSON PLC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WU",
+      "cik": 1365135,
+      "name": "Western Union CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WY",
+      "cik": 106535,
+      "name": "WEYERHAEUSER CO",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WYND",
+      "cik": 1361658,
+      "name": "Travel & Leisure Co.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WYNN",
+      "cik": 1174922,
+      "name": "WYNN RESORTS LTD",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XEL",
+      "cik": 72903,
+      "name": "XCEL ENERGY INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XRAY",
+      "cik": 818479,
+      "name": "DENTSPLY SIRONA Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XYL",
+      "cik": 1524472,
+      "name": "Xylem Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XYZ",
+      "cik": 1512673,
+      "name": "Block, Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "YUM",
+      "cik": 1041061,
+      "name": "YUM BRANDS INC",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ZBH",
+      "cik": 1136869,
+      "name": "ZIMMER BIOMET HOLDINGS, INC.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ZBRA",
+      "cik": 877212,
+      "name": "ZEBRA TECHNOLOGIES CORP",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2019",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ZION",
+      "cik": 109380,
+      "name": "ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ZTS",
+      "cik": 1555280,
+      "name": "Zoetis Inc.",
+      "basis": "SEC current ticker file",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AABA",
+      "cik": 1011006,
+      "name": "ALTABA INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ABMD",
+      "cik": 815094,
+      "name": "ABIOMED INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2018",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ADS",
+      "cik": 1101215,
+      "name": "BREAD FINANCIAL HOLDINGS, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ADT",
+      "cik": 1546640,
+      "name": "ADT Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AET",
+      "cik": 1122304,
+      "name": "AETNA INC /PA/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AGN",
+      "cik": 1578845,
+      "name": "Allergan plc",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ALXN",
+      "cik": 899866,
+      "name": "ALEXION PHARMACEUTICALS, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ANDV",
+      "cik": 50104,
+      "name": "ANDEAVOR LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ANSS",
+      "cik": 1013462,
+      "name": "ANSYS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2017",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APA",
+      "cik": 6769,
+      "name": "APACHE CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": "2021-03-01",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APA",
+      "cik": 1841666,
+      "name": "APA Corp",
+      "basis": "hand table",
+      "from": "2021-03-01",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "APC",
+      "cik": 773910,
+      "name": "ANADARKO PETROLEUM CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ARG",
+      "cik": 804212,
+      "name": "AIRGAS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ARNC",
+      "cik": 4281,
+      "name": "Howmet Aerospace Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ATVI",
+      "cik": 718877,
+      "name": "Activision Blizzard, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AVB",
+      "cik": 915912,
+      "name": "AVALONBAY COMMUNITIES INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AVGO",
+      "cik": 1649338,
+      "name": "Broadcom Pte. Ltd.",
+      "basis": "hand table",
+      "from": null,
+      "to": "2018-04-05",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "AVGO",
+      "cik": 1730168,
+      "name": "Broadcom Inc.",
+      "basis": "hand table",
+      "from": "2018-04-05",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BBBY",
+      "cik": 886158,
+      "name": "20230930-DK-Butterfly-1, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BCR",
+      "cik": 9892,
+      "name": "BARD C R INC /NJ/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BG",
+      "cik": 1144519,
+      "name": "BUNGELTD",
+      "basis": "hand table",
+      "from": null,
+      "to": "2023-11-01",
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BG",
+      "cik": 1996862,
+      "name": "Bunge Global SA",
+      "basis": "hand table",
+      "from": "2023-11-01",
+      "to": null,
+      "member_years": [
+        "2023",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BHGE",
+      "cik": 808362,
+      "name": "Baker Hughes Holdings LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": "2017-07-05",
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BHGE",
+      "cik": 1701605,
+      "name": "Baker Hughes Co",
+      "basis": "hand table",
+      "from": "2017-07-05",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BK",
+      "cik": 1390777,
+      "name": "Bank of New York Mellon Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BLK",
+      "cik": 1364742,
+      "name": "BlackRock Finance, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": "2024-10-01",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BLK",
+      "cik": 2012383,
+      "name": "BlackRock, Inc.",
+      "basis": "hand table",
+      "from": "2024-10-01",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "BRCM",
+      "cik": 1054374,
+      "name": "BROADCOM CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": false
+    },
+    {
+      "ticker": "BXLT",
+      "cik": 1620546,
+      "name": "Baxalta Inc",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CA",
+      "cik": 356028,
+      "name": "CA, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CAM",
+      "cik": 941548,
+      "name": "CAMERON INTERNATIONAL CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CBS",
+      "cik": 813828,
+      "name": "Paramount Global",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CCE",
+      "cik": 1491675,
+      "name": "COCA-COLA EUROPEAN PARTNERS US, LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CDAY",
+      "cik": 1725057,
+      "name": "Dayforce, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2021",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CELG",
+      "cik": 816284,
+      "name": "CELGENE CORP /DE/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CERN",
+      "cik": 804753,
+      "name": "CERNER Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CHK",
+      "cik": 895126,
+      "name": "EXPAND ENERGY Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CI",
+      "cik": 701221,
+      "name": "Cigna Holding Co",
+      "basis": "hand table",
+      "from": null,
+      "to": "2018-12-21",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CI",
+      "cik": 1739940,
+      "name": "Cigna Group",
+      "basis": "hand table",
+      "from": "2018-12-21",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CMA",
+      "cik": 28412,
+      "name": "COMERICA INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COG",
+      "cik": 858470,
+      "name": "Coterra Energy Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "COL",
+      "cik": 1137411,
+      "name": "ROCKWELL COLLINS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CPGX",
+      "cik": 1629995,
+      "name": "Columbia Pipeline Group, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CSRA",
+      "cik": 1646383,
+      "name": "CSRA Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CTL",
+      "cik": 18926,
+      "name": "Lumen Technologies, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CTLT",
+      "cik": 1596783,
+      "name": "Catalent, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2020",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CTRA",
+      "cik": 858470,
+      "name": "Coterra Energy Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2021",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CTXS",
+      "cik": 877890,
+      "name": "CITRIX SYSTEMS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CVC",
+      "cik": 1053112,
+      "name": "CABLEVISION SYSTEMS CORP /NY",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "CXO",
+      "cik": 1358071,
+      "name": "CONCHO RESOURCES INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DAY",
+      "cik": 1725057,
+      "name": "Dayforce, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2024",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DD",
+      "cik": 30554,
+      "name": "EIDP, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": "2017-09-01",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DD",
+      "cik": 1666700,
+      "name": "DuPont de Nemours, Inc.",
+      "basis": "hand table",
+      "from": "2019-06-03",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DFS",
+      "cik": 1393612,
+      "name": "Discover Financial Services",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DIS",
+      "cik": 1001039,
+      "name": "TWDC Enterprises 18 Corp.",
+      "basis": "hand table",
+      "from": null,
+      "to": "2019-03-20",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DIS",
+      "cik": 1744489,
+      "name": "Walt Disney Co",
+      "basis": "hand table",
+      "from": "2019-03-20",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DISCA",
+      "cik": 1437107,
+      "name": "Warner Bros. Discovery, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DISCK",
+      "cik": 1437107,
+      "name": "Warner Bros. Discovery, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DISH",
+      "cik": 1001082,
+      "name": "DISH Network CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2017",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DNB",
+      "cik": 1115222,
+      "name": "DUN & BRADSTREET CORP/NW",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DO",
+      "cik": 949039,
+      "name": "DIAMOND OFFSHORE DRILLING, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DOW",
+      "cik": 29915,
+      "name": "DOW CHEMICAL CO /DE/",
+      "basis": "hand table",
+      "from": null,
+      "to": "2017-09-01",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DOW",
+      "cik": 1751788,
+      "name": "DOW INC.",
+      "basis": "hand table",
+      "from": "2019-04-02",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DRE",
+      "cik": 783280,
+      "name": "DUKE REALTY CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2017",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "DWDP",
+      "cik": 1666700,
+      "name": "DuPont de Nemours, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2017",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EA",
+      "cik": 712515,
+      "name": "ELECTRONIC ARTS INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EMC",
+      "cik": 790070,
+      "name": "EMC CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ENDP",
+      "cik": 1593034,
+      "name": "Endo International plc",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EQR",
+      "cik": 906107,
+      "name": "VIVMARK RESIDENTIAL",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ESRX",
+      "cik": 1532063,
+      "name": "Express Scripts Holding Co.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ESV",
+      "cik": 314808,
+      "name": "Valaris Ltd",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "ETFC",
+      "cik": 1015780,
+      "name": "E TRADE FINANCIAL CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "EVHC",
+      "cik": 1678531,
+      "name": "Envision Healthcare Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": false
+    },
+    {
+      "ticker": "FBHS",
+      "cik": 1519751,
+      "name": "Fortune Brands Innovations, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FL",
+      "cik": 850209,
+      "name": "FOOT LOCKER, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FLIR",
+      "cik": 354908,
+      "name": "Teledyne FLIR, LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FOX",
+      "cik": 1308161,
+      "name": "TWENTY-FIRST CENTURY FOX, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": "2019-03-19",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FOX",
+      "cik": 1754301,
+      "name": "Fox Corp",
+      "basis": "hand table",
+      "from": "2019-03-19",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FOXA",
+      "cik": 1308161,
+      "name": "TWENTY-FIRST CENTURY FOX, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": "2019-03-19",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FOXA",
+      "cik": 1754301,
+      "name": "Fox Corp",
+      "basis": "hand table",
+      "from": "2019-03-19",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FTI",
+      "cik": 1135152,
+      "name": "FMC TECHNOLOGIES INC",
+      "basis": "hand table",
+      "from": null,
+      "to": "2017-01-17",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FTI",
+      "cik": 1681459,
+      "name": "TechnipFMC plc",
+      "basis": "hand table",
+      "from": "2017-01-17",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "FTR",
+      "cik": 20520,
+      "name": "Frontier Communications Parent, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GAS",
+      "cik": 1004155,
+      "name": "SOUTHERN CO GAS",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GGP",
+      "cik": 1496048,
+      "name": "Brookfield Property REIT Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GMCR",
+      "cik": 909954,
+      "name": "KEURIG GREEN MOUNTAIN, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "GPS",
+      "cik": 39911,
+      "name": "GAP INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HAR",
+      "cik": 800459,
+      "name": "HARMAN INTERNATIONAL INDUSTRIES INC /DE/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HBI",
+      "cik": 1359841,
+      "name": "Hanesbrands Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HCP",
+      "cik": 765880,
+      "name": "HEALTHPEAK PROPERTIES, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HES",
+      "cik": 4447,
+      "name": "HESS CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HFC",
+      "cik": 48039,
+      "name": "HollyFrontier Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2018",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HOLX",
+      "cik": 859737,
+      "name": "HOLOGIC INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HOT",
+      "cik": 316206,
+      "name": "STARWOOD HOTELS & RESORTS WORLDWIDE, LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "HRS",
+      "cik": 202058,
+      "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "INFO",
+      "cik": 1598014,
+      "name": "IHS Markit Ltd.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2017",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IPG",
+      "cik": 51644,
+      "name": "INTERPUBLIC GROUP OF COMPANIES, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IR",
+      "cik": 1466258,
+      "name": "Trane Technologies plc",
+      "basis": "hand table",
+      "from": null,
+      "to": "2020-03-02",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "IR",
+      "cik": 1699150,
+      "name": "Ingersoll Rand Inc.",
+      "basis": "hand table",
+      "from": "2020-03-02",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JNPR",
+      "cik": 1043604,
+      "name": "JUNIPER NETWORKS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "JWN",
+      "cik": 72333,
+      "name": "NORDSTROM INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "K",
+      "cik": 55067,
+      "name": "KELLANOVA",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KORS",
+      "cik": 1530721,
+      "name": "Capri Holdings Ltd",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "KSU",
+      "cik": 54480,
+      "name": "KANSAS CITY SOUTHERN",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LB",
+      "cik": 701985,
+      "name": "Bath & Body Works, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LEG",
+      "cik": 58492,
+      "name": "LEGGETT & PLATT INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LLL",
+      "cik": 1039101,
+      "name": "L3 TECHNOLOGIES, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LLTC",
+      "cik": 791907,
+      "name": "LINEAR TECHNOLOGY CORP /CA/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LM",
+      "cik": 704051,
+      "name": "LEGG MASON, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "LVLT",
+      "cik": 794323,
+      "name": "Level 3 Parent, LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MJN",
+      "cik": 1452575,
+      "name": "Mead Johnson Nutrition Co",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MMC",
+      "cik": 62709,
+      "name": "MARSH & MCLENNAN COMPANIES, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MNK",
+      "cik": 1567892,
+      "name": "Keenova Therapeutics plc",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MON",
+      "cik": 1110783,
+      "name": "MONSANTO CO /NEW/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MRO",
+      "cik": 101778,
+      "name": "MARATHON OIL CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MXIM",
+      "cik": 743316,
+      "name": "MAXIM INTEGRATED PRODUCTS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2018",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "MYL",
+      "cik": 1623613,
+      "name": "Mylan II B.V.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NBL",
+      "cik": 72207,
+      "name": "NOBLE ENERGY INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NFX",
+      "cik": 912750,
+      "name": "NEWFIELD EXPLORATION CO /DE/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "NLSN",
+      "cik": 1492633,
+      "name": "Nielsen Holdings plc",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PBCT",
+      "cik": 1378946,
+      "name": "People's United Financial, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PCL",
+      "cik": 849213,
+      "name": "PLUM CREEK TIMBER CO INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PCP",
+      "cik": 79958,
+      "name": "PRECISION CASTPARTS CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": false
+    },
+    {
+      "ticker": "PDCO",
+      "cik": 891024,
+      "name": "PATTERSON COMPANIES, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "POM",
+      "cik": 1135971,
+      "name": "PEPCO HOLDINGS LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PSKY",
+      "cik": 2041610,
+      "name": "Skydance Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2025",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PX",
+      "cik": 884905,
+      "name": "LINDE INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "PXD",
+      "cik": 1038357,
+      "name": "PIONEER NATURAL RESOURCES CO",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "QRVO",
+      "cik": 1604778,
+      "name": "Qorvo, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RAI",
+      "cik": 1275283,
+      "name": "REYNOLDS AMERICAN INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RHT",
+      "cik": 1087423,
+      "name": "RED HAT INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "RTN",
+      "cik": 1047122,
+      "name": "RAYTHEON CO/",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SCG",
+      "cik": 754737,
+      "name": "SCANA CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SE",
+      "cik": 1373835,
+      "name": "Spectra Energy Corp.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SEE",
+      "cik": 1012100,
+      "name": "SEALED AIR CORP/DE",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SIVB",
+      "cik": 719739,
+      "name": "SVB FINANCIAL GROUP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2018",
+        "2023"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SNDK",
+      "cik": 1000180,
+      "name": "SANDISK CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": "2016-05-13",
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SNDK",
+      "cik": 2023554,
+      "name": "Sandisk Corp",
+      "basis": "hand table",
+      "from": "2025-02-24",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SNI",
+      "cik": 1430602,
+      "name": "Scripps Networks Interactive, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SPLS",
+      "cik": 791519,
+      "name": "STAPLES INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SRCL",
+      "cik": 861878,
+      "name": "STERICYCLE INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "STI",
+      "cik": 750556,
+      "name": "SUNTRUST BANKS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "STJ",
+      "cik": 203077,
+      "name": "ST JUDE MEDICAL, LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SWN",
+      "cik": 7332,
+      "name": "SOUTHWESTERN ENERGY CO",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "SYMC",
+      "cik": 849399,
+      "name": "Gen Digital Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TE",
+      "cik": 350563,
+      "name": "TECO ENERGY INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TGNA",
+      "cik": 39899,
+      "name": "TEGNA INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TIF",
+      "cik": 98246,
+      "name": "TIFFANY & CO",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TMK",
+      "cik": 320335,
+      "name": "GLOBE LIFE INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TSS",
+      "cik": 721683,
+      "name": "TOTAL SYSTEM SERVICES INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TWC",
+      "cik": 1377013,
+      "name": "SPECTRUM MANAGEMENT HOLDING COMPANY, LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2016"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TWTR",
+      "cik": 1418091,
+      "name": "TWITTER, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2018",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "TWX",
+      "cik": 1105705,
+      "name": "WARNER MEDIA, LLC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "UTX",
+      "cik": 101829,
+      "name": "RTX Corp",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VAR",
+      "cik": 203527,
+      "name": "VARIAN MEDICAL SYSTEMS INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VIAB",
+      "cik": 1339947,
+      "name": "Viacom Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2019"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "VIAC",
+      "cik": 813828,
+      "name": "Paramount Global",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2019",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WBA",
+      "cik": 1618921,
+      "name": "Walgreens Boots Alliance, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WBD",
+      "cik": 1437107,
+      "name": "Warner Bros. Discovery, Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2022",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WCG",
+      "cik": 1279363,
+      "name": "WELLCARE HEALTH PLANS, INC.",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2018",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WFM",
+      "cik": 865436,
+      "name": "WHOLE FOODS MARKET INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2017"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WRK",
+      "cik": 1636023,
+      "name": "WRKCo Inc.",
+      "basis": "hand table",
+      "from": null,
+      "to": "2018-11-02",
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "WRK",
+      "cik": 1732845,
+      "name": "WestRock Co",
+      "basis": "hand table",
+      "from": "2018-11-02",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2024"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XEC",
+      "cik": 1168054,
+      "name": "CIMAREX ENERGY CO",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2020"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XL",
+      "cik": 875159,
+      "name": "XL GROUP LTD",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2018"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XLNX",
+      "cik": 743988,
+      "name": "XILINX INC",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2022"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XOM",
+      "cik": 34088,
+      "name": "EXXON MOBIL CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": null,
+      "member_years": [
+        "2016",
+        "2025"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XRX",
+      "cik": 108772,
+      "name": "XEROX CORP",
+      "basis": "hand table",
+      "from": null,
+      "to": "2019-08-01",
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    },
+    {
+      "ticker": "XRX",
+      "cik": 1770450,
+      "name": "Xerox Holdings Corp",
+      "basis": "hand table",
+      "from": "2019-08-01",
+      "to": null,
+      "member_years": [
+        "2016",
+        "2021"
+      ],
+      "periodic_years_ok": true
+    }
+  ],
+  "without_cik": [
+    "CCEP",
+    "FRC",
+    "SBNY"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "study": "tlt-event-pilot-20260911",
+  "purpose": "Initial event-containing accounting pilot of the four unchanged TLT variants; no development screen",
+  "discovery": {
+    "folder": "data/catalogue-20260910/2019-10",
+    "start": "2019-10-01",
+    "end": "2019-10-31"
+  },
+  "evaluation": [],
+  "pilot": {
+    "folder": "data/recent-2025",
+    "start": "2025-01-08",
+    "end": "2025-03-12"
+  },
+  "universes": {
+    "liquid_etfs": {
+      "asset_class": "equity",
+      "symbols": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT",
+        "GLD"
+      ],
+      "status": "available",
+      "requirements": "Existing SIP snapshots; quotes and historical borrow availability remain incomplete"
+    },
+    "nasdaq_futures": {
+      "asset_class": "futures",
+      "symbols": [
+        "NQ",
+        "MNQ"
+      ],
+      "status": "blocked",
+      "requirements": "NQ/MNQ contract-level history, definitions and futures simulator; see NASDAQ_EXPERIMENT.md"
+    },
+    "sp500_futures": {
+      "asset_class": "futures",
+      "symbols": [
+        "ES",
+        "MES"
+      ],
+      "status": "blocked",
+      "requirements": "Contract-level history, definitions and futures simulator; independent experiment required"
+    },
+    "stock_events": {
+      "asset_class": "equity",
+      "symbols": [],
+      "status": "blocked",
+      "requirements": "Point-in-time listed/delisted security master, announcement timestamps, prior liquidity and intraday history; today's constituents are insufficient"
+    }
+  },
+  "templates": {
+    "auction_concession_reversal": [
+      5,
+      10
+    ],
+    "cpi_opening_continuation": [
+      15,
+      30
+    ]
+  },
+  "max_universes": 3,
+  "max_strategies_per_universe": 3,
+  "max_variants_per_strategy": 2,
+  "total_variant_budget": 4,
+  "prior_comparison_floor": 207,
+  "selector": {
+    "lookback_sessions": 5,
+    "minimum_median_dollar_volume": 100000000,
+    "maximum_selected_symbols": 2
+  },
+  "min_discovery_sessions": 15,
+  "holdout_start": "2026-01-01",
+  "holdout_end": "2026-08-31",
+  "data_purchase_budget_usd": 0,
+  "stage": "pilot_only",
+  "pilot_dates": [
+    "2025-01-08",
+    "2025-01-15",
+    "2025-01-16",
+    "2025-01-22",
+    "2025-02-12",
+    "2025-02-13",
+    "2025-03-12"
+  ],
+  "events": [
+    {
+      "kind": "auction",
+      "date": "2025-01-08",
+      "time": "13:00",
+      "announced": "2025-01-02",
+      "term_years": 30,
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/A_20250102_2.pdf",
+      "source_file": "A_20250102_2.pdf",
+      "verified": true
+    },
+    {
+      "kind": "auction",
+      "date": "2025-01-22",
+      "time": "13:00",
+      "announced": "2025-01-16",
+      "term_years": 20,
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/A_20250116_5.pdf",
+      "source_file": "A_20250116_5.pdf",
+      "verified": true
+    },
+    {
+      "kind": "auction",
+      "date": "2025-02-13",
+      "time": "13:00",
+      "announced": "2025-02-05",
+      "term_years": 30,
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/A_20250205_2.pdf",
+      "source_file": "A_20250205_2.pdf",
+      "verified": true
+    },
+    {
+      "kind": "cpi",
+      "date": "2025-01-15",
+      "time": "08:30",
+      "source": "https://www.bls.gov/news.release/archives/cpi_01152025.htm",
+      "source_file": "bls-web-evidence.json",
+      "verified": true
+    },
+    {
+      "kind": "cpi",
+      "date": "2025-02-12",
+      "time": "08:30",
+      "source": "https://www.bls.gov/news.release/archives/cpi_02122025.htm",
+      "source_file": "bls-web-evidence.json",
+      "verified": true
+    },
+    {
+      "kind": "cpi",
+      "date": "2025-03-12",
+      "time": "08:30",
+      "source": "https://www.bls.gov/news.release/archives/cpi_03122025.htm",
+      "source_file": "bls-web-evidence.json",
+      "verified": true
+    }
+  ],
+  "event_evidence": {
+    "data/event-pilot-20260911/A_20250102_2.pdf": "30da967a9c1416d93bcd283d3681fa66c6c19775ecf7266f8af40bddc4fe86f4",
+    "data/event-pilot-20260911/A_20250116_5.pdf": "3e2400aef5ab464411a01cdf874b8cd0cd9af7cefb1c4705677237c38556932b",
+    "data/event-pilot-20260911/A_20250205_2.pdf": "0773e507cde45a56dcafec0c11fc989021d3066d98d81d1bc9dc9011bbd7f29c",
+    "data/event-pilot-20260911/SPL_20250102_2.pdf": "eda36643457ec1b8a73f5b13df099fe15c68d913a24ee4164026108f02d8acd8",
+    "data/event-pilot-20260911/acquisition.json": "28206937ac54fbe1f6b8adfb4bca2da8e1dca9fc3190c49a837c9b773b28aabc",
+    "data/event-pilot-20260911/bls-acquisition.json": "26ce0b9c1299088963bae40016501ac8ab5c27bf3fa2148f908c43a04dcfbb2d",
+    "data/event-pilot-20260911/bls-web-evidence.json": "bc1dc5a66605b361e7821279154840a47d00b7006aedd5db70e252cb7614de1d",
+    "data/event-pilot-20260911/cpi_01152025.htm": "8b6d4fba9b7f5ffce8ebecf7ef3686e0953a379c8b963f052ee5761c1b4fe764",
+    "data/event-pilot-20260911/cpi_02122025.htm": "f3e4494120c0a34e3a4561b3de07fd94b5085bf0c65d46138031286e52b80e71",
+    "data/event-pilot-20260911/cpi_03122025.htm": "1d8fd6b1653e39570b9e289cfecd14b010064caa9626b597e11de9b30198cc3c",
+    "data/event-pilot-20260911/events.json": "24711c86268ae305768a27e612baf0a54150d193fab6c1f6231e919d42fe4661",
+    "data/event-pilot-20260911/selection.json": "d997d7c0c2e81dc5279cc5d0955f504c141cf8da97e9e24c30df30b600215194",
+    "data/event-pilot-20260911/treasury-pdf-acquisition.json": "35e66639e0a8fcec9aa6437679b3692809e3043226f65bd9b723743ec937e10c",
+    "data/event-pilot-20260911/treasury-q1.json": "9e9d17d6c3462b00ffc4ecd67fc8866f5afabdf6782e6c3b1a0dd16954dd8798"
+  },
+  "registration_lineage": "runs/candidate-discovery-20260911/batches/mechanism-shortlist/registration.json; same four TLT variants, executable pilot, conservatively four additional comparison reservations (211 total); not independent evidence."
+}

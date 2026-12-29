@@ -1,0 +1,67 @@
+{
+  "name": "daily-close rule generator: random rules from a fixed grammar, screened and held out automatically",
+  "registered": "2026-10-28",
+  "membership": {
+    "path": "data/sp500-membership/history-20261019.csv",
+    "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  },
+  "data": {
+    "bars": "data/sp500-daily-2015-2025-all",
+    "bars_sha256": "f2cbd46b228c26139674f3c30d0975eec349e6a9debe2565b48d2d254fb93bac",
+    "spy": "data/daily-2016-2025/SPY.parquet",
+    "groups": "config/stock_groups_2016_2020.json",
+    "groups_registration": "config/stock_groups.json",
+    "news": "data/alpaca-news-2015-2025",
+    "filings": "data/sec-filings-2015-2025c",
+    "identity": "config/sec_identity_2026b.json",
+    "short_volume": "data/finra-short-2015-2025b",
+    "hashes": {
+      "filings_manifest": "data/sec-filings-2015-2025c/manifest.json",
+      "filings": "data/sec-filings-2015-2025c/filings.parquet",
+      "identity": "config/sec_identity_2026b.json"
+    },
+    "sha256": {
+      "filings_manifest": "845c86f009df34e5007bbad31100ef42b7b4dbfd4f5d7e65049847d8127e53f9",
+      "filings": "d00a1bec8e2f1b1037b5102fbace5fd7583739b9a3b73652c52bd1e2d033b267",
+      "identity": "edf7345fc2f581b3e254b8100254fdbae88c66a4bd9c8486b23e21c95b1e01b1"
+    }
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": ["2017-01-03", "2020-12-31"],
+    "heldout": ["2021-01-04", "2025-12-31"],
+    "heldout_halves": [["2021-01-04", "2023-06-30"], ["2023-07-01", "2025-12-31"]],
+    "reserved": "2026-01-01 onward: never read"
+  },
+  "unscheduled_items": ["1.01", "1.02", "2.01", "2.03", "2.04", "2.05", "2.06", "3.01", "3.02",
+                        "3.03", "4.01", "4.02", "5.01", "5.02", "5.04", "5.05", "8.01"],
+  "grammar_note": "from batch-0002 (28 October 2026) only blocks a ledger book can run; batch-0001 also drew gapz<=-2, gapz>=2, volume>2x, 8k-unscheduled, 8k-results, short-p>=2, short-p<=-2, news and dollar60-top-half, which the code still evaluates",
+  "grammar": {
+    "trigger": ["rsi2<10", "rsi2>90", "ret1z<=-2", "ret1z>=2", "ret3z<=-2", "ret3z>=2",
+                "ret5z<=-2", "ret5z>=2", "group3z<=-2.5", "group3z>=2.5"],
+    "context": ["none", "spy>ma200", "spy<ma200", "spy-day<-1%", "spy-day>+1%", "breadth<30%",
+                "breadth>70%", "spy-vol20-top", "spy-vol20-bottom"],
+    "universe": ["none", "above-ma200", "below-ma200", "vol60-top", "vol60-bottom"],
+    "side": ["long", "short"],
+    "hold": [5, 10, 20]
+  },
+  "positions": {"weight": 0.05, "max_positions": 20, "reentry": "a stock already held is not entered again"},
+  "costs": {
+    "slippage_bps": {"gross": 0.0, "base": 2.0, "stress": 5.0, "harsh": 10.0},
+    "commission": 0.0,
+    "sell_fee_bps": 0.3,
+    "borrow": {"base": 0.005, "stress": 0.03, "harsh": 0.03}
+  },
+  "out": "runs/generator",
+  "ledger": {"capital": 100000.0, "slippage": 0.0002, "stress_slippage": 0.0005, "borrow": 0.005},
+  "batch_size": 20,
+  "shelf_cap": 20,
+  "controls": 20,
+  "gates": {
+    "development": {"min_entries": 100, "deflated_sharpe_min": 0.95, "stress_sharpe_above": 0.0},
+    "heldout": {"alpha_t_floor": 2.0, "family_alpha": 0.05, "harsh_sharpe_min": 0.0},
+    "forward": {"min_ledger_sessions": 120, "t_floor": 2.0, "family_alpha": 0.05}
+  },
+  "prior_trials": 44,
+  "prior_trials_basis": "34 single-stock round variant runs (rounds 1-7 and 3b, as counted in docs/protocols/stock-events-round7.md), 3 stock-relationships variants, 4 stock-factors variants, the 2 stock rules in the strategy catalogue's stock_dip.py (rsi2, ibs) and the 1998-2015 rerun of stock_rsi2"
+}

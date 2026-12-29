@@ -1,0 +1,28 @@
+{
+  "name": "groups of related S&P 500 stocks from 2016-2020 residual returns",
+  "registered": "2026-10-24",
+  "membership": {
+    "path": "data/sp500-membership/history-20261019.csv",
+    "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  },
+  "data": {"total_return": "data/sp500-daily-2015-2025-all"},
+  "build": {"start": "2016-01-04", "end": "2020-12-31"},
+  "rules": {
+    "min_coverage": 0.95,
+    "share_class_correlation": 0.95,
+    "linkage": "average, on 1 - residual correlation",
+    "max_size": 30,
+    "min_size": 8,
+    "min_mean_correlation": 0.25,
+    "min_member_correlation": 0.15,
+    "min_year_correlation": 0.15
+  },
+  "thresholds_chosen": "24 October 2026, from the number and size of groups each setting gave (0.15-0.30 tried); no strategy return had been computed",
+  "bellwether": {"rule": "highest dollar volume over the previous 60 sessions among current members", "window": 60},
+  "successors": {
+    "ABC": ["COR"], "ANTM": ["ELV"], "BLL": ["BALL"], "FB": ["META"], "FISV": ["FI", "FISV"],
+    "FLT": ["CPAY"], "NLOK": ["GEN"], "PEAK": ["DOC"], "PKI": ["RVTY"], "RE": ["EG"],
+    "WLTW": ["WTW"]
+  },
+  "successors_rule": "a ticker leaving the index and one joining within 5 sessions whose returns over the previous 79 sessions correlate above 0.99, checked by hand as the same company renamed; mergers (UTX-RTX, DWDP-DD, WRK-SW) are not successors"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "risk-balanced core with trend overlay",
+  "registered": "2026-10-18",
+  "symbols": ["SPY", "QQQ", "IWM", "DIA", "EFA", "EEM", "TLT", "IEF", "HYG", "LQD", "GLD",
+              "SLV", "USO", "UNG", "UUP", "XLE"],
+  "rules": {
+    "vol_lookback": 60,
+    "trend_lookback": 250,
+    "core_share": 0.5,
+    "rebalance": "last session of each month, traded at the next open"
+  },
+  "history": {
+    "total_return": "data/daily-2016-2025",
+    "price": "data/daily-2016-2025-split",
+    "splits": {
+      "validation": ["2023-01-01", "2024-06-30"],
+      "test": ["2024-07-01", "2025-12-31"]
+    }
+  },
+  "holdout": {
+    "total_return": "data/daily-2016-2026-08",
+    "price": "data/daily-2016-2026-08-split",
+    "window": ["2026-01-01", "2026-08-31"]
+  },
+  "pass": {
+    "min_base_sharpe": 0.0,
+    "stress_net_pnl_positive": true,
+    "beat_passive_sharpe": true
+  },
+  "costs": {
+    "slippage_bps": {"base": 0.5, "stress": 2.0},
+    "commission_per_share": 0.0035,
+    "minimum_commission": 0.35,
+    "service_tax_rate": 0.09,
+    "other_fees_per_share": 0.001,
+    "reference_order_notional": 25000
+  },
+  "portfolio": {
+    "initial_equity": 100000,
+    "min_trade_notional": 100,
+    "borrow_rate": 0.03
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "noise_band_x3_watch: noise-band round 2's X3 (SPY-QQQ agreement), watched forward on paper",
+  "registered": "2026-10-27",
+  "status": "failed development (cdd93d5 registration, 67e9c45 results): stress Sharpe 0.30 against SPY's 0.86; watched, not traded",
+  "rule": "X3-index-agreement exactly as registered in config/noise_band_round2.json at cdd93d5 and run by intraday_research/noise_band2.py, no parameter changed",
+  "orders": "none; the book places no orders and reads no account",
+  "start_session": "2026-10-27",
+  "start_rule": "the first full New York session after this registration was committed; nothing earlier is booked",
+  "equity": 100000.0,
+  "round2": "config/noise_band_round2.json",
+  "costs": "base and stress from round 2's measured friction (SPY 0.5/1.0 bp, QQQ 0.5106/1.0212 bp a side) and its fee schedule",
+  "benchmark": "SPY's total return over the same sessions (Alpaca daily bars, adjustment all)",
+  "data": "each run fetches SPY and QQQ 1-minute SIP bars (raw) for every completed session since the last booked one plus 30 sessions before, and SPY and QQQ cash dividends from Alpaca; read-only GETs",
+  "sessions": "round 2's rule: a session counts if at most 5% of its regular minutes have no bar and the first and last have one. A session either symbol does not count for, or without 15 counted sessions of history, is booked flat as skipped with the reason, as round 2 scores such a day",
+  "schedule": "run at the start of the hourly dashboard job (com.zk.paper-dashboard); a session is booked once its close is 20 minutes old, and missed sessions are caught up",
+  "pass_rule": "Reviewed after 250 booked sessions (skipped sessions count, as flat days). It becomes a candidate for a paper account only if its stress Sharpe is at or above SPY's over the same sessions and its alpha t (daily OLS on SPY, Newey-West, 5 lags) is at least 2.0. Otherwise it stays failed. No parameter is changed during or after the watch.",
+  "sha256": {
+    "intraday_research/noise_band.py": "f58f8e6e70269f770b786e6d34c79bb8bc148e6d33c72093a8d97673fc7b011d",
+    "intraday_research/noise_band2.py": "3705cf282317c6a6a54f81de83a2e0e4d2e4f213b1efb2a6fb479e928333cb16",
+    "intraday_research/noise_band_watch.py": "fa078e554dcca06d64ddb8565c42cbc9e9e3602849a84b488b36bd63ea871b25",
+    "config/noise_band_round2.json": "227a8a23be6f85e72b9aa827eecd4c00465c2dc1d79a03e6cbd1ee4d8cbde639"
+  }
+}

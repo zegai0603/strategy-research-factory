@@ -1,0 +1,318 @@
+{
+  "reviewed_on": "2026-10-02",
+  "entries": [
+    {
+      "id": "etf-catalogue",
+      "evidence_end": "2023-11-30",
+      "stage": "development",
+      "strategies": [
+        {"family": "opening_range", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [15, 30, 60]},
+        {"family": "trend", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [3, 6, 12]},
+        {"family": "vwap_reversion", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [0.0015, 0.003, 0.006]},
+        {"family": "relative_value", "symbols": ["SPY", "QQQ"], "parameters": [0.0015, 0.003, 0.006]},
+        {"family": "failed_breakout", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [15, 30]},
+        {"family": "cross_section_momentum", "symbols": ["SPY", "QQQ", "IWM"], "parameters": [30, 60]},
+        {"family": "late_momentum", "symbols": ["SPY", "QQQ", "IWM"], "parameters": [0.001, 0.002]},
+        {"family": "compression_breakout", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [0.5, 0.75]},
+        {"family": "volume_shock_reversal", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [2, 3]},
+        {"family": "same_slot_momentum", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [0.0005, 0.001]}
+      ],
+      "finding": "24 variants (including the 12 original baseline variants), plus one fixed mixture control, were screened on 51 scored sessions across October 2019, March 2020, June 2022 and November 2023. None qualified. Opening range, relative value, cross-sectional/late/same-slot momentum and compression breakout were negative even before modeled costs on the saved quantities. Trend and VWAP had positive before-cost contributions overwhelmed by costs. Failed breakout 15 had positive base P&L but failed robustness/concentration gates; 30 lost. Volume reversal 2 lost after costs; 3 was already negative before costs. Limited coverage also failed the history gate; these are not 24 proven-useless mechanisms.",
+      "remaining_question": "Any revisit needs a specific unresolved economic, cost or coverage question. Reproductions, controls and cost stresses are not independent discoveries. Exact rules and attribution remain in the linked study records.",
+      "sources": ["docs/studies.md", "docs/protocols/strategy-catalogue.md", "docs/protocols/context-catalogue.md"]
+    },
+    {
+      "id": "etf-context",
+      "evidence_end": "2023-11-30",
+      "stage": "development",
+      "strategies": [
+        {"family": "prior_close_reversal", "symbols": ["SPY", "QQQ", "IWM"], "parameters": [0.003, 0.006]},
+        {"family": "prior_day_continuation", "symbols": ["SPY", "QQQ", "IWM"], "parameters": [0.005, 0.01]},
+        {"family": "relative_volume_selection", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [1.5, 2]},
+        {"family": "stock_bond_rotation", "symbols": ["SPY", "TLT"], "parameters": [0.001, 0.002]},
+        {"family": "post_fomc_drift", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [0.001, 0.002]},
+        {"family": "opening_range", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [30], "role": "control"},
+        {"family": "trend", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [12], "role": "control"},
+        {"family": "vwap_reversion", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [0.0015], "role": "control"},
+        {"family": "relative_value", "symbols": ["SPY", "QQQ"], "parameters": [0.003], "role": "control"},
+        {"family": "failed_breakout", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [15], "role": "control"}
+      ],
+      "finding": "Five new mechanisms/ten variants were evaluated on 67 scored sessions in the same four previously seen months, with five old configurations as controls. None qualified. Both relative-volume variants had small positive base P&L on only five and nine active days. Prior-close reversal, prior-day continuation, stock-bond rotation and post-FOMC variants were negative before modeled costs; only two FOMC announcements were scored. Among controls, failed breakout 15 remained positive but fragile; opening range and relative value were negative before costs; trend and VWAP had positive before-cost contributions overwhelmed by costs. Sparse observations cannot establish event-strategy robustness.",
+      "remaining_question": "Separate economic weakness from insufficient events. The subsequent relative-volume extension is recorded separately. Do not count control bridge runs as new candidates.",
+      "sources": ["docs/studies.md", "docs/protocols/context-catalogue.md"]
+    },
+    {
+      "id": "relative-volume-extension",
+      "evidence_end": "2024-06-30",
+      "stage": "development",
+      "strategies": [
+        {"family": "relative_volume_selection", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": [1.5, 2]}
+      ],
+      "finding": "The unchanged 1.5x and 2x rules lost $1,065.47 and $887.38 over 212 scored sessions in Q4 2018, Q2 2020, Q3 2022 and Q2 2024. Both were negative in every block and all four execution scenarios. Q3 2022 coverage was 79.661%, below the 80% gate, so the full registered-sample conclusion remains inconclusive.",
+      "remaining_question": "These exact rules are archived without further tuning. Another proposal must explain what material question new evidence would resolve; a different threshold alone does not erase these losses or the coverage limitation.",
+      "sources": ["docs/studies.md", "docs/protocols/relative-volume.md"]
+    },
+    {
+      "id": "etf-recent-replay",
+      "evidence_end": "2025-12-31",
+      "stage": "development-replay",
+      "strategies": [
+        {"family": "opening_range", "symbols": ["SPY", "QQQ", "IWM"], "parameters": [30]},
+        {"family": "trend", "symbols": ["SPY", "QQQ", "IWM"], "parameters": [12]},
+        {"family": "vwap_reversion", "symbols": ["SPY", "QQQ", "IWM"], "parameters": [0.0015]}
+      ],
+      "finding": "The fixed equity-index pool used the lagged liquidity selector. On 243 scored 2025 sessions, opening range 30 earned $1,137.91 in base but lost $4,484.14 in the worst stress; trend 12 lost $36,656.84 and VWAP 15 bps lost $24,462.48 in base. None qualified. Older replay windows failed 90% coverage. This repeats existing baseline rules, not independent evidence.",
+      "remaining_question": "Identify what changes the economic or execution hypothesis before allocating another experiment. Repeating these rules for workflow verification must be labelled reproduction.",
+      "sources": ["docs/discovery-review-20260911.md", "docs/agent-workflow.md"]
+    },
+    {
+      "id": "tlt-event-development",
+      "evidence_end": "2025-12-31",
+      "stage": "development-after-pilot",
+      "strategies": [
+        {"family": "auction_concession_reversal", "symbols": ["TLT"], "parameters": [5, 10]},
+        {"family": "cpi_opening_continuation", "symbols": ["TLT"], "parameters": [15, 30]}
+      ],
+      "finding": "The positive auction pilot did not persist. All four unchanged 2025 configurations lost in base and failed advancement gates, with only 6-8 active days each. Auction 5-minute had a small positive before-cost contribution overwhelmed by costs; the other three were already negative before those costs. The later frozen 24-window spread check passed without rerunning strategies or reversing economic decisions.",
+      "remaining_question": "Retire these exact configurations from advancement; the sparse sample does not disprove Treasury auction or macro mechanisms generally. Actual fills, impact, historical fees and borrow remain unverified. TLT is not the auctioned Treasury or an exact Treasury-futures proxy.",
+      "sources": ["docs/event-development-results-20260911.md", "docs/discovery-review-20260912.md", "docs/protocols/event-development-screen.md"]
+    },
+    {
+      "id": "uso-eia-pilot",
+      "evidence_end": "2025-03-12",
+      "stage": "pilot-only",
+      "strategies": [
+        {"family": "eia_closing_continuation", "symbols": ["USO"], "parameters": [30]}
+      ],
+      "finding": "One fixed rule follows the EIA release half-hour move at the 15:30 decision and flattens at 15:50. Seven dates included four active releases and three controls. Accounting/timing passed; all four scenarios lost, with base P&L -$34.07. Four active dates are mechanics evidence, not a statistical economic screen. Resolving 225 missing minutes required independent trade evidence.",
+      "remaining_question": "The later uso-eia-development entry resolves the nominated full-2025 economic screen and fixed quote check; do not repeat this mechanics pilot as new evidence. The discovery nomination reserved through 219, followed by execution through 220. USO cannot substitute for CL/MCL futures accounting.",
+      "sources": ["docs/gold-commodity-index-review-20260913.md", "docs/protocols/commodity-pilot.md", "docs/discovery-review-20260914.md", "docs/protocols/uso-development-handoff.md"]
+    },
+    {
+      "id": "uso-eia-development",
+      "evidence_end": "2025-12-31",
+      "stage": "development-after-pilot",
+      "strategies": [
+        {"family": "eia_closing_continuation", "symbols": ["USO"], "parameters": [30]}
+      ],
+      "finding": "The unchanged full-2025 screen lost $955.78 in base, $1,819.43 with doubled costs/borrow, $836.99 with three-minute delay and $1,144.40 with half liquidity. All quarters lost; base same-fill contribution before recorded fees/borrow/impact was -$125.10. All 250 sessions were resolved with independent evidence for 552 absent minutes; 245 sessions scored, 44 eligible event dates scored and 43 days traded. Accounting and eight fixed quote windows passed. The seven-date base regression reproduced the pilot and is not independent evidence.",
+      "remaining_question": "Do not advance or tune this exact configuration. A revisit needs a materially new source-supported economic or execution question, not a nearby parameter or a favorable extension. These losses do not reject every USO/EIA mechanism. Impact, executable depth, historical fees and short availability remain unverified. Conservative comparison floor is 220.",
+      "sources": ["docs/uso-development-results-20260914.md", "docs/protocols/uso-development-handoff.md"]
+    },
+    {
+      "id": "mnq-designs",
+      "evidence_end": null,
+      "stage": "untested-data-and-implementation-blocked",
+      "strategies": [
+        {"family": "mnq_ma_cross", "symbols": ["MNQ"], "parameters": [6, 12]},
+        {"family": "mnq_opening", "symbols": ["MNQ"], "parameters": [0, 0.1]},
+        {"family": "mnq_failed_breakout", "symbols": ["MNQ"], "parameters": [0, 0.1]}
+      ],
+      "finding": "Six defined variants have not been backtested on futures. The 0/0.1 parameters are ATR buffer/penetration fractions. MNQ MA crossing is different from the ETF trend state rule. Data metadata estimates establish acquisition feasibility only; ETF losses are not MNQ results.",
+      "remaining_question": "Need contract-level history, definitions, quotes, calendars/rolls and validated futures accounting. The purchase budget remains zero. Preserve the exact design until these prerequisites are resolved.",
+      "sources": ["docs/protocols/nasdaq-futures.md", "docs/gold-commodity-index-review-20260913.md"]
+    },
+    {
+      "id": "mes-opening-drift",
+      "evidence_end": "2025-12-31",
+      "stage": "discovery-deprioritized-not-backtested",
+      "strategies": [
+        {"family": "europe_open_drift", "symbols": ["MES"], "parameters": [0, 0.005]}
+      ],
+      "finding": "The proposed unconditional/prior-US-selloff variants remain untested locally. A July 2026 author update reports disappearance of the 02:00-03:00 ET effect in 2021-2025. The proposed 08:00-09:00 London window also mismatches that source window, with daylight-saving complications. These are adverse mechanism/timing findings, not losses from an exact MES simulation.",
+      "remaining_question": "Resolve source timing and justify any new hypothesis before revisiting. Futures history and accounting remain missing; do not generalize this decision to all MES strategies.",
+      "sources": ["docs/discovery-review-20260911.md", "docs/discovery-review-20260912.md"]
+    },
+    {
+      "id": "allocation-rebalancing",
+      "evidence_end": "2025-12-31",
+      "stage": "discovery-replication-blocked",
+      "strategies": [
+        {"family": "allocation_rebalancing", "symbols": ["ES", "ZN"], "parameters": []}
+      ],
+      "finding": "A distinct stock/bond rebalancing lead remains untested. The inspected research uses equity and 10-year Treasury futures and next-day returns. TLT is not interchangeable with ZN; no intraday adaptation or local strategy P&L has been evaluated. The evidence boundary conservatively includes the 2025 research/data feasibility review.",
+      "remaining_question": "Reconcile signal/reset indexing, same-contract returns, rolls and settlement conventions for faithful replication. The paper's holding horizon exceeds the current intraday scope; extending that scope or purchasing data needs separate authorization.",
+      "sources": ["docs/discovery-review-20260912.md", "docs/gold-commodity-index-review-20260913.md"]
+    },
+    {
+      "id": "other-reviewed-leads",
+      "evidence_end": "2025-12-31",
+      "stage": "discovery-only-mixed-readiness",
+      "strategies": [
+        {"family": "etf_creation_redemption", "symbols": ["SPY", "QQQ", "IWM", "TLT", "GLD"], "parameters": []},
+        {"family": "russell_reconstitution", "symbols": ["IWM"], "parameters": []},
+        {"family": "pre_fomc_drift", "symbols": ["SPY"], "parameters": []},
+        {"family": "month_end_treasury_demand", "symbols": ["TLT"], "parameters": []},
+        {"family": "fx_fixing_reversal", "symbols": [], "parameters": []},
+        {"family": "leveraged_etf_closing", "symbols": [], "parameters": []},
+        {"family": "gold_fixing", "symbols": ["GLD", "GC", "MGC"], "parameters": []},
+        {"family": "commodity_intraday_momentum", "symbols": ["USO"], "parameters": []},
+        {"family": "gold_macro_announcements", "symbols": ["GLD", "GC", "MGC"], "parameters": []},
+        {"family": "stock_events", "symbols": [], "parameters": []}
+      ],
+      "finding": "These are research leads, not implemented rules or additional simulated variants. ETF flows need timestamped NAV/share/flow history; stock events and Russell changes need point-in-time membership/events and auction data. Pre-FOMC evidence weakened; month-end Treasury holding horizons do not establish an intraday rule. FX liquidity-provider results require different execution. Leveraged-ETF flow offsets weaken naive rebalance proxies. Gold fixing price discovery is not a directional signal; gold news reaction may precede a delayed entry. Generic commodity momentum overlaps tested families, while the later specific USO EIA pilot is a separate entry.",
+      "remaining_question": "No exact executable parameters were selected. Check each source-specific timing, exposure and missing-input issue before nominating a rule. Empty symbols mean no exact universe selected; listed symbols are contemplated exposures, not a tested universe. Readiness and adverse literature must not become blanket profitability labels.",
+      "sources": ["docs/discovery-review-20260911.md", "docs/discovery-review-20260912.md", "docs/gold-commodity-index-review-20260913.md"]
+    },
+    {
+      "id": "spy-gap-reversal-nomination",
+      "evidence_end": "2025-01-08",
+      "stage": "discovery-nomination-implementation-blocked",
+      "strategies": [
+        {"family": "overnight_gap_reversal", "symbols": ["SPY"], "parameters": [30]}
+      ],
+      "finding": "One sign-only overnight-gap reversal rule is nominated, not implemented or simulated. Entry/exit decisions are 09:35/10:00 ET; normal latency and partial fills apply. Source evidence supports an opening-half-hour predictive association, not this exact adaptation. Existing prior-close reversal instead uses the previous final-hour move and opening confirmation, so it is not an exact duplicate. Four fixed pilot/context dates have full bars; six fixed quote windows returned 5,170 records after two same-window cap retries. Those checks do not prove a tradable edge or price-basis/borrow readiness. Conservative reservation floor is now 221; no new backtest occurred.",
+      "remaining_question": "Verify comparable price adjustments and point-in-time corporate-action exclusions, then implement/test causal adjacent-session context through the actual pilot path and register a fresh pilot-only environment. January 6-8, 2025 are fixed pilot dates with January 3 non-trading context. Do not repeat discovery, silently run the blocked nomination, inspect 2026 prices, or jump to a full-year screen. A pilot-ready shortlist remains empty until prerequisites are met.",
+      "sources": ["docs/discovery-review-post-uso-20260914.md", "docs/protocols/spy-gap-reversal-handoff.md"]
+    },
+    {
+      "id": "spy-gap-retrospective-pilot",
+      "evidence_end": "2025-01-08",
+      "stage": "pilot-only-retrospective-mechanics",
+      "strategies": [
+        {"family": "overnight_gap_reversal", "symbols": ["SPY"], "parameters": [30]}
+      ],
+      "finding": "The fixed January 6-8 pilot completed under the user-authorized retrospective corporate-action amendment. January 3 supplied non-trading context. All four scenarios passed mechanics/accounting checks; 24 fills independently reconciled and every session ended flat. Net P&L: base -27.23 USD, double costs/borrow -53.77, delay three minutes +29.46, half liquidity -27.23. These three-day descriptive results do not qualify economics or select a preferred delay. Conservative comparison floor is 222; one new simulated variant. The original nomination and blocked readiness evidence remain preserved.",
+      "remaining_question": "No economic screen authorized. Point-in-time corporate-action coverage and historical bar revisions remain unverified; sampled raw endpoints do not resolve all price-basis/arrival questions. The pilot bypassed the five-session selector and did not prove short availability, executable depth or cost accuracy. Any development screen requires separate authorization and an explicit data-readiness decision; do not silently extend the retrospective pilot exception or tune the rule from these returns.",
+      "sources": ["docs/spy-gap-pilot-results-20260915.md", "docs/protocols/spy-gap-retrospective-pilot.md"]
+    },
+    {
+      "id": "spy-gap-retrospective-development",
+      "evidence_end": "2025-12-31",
+      "stage": "development-retrospective-economic-failure",
+      "strategies": [
+        {"family": "overnight_gap_reversal", "symbols": ["SPY"], "parameters": [30]}
+      ],
+      "finding": "The separately authorized unchanged 2025 retrospective screen completed and independently reconciled 1,848 annual fills. All 250 sessions were complete, 245 scored, and all 231 otherwise eligible gap dates traded. Eight action-related and six shortened-session-related dates remained no-trade days. Net P&L: base -2062.01 USD, doubled costs/borrow -4158.96, three-minute delay -1906.01, half liquidity -2062.01; all four base quarters lost. Same-fill base before modeled impact/fees/borrow was -170.24. Adjusted p=1.0 at floor 223. The exact configuration fails economics. Three crossed quotes independently fail fixed quote readiness; retrospective actions and unverified historical borrow remain limitations, not additional economic-loss labels.",
+      "remaining_question": "Do not advance or tune this exact configuration from these results. This is not a blanket rejection of SPY or all gap strategies. A revisit needs distinct independent mechanism/data evidence and a separately reviewed hypothesis, not a selected threshold, delay or filter. Point-in-time actions, annual revision history, executable depth, historical fees and short availability remain unverified. No 2026 market prices, purchases or orders were used.",
+      "sources": ["docs/spy-gap-development-results-20260916.md", "docs/protocols/spy-gap-development-screen.md", "docs/protocols/spy-gap-development-authorization.md"]
+    },
+    {
+      "id": "post-uso-alternative-leads",
+      "evidence_end": "2025-12-31",
+      "stage": "discovery-only-mixed-readiness",
+      "strategies": [
+        {"family": "natural_gas_announcement_short", "symbols": ["NG", "UNG"], "parameters": []},
+        {"family": "country_etf_asynchrony", "symbols": [], "parameters": []},
+        {"family": "sector_index_lead_lag", "symbols": [], "parameters": []},
+        {"family": "hf_factor_market_prediction", "symbols": ["SPY"], "parameters": []},
+        {"family": "etf_overnight_microstructure", "symbols": [], "parameters": []}
+      ],
+      "finding": "Natural-gas source shorts from 90 minutes before to 30 minutes after storage releases and reports fading results; 09:00 entry for a standard release lies outside the regular cash session, and UNG is not the futures contract. Country-ETF asynchrony lacks matched NAV/FX/foreign-market inputs and an established same-session correction window. Sector price discovery does not establish delayed net-profit predictability. A credible 15-minute ML factor study uses 272 portfolios over 1996-2020; required causal predictors are not local. Overnight ETF microstructure evidence cautions against naive close/open-price backtests; its overnight holding rule is out of scope. No local strategies or exact parameters were evaluated. The evidence boundary is conservatively capped at the reviewed 2025 metadata horizon, not a claim that all papers use 2025 data.",
+      "remaining_question": "Keep each lead distinct and reopen upon its specified source/timing/data prerequisite, not an arbitrary ticker, lag or cheap predictor substitution. No ML discovery scheduler, futures expansion, overnight mandate or data purchase was authorized. Missing inputs and source mismatch are not proof of unprofitability.",
+      "sources": ["docs/discovery-review-post-uso-20260914.md"]
+    },
+    {
+      "id": "post-spy-three-lead-review",
+      "evidence_end": "2025-12-31",
+      "stage": "discovery-only-data-and-timing-gated",
+      "strategies": [
+        {"family": "post_earnings_intraday_drift", "symbols": [], "parameters": []},
+        {"family": "closing_auction_imbalance", "symbols": [], "parameters": []},
+        {"family": "month_end_treasury_demand", "symbols": ["TLT"], "parameters": []}
+      ],
+      "finding": "A focused three-lead review yielded zero nominations, registrations or simulations; floor remains 223. Earnings elaborates the existing stock_events lead: historical first-public-release times, causal surprise inputs and universe membership were not established, and the inspected drift paper's intraday entries hold through the next earnings announcement. Measured auction imbalance is distinct from price-only late momentum, but the inspected 15:50/15:55-close windows conflict with the engine's last-ten-minute liquidation and absent auction fill model; a free full-2025 feed was not established. Treasury month-end is an explicit revisit: daily multi-day Treasury evidence and a 15:00 volume spike still do not establish a same-session TLT rule. No exact parameters or stock universe were selected. The evidence boundary conservatively includes 2025 local metadata, not newly simulated returns.",
+      "remaining_question": "Retain these as conditional research leads, not negative profitability labels. Reopen earnings on verified historical event/surprise/universe inputs and an intraday rationale; auction imbalance on compatible data and separately approved execution timing; Treasury month-end on evidence supporting its specific intraday instrument adaptation. Check related other-reviewed-leads and catalogue history despite different family names. Do not recycle these leads without new evidence, tune the failed SPY rule, purchase data, broaden the holding mandate or access the 2026 holdout automatically.",
+      "sources": ["docs/discovery-review-post-spy-20260917.md", "docs/discovery-review-20260912.md"]
+    },
+    {
+      "id": "cross-asset-ml-feasibility",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-data-and-access-blocked",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "Research-backed 2025 adaptation specified from Huddleston, Liu and Stentoft: constituent-return inputs, SPY-only trading, one delayed five-minute target, elastic net/random forest and causal controls. No model trained or economic comparison performed; floor remains 223. Local Parquet inventory contains six ETF symbols, not the required broad stock panel or historical membership. Annual five-ETF keys and hashes pass the scoped check; price-basis/revision fidelity is not thereby verified. Two Alpaca bar probes and one quote probe returned internal errors. The alternative historical fund-holdings provider reported zero credits. These are missing inputs/access, not economic failures. Evidence end reflects previously examined 2025 local metadata, not ML performance.",
+      "remaining_question": "Resolve historical constituent/security identity and SIP access within the zero-purchase budget, then audit data and implement the frozen causal feature/training adapter before separate registration/run authorization. Do not replace inputs with current winners or the five ETFs, claim exact paper replication, train RL, change horizons based on returns, or touch 2026 prices. Related sector-index lead-lag and factor-portfolio leads remain distinct and untested. The specification is not an executable family in the current CLI.",
+      "sources": ["docs/protocols/cross-asset-ml-discovery.md"]
+    },
+    {
+      "id": "cross-asset-ml-free-source-audit",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-sip-probed-universe-unqualified",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "Historical SIP access now works for bounded 2025 probes despite a further multi-symbol transport error: a full AAPL session has 390 valid contiguous bars; SPY's fixed one-second quote range yields 1065 uncapped records after retaining capped 100/1000 responses. One crossed and 36 locked quotes are retained; this is not the protocol readiness sample. A pinned December 2024 public snapshot has 503 symbols and 500 issuer CIKs; verified December replacements give a provisional 503-symbol start-of-2025 list. Seven 2025 membership change groups agree with primary announcements. Public sources also contain date conflicts and lack a qualified security/availability master. No model, P&L, purchase, registration or 2026 price read; floor remains 223. Evidence end conservatively reflects reviewed 2025 membership metadata, not strategy performance.",
+      "remaining_question": "Finish baseline completeness, historically known membership and security-level identity/symbol reconciliation, including share classes, delisted names, Paramount and spin-offs, before accepting a universe. Acquire and audit the broad 2025 raw/comparable SIP panel; one working session is not annual coverage. Existing REST credentials are absent but the connector works, so do not mislabel this as a subscription paywall. The frozen protocol is unchanged and remains unimplemented/untrained. No automatic feed/universe substitution, scientific relaxation, holdout release or data purchase is authorized.",
+      "sources": ["docs/free-source-audit-20260918.md", "docs/protocols/cross-asset-ml-discovery.md"]
+    },
+    {
+      "id": "cross-asset-ml-acquisition-edge-probe",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-acquisition-semantics-unqualified",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "Fixed 2025 SIP identity/acquisition probes recovered separate GOOG/GOOGL classes, BRK.B, historical DFS and FI/FISV. FI and historically mapped FISV return the same November 10 observations apart from label; unmapped FISV is empty before the rename. A deliberately capped five-symbol response returns only AAPL, while single-symbol reads recover all five names. DFS has 24/30 observed slots; all six nonzero missing-minute probes are empty after six equal-bound calls failed. No gaps filled or constituent excluded. All 244 returned bars, including repetitions, pass structural checks. No new labels, model, strategy evaluation, purchase, order or 2026 market-price read; floor remains 223.",
+      "remaining_question": "Resolve raw adjustment, pagination visibility and missing-bar provenance; complete historical security/membership reconciliation before annual stock acquisition and separately authorized ML implementation. Do not infer no trading from connector errors, interpret a below-cap response as complete, drop difficult names, or impose the ETF shared-session drop rule on the frozen predictor missingness policy. Direct REST credentials are unconfigured, not evidence of a subscription requirement. This diagnostic is not an accepted training dataset or a negative profitability result.",
+      "sources": ["docs/acquisition-probe-20260919.md", "docs/free-source-audit-20260918.md", "docs/protocols/cross-asset-ml-discovery.md"]
+    },
+    {
+      "id": "cross-asset-ml-idea-first-validation",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-first-fold-data-coverage-blocked",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "Authorized Contextual Alpaca credentials restored raw SIP access. The initial 12-request probe reproduced 234 bars; all 110 trades in six DFS gaps were odd lots, consistent with documented OHLC eligibility. Full baseline reconciliation covers 503 unique ISINs; all nine cutoff cohorts match the dated event reconstruction, with 517 distinct securities. Annual acquisition then reached 1427 successful pages and 13578103 structurally checked bars (289820972 compressed bytes), but remains incomplete. Of 132 completely acquired first-fold members, 76 fail the unchanged 95% six-contiguous-minute feature-coverage rule. Even all 371 unmeasured members perfect gives 427 survivors, below 453 required. Independent raw-chain replay confirmed this non-statistical upper bound, so remaining downloads stopped. No model, label, strategy evaluation, purchase, order or 2026 price read; floor remains 223. This is current-source/protocol data infeasibility, not failed ML economics or proof that all candle strategies/free sources fail.",
+      "remaining_question": "Root data preparation remains blocked on a scientifically justified data-definition/source decision, not credentials or merely unfinished collection. Do not resume redundant same-basis downloads, relax the six-minute/95%/90% gates, splice PARA into PSKY, select winners or build ML automatically. A proposed next research step is to audit a fixed five-minute-bar sampling/missingness convention against the reference paper before separately approving one protocol revision; it is not an established remedy. Complete annual data, later-fold and quote checks still remain. Preserve the cutoff-only PSKY timing bound and Galt source-quality caveat. Separate implementation/registration/run authorization remains required; no new platform or holdout release.",
+      "sources": ["docs/idea-first-validation-20260920.md", "docs/agent-workflow.md", "docs/protocols/cross-asset-ml-discovery.md"]
+    },
+    {
+      "id": "cross-asset-five-minute-feasibility",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-partial-coverage-native-vwap-gate-blocked",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "One five-minute feature-only amendment was frozen before revised coverage and new data reads. Both adjacent completed same-session bins require an observed source close, without cross-bin fill and with at-most-five-minute source-bin age bounds. Historical membership and 95%/90% gates remain unchanged. Replaying 132 completed baseline members yields 125 passing and seven failing, versus 56 passing under the preserved original rule. This is partial nonrandom coverage, not a full 503-member qualification. Six GETs add 15058 compressed bytes; all 549 sampled native timestamps/OHLCV match local minute aggregation, while 449 VWAPs exceed frozen 0.0001 USD tolerance. Further acquisition stops under that frozen gate. Exact VWAP cause remains unresolved; stock VWAP is not used in close-return predictors. No labels, ML, economic tests, purchases, orders or 2026 prices; floor remains 223.",
+      "remaining_question": "Do not reject the close-return idea from an unused-field mismatch or silently waive the frozen gate. Consider a separately authorized field-level acquisition-contract revision that scopes constituent feature qualification to timestamp/OHLCV while retaining the stock-VWAP discrepancy and keeping SPY one-minute VWAP execution/selection checks binding; alternatively reconcile provider VWAP semantics. Neither has been applied. Only then resume the fixed remaining first-fold January-February check. Full-year inputs, later folds, quote readiness and separately scoped model implementation/registration/economic-run authorization still remain; no holdout release or further freshness/coverage tuning.",
+      "sources": ["docs/five-minute-feasibility-20260926.md", "docs/protocols/cross-asset-five-minute-amendment-20260926.md"]
+    },
+    {
+      "id": "cross-asset-first-fold-coverage",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-partial-coverage-request-budget-blocked",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "A separately authorized field-scope decision allows constituent close-feature acquisition on the existing exact timestamp/OHLCV cross-check, while preserving unresolved stock-VWAP differences and every SPY requirement. The fixed January-February 2025 remainder run stops at 350 cumulative requests: six prior cross-check GETs plus 344 successful new GETs. Twenty-two of 38 batches complete; one is partial and 15 unrequested. Adding 220 newly complete identities to 132 cached profiles yields 352 checked, 331 passing and 21 failing the unchanged 2705/2847 observed-feature threshold. The 151 unresolved identities are not failures; at most 482 survivors remains possible versus 453 required. New raw storage is 18326705 compressed bytes. UTC receipts show at most 29 requests per rolling minute; exact 2.1-second monotonic spacing cannot be independently reconstructed. No full-cohort qualification, labels, model, economic test, purchase, order or 2026 price read; floor remains 223.",
+      "remaining_question": "Root remaining-stock coverage check is incomplete pending a user decision on a proposed 700-request cumulative ceiling; it has not been approved. Preserve every saved page and stopped receipt, and require append-only exact-cursor continuation without resetting earlier request counts. Do not change the universe, dates, 64 MiB cap, sampling, freshness or coverage gates, infer final survival from this acquisition-order subset, or treat a local transport budget stop as negative profitability evidence. Full-year inputs, later folds, SPY/quote readiness and separately scoped economic authorization remain outstanding. The conservative evidence boundary includes integrity reads of cached annual source pages, not new full-year acquisition.",
+      "sources": ["docs/first-fold-coverage-20260928.md", "docs/protocols/stock-vwap-scope-20260928.md"]
+    },
+    {
+      "id": "cross-asset-first-fold-coverage-resumed",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-first-fold-input-coverage-passes",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "The user separately approved raising the local cumulative request ceiling to 700 without changing scientific gates. Exact saved-cursor continuation completed all 16 pending batches/151 identities in 235 new HTTP 200 requests, bringing cumulative usage to 585 and compressed native raw evidence to 30884485 bytes (29.45 MiB). All 503 frozen first-fold members are now checked: 474 meet 2705/2847 observed-feature coverage (94.23%), exceeding 453 required, and 29 fail. SPY features and at least 451 of 474 retained stock features are observed at all 2847 January-February 2025 decisions; the minimum observed retained-stock count is 463. No prices or features were filled. New monotonic request gaps are at least 2.100047709 seconds; old UTC timing limitations remain. No label, fit, model, economic test, paid purchase, order or 2026 market-price read; floor remains 223.",
+      "remaining_question": "This completes only the approved first-fold training-input coverage check. Qualify remaining periods/later folds and SPY execution inputs under separately scoped acquisition before any separately authorized model implementation, registration or economics. Coverage is not predictive power or trading readiness. Preserve original six-minute-rule failure, all 29 amended-rule exclusions, unresolved stock-VWAP discrepancies and binding SPY VWAP/quote/selection requirements. Mixed September 28/October 1 retrieval vintages do not establish original arrival or revision fidelity; asynchronous closes may create false predictability. No further universe, freshness, threshold or holdout change is authorized. The conservative 2025-12-31 evidence boundary reflects cached annual-source integrity reads, not new whole-year acquisition.",
+      "sources": ["docs/first-fold-coverage-20261001.md", "docs/protocols/first-fold-request-extension-20261001.md", "docs/protocols/stock-vwap-scope-20260928.md"]
+    },
+    {
+      "id": "cross-asset-march-input-coverage",
+      "evidence_end": "2025-12-31",
+      "stage": "untested-method-adaptation-two-training-cohorts-and-march-input-coverage-pass",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "The separately approved March-first acquisition completes 42 stock cases and one full-2025 raw SIP SPY case in 369 HTTP 200 GETs and 22528254 compressed bytes (21.48 MiB), within fresh 700-request/64-MiB limits. Minimum monotonic request gap is 2.100020625 seconds and the rolling-minute maximum is 29. All 503 first-fold masks are preserved, retaining 474 January-February inputs; March validation has all 1533 joint observations, with at least 464 retained stock features observed versus 451 required. The independently refreshed March-cutoff cohort retains 474/503 over 4380 January-March decisions and has full joint availability, with at least 463 observed versus 451 required. Its retained list differs through historical membership and fixed coverage gates, not returns. The explicit raw SPY export contains every 96960 scheduled regular-session minute and matches the old file exactly in OHLC, volume and VWAP. No labels, models, returns or economic comparisons were computed; floor remains 223.",
+      "remaining_question": "Qualify uncovered April stock intervals and later folds under new bounded acquisition scope before the frozen ML implementation, registration and economic experiment. This batch did not acquire April-or-later stock data or quotes, restart the stopped annual job, change scientific gates or access 2026 prices. Raw-SPY value corroboration does not establish original feed arrival/revisions, eligible source conditions, quotes, impact, borrow, liquidity/exit readiness or profitability. Keep original six-minute failures, all exclusions, source discrepancies and earlier artifacts immutable; do not reuse the first fold's 474 names as the annual universe. The actual full-2025 SPY export and cached annual-source replay justify the conservative evidence-end date.",
+      "sources": ["docs/march-first-results-20261001.md", "docs/protocols/march-first-acquisition-20261001.md", "docs/annual-data-plan-20261001.md"]
+    },
+    {
+      "id": "cross-asset-march-ml-pilot",
+      "evidence_end": "2025-12-31",
+      "stage": "development-validation-selection-data-pilot-not-promising",
+      "strategies": [
+        {"family": "cross_asset_return_prediction", "symbols": ["SPY"], "parameters": [5]}
+      ],
+      "finding": "The separately authorized existing-data pilot actually fitted four fixed cross-asset ML settings and an own-SPY regression on 2847 January-February decisions, with training-only preprocessing, 474 fixed historical stock predictors and the amended five-minute features. All 1533 March observations qualify. All four settings have worse validation MSE than the zero forecast: elastic-net alpha 0.01 +6.3465%, alpha 0.1 +0.1357%, forest depth 3 +0.0669%, depth 6 +0.0871%; selected alpha 0.1/depth 3 also lose to own-SPY MSE and never cross the modeled no-trade hurdle, so remain cash. Alpha 0.01 base P&L is -2022.36 USD (-3557.88 doubled costs/borrow, -1720.51 three-minute delay, -2022.36 half liquidity), with same-fill reference-price contribution already -628.82 before costs. Depth 6 earns 14.64 base and 3.33 worst from one round trip on one day; choosing it by profit would override the frozen MSE rule. Raw bootstrap p=0.2692 and adjusted p=1.0 are descriptive on selection data. Both selected families fail bounded triage; no April download or advancement. Independently reconciled 1448 fills/196560 account-minutes, all 24 scenario accounts, 87 tests, and an exact five-fit/7665-forecast replay pass. Eight conservative comparison slots raise floor 223 to 231; replay is not new discovery. About 18.5 MiB added, with no new market-data request, credential read, purchase, account/order access or 2026 price read.",
+      "remaining_question": "Park this exact pilot rather than tune or acquire the full remaining year to rescue it. March is hyperparameter-selection/development data, not April or independent confirmation; one month cannot reject all candle ML or establish durable intraday profitability. A replacement needs a specific economic mechanism and a separately fixed bounded test. Historical quotes/fills, feed arrival/revisions, source conditions, impact and borrow remain unverified; asynchronous closes may create apparent signal. The larger edge search remains IN PROGRESS with no qualified candidate. Evidence end conservatively includes preserved full-2025 raw source integrity reads, not outcome calculations after March. Future comparisons must use at least floor 231.",
+      "sources": ["docs/cross-asset-march-pilot-results-20261002.md", "docs/protocols/cross-asset-march-pilot-20261002.md", "docs/protocols/cross-asset-ml-discovery.md"]
+    }
+  ]
+}

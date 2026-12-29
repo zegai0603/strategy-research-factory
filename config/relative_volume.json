@@ -1,0 +1,150 @@
+{
+  "study": "relative-volume-extension",
+  "symbols": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TLT",
+    "GLD"
+  ],
+  "initial_cash": 100000,
+  "gross_limit": 0.95,
+  "per_symbol_limit": 0.2,
+  "bar_minutes": 5,
+  "participation": 0.01,
+  "latency_minutes": 1,
+  "liquidation_minutes": 10,
+  "execution_floor_bps": {
+    "SPY": 1.2,
+    "QQQ": 1.3,
+    "IWM": 1.6,
+    "TLT": 1.6,
+    "GLD": 1.3
+  },
+  "range_cost_fraction": 0.1,
+  "periods": [
+    {
+      "name": "2018-10",
+      "start": "2018-10-01",
+      "end": "2018-10-31"
+    },
+    {
+      "name": "2018-11",
+      "start": "2018-11-01",
+      "end": "2018-11-30"
+    },
+    {
+      "name": "2018-12",
+      "start": "2018-12-01",
+      "end": "2018-12-31"
+    },
+    {
+      "name": "2020-04",
+      "start": "2020-04-01",
+      "end": "2020-04-30"
+    },
+    {
+      "name": "2020-05",
+      "start": "2020-05-01",
+      "end": "2020-05-31"
+    },
+    {
+      "name": "2020-06",
+      "start": "2020-06-01",
+      "end": "2020-06-30"
+    },
+    {
+      "name": "2022-07",
+      "start": "2022-07-01",
+      "end": "2022-07-31"
+    },
+    {
+      "name": "2022-08",
+      "start": "2022-08-01",
+      "end": "2022-08-31"
+    },
+    {
+      "name": "2022-09",
+      "start": "2022-09-01",
+      "end": "2022-09-30"
+    },
+    {
+      "name": "2024-04",
+      "start": "2024-04-01",
+      "end": "2024-04-30"
+    },
+    {
+      "name": "2024-05",
+      "start": "2024-05-01",
+      "end": "2024-05-31"
+    },
+    {
+      "name": "2024-06",
+      "start": "2024-06-01",
+      "end": "2024-06-30"
+    }
+  ],
+  "warmup_complete_sessions": 5,
+  "families": {
+    "relative_volume_selection": {
+      "parameters": [
+        1.5,
+        2.0
+      ],
+      "primary": 1.5
+    }
+  },
+  "scenarios": [
+    "base",
+    "double_costs_borrow",
+    "delay_3min",
+    "half_liquidity"
+  ],
+  "gates": {
+    "min_sessions": 60,
+    "min_coverage_each_period": 0.8,
+    "max_drawdown": 0.15,
+    "min_positive_periods": 3,
+    "max_top5_positive_day_share": 0.5,
+    "max_positive_period_share": 0.7,
+    "min_family_positive_fraction": 0.6666666666,
+    "familywise_alpha": 0.05
+  },
+  "bootstrap": {
+    "repeats": 9999,
+    "block_sessions": 5,
+    "seed": 20260911
+  },
+  "hypothesis_budget": 2,
+  "comparison_claims": 42,
+  "holdout_start": "2025-01-01",
+  "holdout_end": "2026-08-31",
+  "controls": [],
+  "cumulative_comparison_claims": 153,
+  "min_active_sessions": 20,
+  "halts": [],
+  "events": [],
+  "blocks": [
+    {
+      "name": "2018-Q4",
+      "start": "2018-10-01",
+      "end": "2018-12-31"
+    },
+    {
+      "name": "2020-Q2",
+      "start": "2020-04-01",
+      "end": "2020-06-30"
+    },
+    {
+      "name": "2022-Q3",
+      "start": "2022-07-01",
+      "end": "2022-09-30"
+    },
+    {
+      "name": "2024-Q2",
+      "start": "2024-04-01",
+      "end": "2024-06-30"
+    }
+  ],
+  "gap_repair_limit": 100
+}

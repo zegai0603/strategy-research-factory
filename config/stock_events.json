@@ -1,0 +1,96 @@
+{
+  "name": "single-stock factory round 1: quiet dips, group breakaways, bellwether spillover",
+  "registered": "2026-10-24",
+  "membership": {
+    "path": "data/sp500-membership/history-20261019.csv",
+    "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  },
+  "data": {
+    "bars": "data/sp500-daily-2015-2025-all",
+    "bars_sha256": "f2cbd46b228c26139674f3c30d0975eec349e6a9debe2565b48d2d254fb93bac",
+    "spy": "data/daily-2016-2025/SPY.parquet",
+    "groups": "config/stock_groups_2016_2020.json",
+    "groups_registration": "config/stock_groups.json",
+    "news": "data/alpaca-news-2015-2025",
+    "filings": "data/sec-filings-2015-2025",
+    "identity": "config/sec_identity.json"
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": ["2017-01-03", "2020-12-31"],
+    "heldout": ["2021-01-04", "2025-12-31"],
+    "final_check": {"window": ["2026-01-01", "2026-09-30"], "status": "reserved, not downloaded"}
+  },
+  "event_time": "a news article or filing counts for the first session whose 15:40 New York decision time is after it became public",
+  "dip": {
+    "rule": "stock_rsi2 exactly as in research/strategy-catalogue/stock_dip.py: eligible = member, traded, close > 5, at least 240 of the last 252 sessions with bars; candidates close > 200-session average and 2-day RSI < 10, lowest RSI first, 10 slots of 10% of equity; exit above the 5-session average, after 10 sessions, when no longer eligible, or after 15 sessions without a bar",
+    "loud": {
+      "gap": "the two overnight gaps of the dip (sessions t-1 and t) make up more than half of the two-day log decline log(C_t / C_t-2), which is negative",
+      "volume": "volume on session t or t-1 above 2 times the median of the 50 sessions before that session",
+      "news": "at least one news article or 8-K / 8-K/A counting for session t-1 or t"
+    },
+    "variants": {
+      "A1-quiet-gap": {"skip": "gap", "fill": "close"},
+      "A2-quiet-volume": {"skip": "volume", "fill": "open", "why_open": "session t's full volume is known only after the close, so the trade is at the next open and the plain rule it is compared with also trades at the next open"},
+      "A3-quiet-news": {"skip": "news", "fill": "close"}
+    },
+    "control": "20 seeds: on each session, the same number of candidates as the variant skipped are skipped at random among that session's candidates",
+    "comparator": "the plain stock_rsi2 rule, same fill"
+  },
+  "groups": {
+    "min_active": 5,
+    "excess": "a member's close-to-close total return less the mean of the other active members with a return that session",
+    "scale": "standard deviation of the member's daily excess return over the 60 sessions ending at t-3 (at least 50), times the square root of the window"
+  },
+  "breakaway": {
+    "window": 3,
+    "threshold": 3.0,
+    "rule": "z = sum of the last 3 daily excess returns / scale; at the close, short when z >= 3 and buy when z <= -3, fading the move back toward the group",
+    "quiet": {
+      "gap": "skip when the member's own overnight gaps less the other members' mean gaps, summed over the 3 sessions, are more than half of the 3-session excess move, in its direction",
+      "news": "skip when the member has at least one news article or 8-K / 8-K/A counting for sessions t-2, t-1 or t"
+    },
+    "variants": {
+      "B1-breakaway-gap": {"skip": "gap"},
+      "B2-breakaway-news": {"skip": "news"}
+    },
+    "control": "20 seeds: the same grouped stocks dealt at random into groups of the same sizes, then the same rule",
+    "threshold_note": "3 standard deviations rather than 2 so the rule trades rare extremes; chosen before any return was computed"
+  },
+  "spillover": {
+    "bellwether": "the active member with the highest dollar volume over the previous 60 sessions (close times volume, dividend-adjusted bars)",
+    "events": {
+      "C1-spillover-price": "the bellwether's overnight gap log(O_t / C_t-1) is at least 3 standard deviations of its previous 60 gaps, and its session return has the same sign and is at least 2 standard deviations of its previous 60 returns",
+      "C2-spillover-earnings": "the bellwether has an 8-K or 8-K/A listing item 2.02 counting for session t, and its session return is at least 1 standard deviation of its previous 60 returns"
+    },
+    "volume_note": "the plan's heavy-volume condition is left out of C1 because session t's volume is not known at the close decision",
+    "rule": "direction s = sign of the bellwether's session return; every other active member with s * r_peer < 0.5 * s * r_bellwether is bought (s > 0) or shorted (s < 0) at the close",
+    "control": "20 seeds: for each group and calendar year, the same number of event sessions placed on random sessions of that year when the bellwether traded, direction from its return that session"
+  },
+  "positions": {
+    "breakaway_and_spillover": {"weight": 0.05, "max_positions": 20, "hold_sessions": 5, "ranking": "largest |z| (B) or largest catch-up gap s * (r_bellwether - r_peer) (C) when slots are short", "reentry": "a stock already held is not entered again"},
+    "long_leg": "each B and C variant also reports its long entries alone as a long-only book; it may be used long-only only if the long-short variant passes development and the long book passes every held-out gate on its own"
+  },
+  "costs": {
+    "slippage_bps": {"gross": 0.0, "base": 2.0, "stress": 5.0, "harsh": 10.0},
+    "commission": 0.0,
+    "sell_fee_bps": 0.3,
+    "borrow": {"base": 0.005, "stress": 0.03, "harsh": 0.03},
+    "delay": "the same decisions filled at the next session's open with base slippage, reported for every variant"
+  },
+  "account": {"initial_equity": 100000},
+  "gates": {
+    "development": "gross mean daily return, 2017-2020, above every one of the variant's 20 controls; a variant that fails stops here and is not run on the held-out years",
+    "heldout": {
+      "scenario": "stress",
+      "sharpe_above_spy": 0.2,
+      "alpha_t_min": 2.0,
+      "alpha_t_method": "daily OLS on SPY total returns, Newey-West standard errors with 5 lags",
+      "alpha_positive_each_half": "2021-01-04 to 2023-06-30 and 2023-07-01 to 2025-12-31",
+      "dip_beats_plain_t_min": 2.0,
+      "dip_beats_plain_method": "Newey-West (5 lags) t statistic of the mean daily return difference, variant minus plain rule, stress costs"
+    },
+    "multiple_tests": "7 variants; the held-out run reports how many were run and how many pass"
+  },
+  "event_data_rules": "news and filing variants run only after the coverage report in docs/protocols/stock-events.md is published; a source whose share of member-days with any record falls below half of its 2021-2025 median in a year is not used for that year, and the variant's sessions in that year are left out of its statistics"
+}

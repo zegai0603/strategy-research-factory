@@ -1,0 +1,217 @@
+{
+  "name": "single-stock factory round 4: mid and small caps, peer breakaways and a learned ranker",
+  "registered": "2026-10-25",
+  "data": {
+    "snapshots": "data/symbol-directory-2015-2025",
+    "bars": "data/listed-daily-2016-2025b",
+    "changes": "data/alpaca-corporate-actions-2015-2025",
+    "spy": "data/daily-2016-2025/SPY.parquet",
+    "hashes": {
+      "snapshots_manifest": "data/symbol-directory-2015-2025/manifest.json",
+      "bars_manifest": "data/listed-daily-2016-2025b/manifest.json",
+      "bars": "data/listed-daily-2016-2025b/bars.parquet",
+      "changes_manifest": "data/alpaca-corporate-actions-2015-2025/manifest.json",
+      "name_changes": "data/alpaca-corporate-actions-2015-2025/name_changes.parquet",
+      "splits": "data/alpaca-corporate-actions-2015-2025/splits.parquet",
+      "spy": "data/daily-2016-2025/SPY.parquet"
+    },
+    "sha256": {
+      "snapshots_manifest": "a6de21244ebf62fe9c9a90191f536c3046a1a49b364ffe6484acb12d785508ff",
+      "bars_manifest": "eaa08dd11447323f49326b5ec65175d40e2bdd1ae0ec354335813e981d35a743",
+      "bars": "20005a1ce793c2ebf3eb5df2e1f4dd97cf54aeddf358f275065478b5790e4db7",
+      "changes_manifest": "8be4107296d9a241e1bdefbe29a3e52e53ea4bfa4c2b30696068f64c8e2288a8",
+      "name_changes": "a4c112fafcab31010a86c2f4047d0d36e1597dae6fa61022788646b1e1f30dfb",
+      "splits": "fc1bcdb76546751f0c6818f752d0a85d0f559393f782c9b65e217aa0f0d23fea",
+      "spy": "2415586f552c360dbc52d84098b937317150a534dac21ee93ea98379fb6d48b3"
+    }
+  },
+  "universe": {
+    "definition": "docs/listed-universe.md, commit e2d5987: US common stocks that are common on the session by the latest Nasdaq Trader snapshot, raw close at least 5 dollars, traded bars on 240 of the last 252 sessions, 60-session daily return standard deviation at least 0.3%, ranked by the 60-session median of raw close times raw volume",
+    "first_rank": 501,
+    "last_rank": 1500
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": [
+      "2017-01-03",
+      "2020-12-31"
+    ],
+    "heldout": [
+      "2021-01-04",
+      "2025-12-31"
+    ],
+    "final_check": {
+      "window": [
+        "2026-01-01",
+        "2026-09-30"
+      ],
+      "status": "reserved, not downloaded"
+    }
+  },
+  "decision": "at a session's close from bars through that close; fills at that close, or at the next open in the delay scenario",
+  "eligible": "a universe member that session with a bar and a half-spread estimate",
+  "peers": {
+    "k": 10,
+    "lookback": 252,
+    "min_obs": 200,
+    "min_peers": 5,
+    "rule": "on the first session of each month, each member's peers are the 10 other members of that session whose daily returns over the 252 sessions before it had the highest correlation with its own (missing returns as zero after removing each stock's mean); a member with fewer than 200 returns in that window gets no peers that month; the peers are fixed for the month, and every excess return and z for the month's sessions is computed with them, including the earlier sessions z needs",
+    "excess": "a member's close-to-close return (or overnight gap) less the mean of its peers that have one that session, when at least 5 do"
+  },
+  "breakaway": {
+    "window": 3,
+    "threshold": 3.0,
+    "rule": "z = sum of the last 3 excess returns / (standard deviation of excess returns over the 60 sessions ending 3 sessions earlier, at least 50, times sqrt 3); at the close, short when z >= 3 and buy when z <= -3, fading the move back toward the peers; largest |z| first",
+    "quiet": "skip when the 3-session sum of excess gaps has the move's sign and is more than half of the excess move (round 1's B1)",
+    "origin": "round 1's B1-breakaway-gap on fixed S&P groups beat 19 of 20 controls and earned its return on the short side; thresholds unchanged"
+  },
+  "learned": {
+    "variant": "K3-learned-ranker",
+    "target": "the member's return from close t to close t+20 less the mean of eligible members over the same span, as a cross-sectional rank in [0, 1]",
+    "features": [
+      "r1",
+      "r5",
+      "r20",
+      "r60",
+      "momentum_120_ex_20",
+      "gap",
+      "range1",
+      "range5",
+      "vol20",
+      "vol60",
+      "dist200",
+      "rsi2",
+      "volume_z_prev",
+      "log_dollar_volume_60",
+      "beta120",
+      "peer_r1",
+      "peer_r5",
+      "half_spread"
+    ],
+    "feature_definitions": "intraday_research/stock_events4.py ranker_features: round 2's price and volume inputs, peer-relative returns from the correlation peers, and the half-spread estimate; each ranked across eligible members each session to [0, 1], missing as 0.5; volume uses the previous session only",
+    "numbers": {
+      "every": 5,
+      "per_side": 5,
+      "horizon": 20
+    },
+    "model": {
+      "kind": "sklearn HistGradientBoostingRegressor",
+      "learning_rate": 0.05,
+      "max_iter": 300,
+      "max_depth": 3,
+      "min_samples_leaf": 1000,
+      "l2_regularization": 1.0,
+      "early_stopping": false,
+      "random_state": 0
+    },
+    "training": "refit before each calendar year on every 5th session from the first session with all features, using only sessions whose 20-session target ends before that year; no tuning (round 2's M1 settings)",
+    "portfolio": "each session the 5 highest and 5 lowest predictions are offered; the best one not already held on each side is entered",
+    "control": "20 seeds: the same refits with the target shuffled among members within each training session, then the same portfolio"
+  },
+  "variants": {
+    "K1-peer-breakaway": {
+      "text": "the breakaway rule, both sides",
+      "positions": {
+        "weight": 0.05,
+        "max_positions": 20,
+        "hold_sessions": 5
+      },
+      "windows": {
+        "development": [
+          "2017-01-03",
+          "2020-12-31"
+        ],
+        "heldout": [
+          "2021-01-04",
+          "2025-12-31"
+        ]
+      },
+      "control": "20 seeds: each member's 10 peers drawn at random from the other members each month, then the same rule"
+    },
+    "K2-peer-breakaway-shorts": {
+      "text": "the breakaway rule, shorts only",
+      "side": -1,
+      "positions": {
+        "weight": 0.05,
+        "max_positions": 20,
+        "hold_sessions": 5
+      },
+      "windows": {
+        "development": [
+          "2017-01-03",
+          "2020-12-31"
+        ],
+        "heldout": [
+          "2021-01-04",
+          "2025-12-31"
+        ]
+      },
+      "control": "as K1"
+    },
+    "K3-learned-ranker": {
+      "text": "the learned ranker, long and short",
+      "positions": {
+        "weight": 0.025,
+        "max_positions": 40,
+        "hold_sessions": 20,
+        "entries_per_side": 1
+      },
+      "windows": {
+        "development": [
+          "2018-01-02",
+          "2020-12-31"
+        ],
+        "heldout": [
+          "2021-01-04",
+          "2025-12-31"
+        ]
+      },
+      "control": "see learned.control"
+    }
+  },
+  "positions": {
+    "reentry": "a security already held is not entered again"
+  },
+  "costs": {
+    "half_spread": "Abdi and Ranaldo (2017) close-high-low estimator: s^2 = 4 x mean over the 60 sessions through the close (at least 48) of (c[t-1] - eta[t-1]) (c[t-1] - eta[t]), c the log close and eta the mean of log high and log low; negative means as zero; half-spread s/2, capped at 5%",
+    "slippage": {
+      "base": {
+        "floor_bps": 2.0,
+        "half_spread_multiple": 1.0
+      },
+      "stress": {
+        "floor_bps": 5.0,
+        "half_spread_multiple": 1.5
+      },
+      "harsh": {
+        "floor_bps": 10.0,
+        "half_spread_multiple": 2.0
+      }
+    },
+    "commission": 0.0,
+    "sell_fee_bps": 0.3,
+    "borrow": {
+      "base": 0.01,
+      "stress": 0.05,
+      "harsh": 0.1
+    },
+    "delisting_haircut": {
+      "base": 0.0,
+      "stress": 0.1,
+      "harsh": 0.2
+    },
+    "delisting": "a position whose security has no later bar is closed at its last close on the next session; longs lose the haircut. Of 388 member exits in 2017-2025 none was a distressed failure (docs/listed-universe.md); most were takeovers, and a few were renames from before late 2019 that could not be joined",
+    "delay": "the same decisions filled at the next session's open with base costs, reported for every variant"
+  },
+  "gates": {
+    "development": "gross mean daily return over the variant's development window above every one of its 20 controls; a variant that fails stops here",
+    "heldout": {
+      "scenario": "stress",
+      "sharpe_above_spy": 0.2,
+      "alpha_t_min": 2.0,
+      "alpha_t_method": "daily OLS on SPY returns, Newey-West standard errors with 5 lags",
+      "alpha_positive_each_half": "2021-01-04 to 2023-06-30 and 2023-07-01 to 2025-12-31"
+    },
+    "multiple_tests": "3 variants in this round, 4 in round 3, 5 in round 2 and 7 in round 1; the held-out run reports how many were run and how many pass"
+  }
+}

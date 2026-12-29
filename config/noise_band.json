@@ -1,0 +1,124 @@
+{
+  "name": "noise-band intraday momentum (Zarattini, Aziz and Barbon 2024), as published, on SPY and QQQ",
+  "registered": "2026-10-26",
+  "source": "Zarattini, C., Aziz, A. and Barbon, A. (2024), 'Beat the Market: An Effective Intraday Momentum Strategy for S&P500 ETF (SPY)', SSRN 4824172, May 2024; rules taken as published, no parameter changed or searched",
+  "data": {
+    "minutes": "data/factory-2016-2025",
+    "dividends": "data/noise-band-dividends/dividends.parquet",
+    "spy_daily": "data/daily-2016-2025/SPY.parquet",
+    "hashes": {
+      "minutes_manifest": "data/factory-2016-2025/manifest.json",
+      "dividends": "data/noise-band-dividends/dividends.parquet",
+      "spy_daily": "data/daily-2016-2025/SPY.parquet"
+    },
+    "sha256": {
+      "minutes_manifest": "f9871d852de19db7300bc509a34c4e95a17f45413516dd1700d64eddfd8c8839",
+      "dividends": "72d5ce1f26b8581aa8fa0a7b94ee4b83e53fdaa4d1ec121efc7660a171a40a52",
+      "spy_daily": "2415586f552c360dbc52d84098b937317150a534dac21ee93ea98379fb6d48b3"
+    },
+    "minutes_rule": "regular-session one-minute SIP bars, split-adjusted; a session counts for a symbol only if it has every scheduled regular minute; the manifest's file checksums are verified on load",
+    "dividends_rule": "SPY's and QQQ's cash dividends with their ex-dates for 2015-2025 from Alpaca's corporate-actions API, saved once before registration"
+  },
+  "periods": {
+    "warmup_from": "2016-01-04",
+    "development": [
+      "2016-02-01",
+      "2024-05-31"
+    ],
+    "heldout": [
+      "2024-06-03",
+      "2025-12-31"
+    ],
+    "heldout_halves": [
+      [
+        "2024-06-03",
+        "2025-02-28"
+      ],
+      [
+        "2025-03-03",
+        "2025-12-31"
+      ]
+    ],
+    "final_check": {
+      "window": [
+        "2026-01-01",
+        "2026-09-30"
+      ],
+      "status": "reserved, no minute bars downloaded"
+    },
+    "why": "development covers the paper's own sample (to early 2024); the held-out window starts after its May 2024 publication, so it is out of sample for the authors as well as for us"
+  },
+  "rule": {
+    "times": "bars are labelled by their start minute; the price at check time T is the close of the bar starting at T minus 1 minute; orders placed at T fill at the open of the bar starting at T",
+    "move": "move(d, m) = |close of the bar ending at minute m of session d / open of session d - 1|, for each minute m after the open",
+    "sigma": "sigma(d, m) = mean of move(., m) over the 14 previous counted sessions of that symbol; a session without 14 earlier counted sessions is not traded",
+    "bounds": "upper(d, m) = max(open_d, prev_close_d) x (1 + sigma(d, m)); lower(d, m) = min(open_d, prev_close_d) x (1 - sigma(d, m)); prev_close_d is the previous counted session's last regular close less any cash dividend going ex on d",
+    "vwap": "session VWAP through the check price's bar, from per-bar VWAP times volume",
+    "checks": "every 30 minutes from 10:00 to the last :00 or :30 at least 30 minutes before the close (15:30 on full days, 12:30 on 13:00 closes)",
+    "entry": "state-free: at each check the target is long if price is above max(upper, VWAP), short if price is below min(lower, VWAP), and flat otherwise; a breakout entry therefore also needs the price on the right side of VWAP",
+    "exit": "the same targets act as the trailing stops: a long is closed once price is at or below max(upper, VWAP) and a short once price is at or above min(lower, VWAP); a target of the other side at the same check is a reversal",
+    "exit_source": "the paper (SSRN 4824172, version of 3 February 2025, section 4) gives the stops as max(UB, VWAP) for longs and min(LB, VWAP) for shorts, checked only at HH:00 and HH:30, but does not say whether the same side may be re-entered at the check that stops it; its code links (bit.ly/BTestPyt5) no longer resolve. The state-free reading is an interpretation, under which the VWAP stop changes positions as in the paper's 20 January 2022 example",
+    "close": "any position is closed at the open of the session's final regular minute; nothing is held overnight",
+    "sizing": "at the open, shares = floor(equity x min(4, 0.02 / vol_d) / open_d), with vol_d the standard deviation of the symbol's daily close-to-close returns over the 14 previous counted sessions; fixed for the session",
+    "notes": [
+      "sigma at minute m averages move(., m) over those of the 14 previous counted sessions that reach minute m, so an earlier 13:00 close contributes nothing to minutes after 13:00",
+      "vol_d is the sample standard deviation (ddof 1), the paper's 1/13 over 14 returns",
+      "a change of target is one order for the difference in shares, so a reversal trades 2 x shares once (baseline_execution's netting)"
+    ]
+  },
+  "variants": {
+    "N1-noise-band-SPY": {
+      "symbol": "SPY",
+      "text": "the published rule on SPY"
+    },
+    "N2-noise-band-QQQ": {
+      "symbol": "QQQ",
+      "text": "the same rule on QQQ, the authors' natural second instrument"
+    }
+  },
+  "account": {
+    "equity": 100000,
+    "compounding": true,
+    "max_leverage": 4,
+    "note": "4x is intraday buying power on a margin account above $25,000; nothing is held overnight, so no margin interest"
+  },
+  "costs": {
+    "commission_per_share": 0.0035,
+    "commission_min": 0.35,
+    "commission_tax": 0.09,
+    "other_fees_per_share": 0.001,
+    "friction_bps_per_side": {
+      "gross": 0.0,
+      "base": 2.0,
+      "stress": 4.0,
+      "harsh": 6.0
+    },
+    "fee_multiple": {
+      "gross": 0.0,
+      "base": 1.0,
+      "stress": 2.0,
+      "harsh": 2.0
+    },
+    "borrow_annual": {
+      "gross": 0.0,
+      "base": 0.03,
+      "stress": 0.06,
+      "harsh": 0.06
+    },
+    "borrow_rule": "one full day of borrow on the short notional for every short cover (baseline_execution's convention)",
+    "delay": "the same decisions filled 2 minutes later (at the open of the bar starting at T + 2), with base costs"
+  },
+  "control": "20 seeds: the rule's own trades (entry minute, exit minute and shares) each given a side by a fair coin, then the same account with gross costs",
+  "gates": {
+    "development": "gross mean daily return over development above every one of its 20 controls; a variant that fails stops here",
+    "heldout": {
+      "scenario": "stress",
+      "sharpe_above_spy": 0.2,
+      "alpha_t_min": 2.0,
+      "alpha_t_method": "daily OLS on SPY total returns, Newey-West standard errors with 5 lags",
+      "alpha_positive_each_half": "2024-06-03 to 2025-02-28 and 2025-03-03 to 2025-12-31"
+    },
+    "multiple_tests": "2 variants; the factory has run 30 single-stock variants and the earlier intraday catalogues tested related breakout and momentum rules on SPY and QQQ through 2025, but never this rule"
+  },
+  "reports": "every scenario: total return, Sharpe, alpha, alpha t, beta, max drawdown, trades a day, average exposure, share of days with a trade, and costs as a share of gross; yearly; and the paper's headline figures beside development's"
+}

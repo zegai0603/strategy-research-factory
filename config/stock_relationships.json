@@ -1,0 +1,62 @@
+{
+  "name": "stock relationships on point-in-time S&P 500 members",
+  "registered": "2026-10-19",
+  "membership": {
+    "path": "data/sp500-membership/history-20261019.csv",
+    "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  },
+  "data": {
+    "total_return": "data/sp500-daily-2015-2025-all",
+    "price": "data/sp500-daily-2015-2025-split",
+    "benchmark": "data/daily-2016-2025"
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": ["2017-01-03", "2022-12-30"],
+    "validation": ["2023-01-03", "2025-12-31"]
+  },
+  "holdout": {"window": ["2026-01-01", "2026-09-30"], "status": "reserved, not downloaded"},
+  "eligibility": {"history": 252, "max_missing_share": 0.05},
+  "variants": {
+    "residual-pca15": {"family": "residual", "factors": 15},
+    "residual-market": {"family": "residual", "factors": 1},
+    "pairs-top20": {"family": "pairs", "pairs": 20}
+  },
+  "residual": {
+    "window": 60,
+    "max_reversion_days": 30,
+    "open_long": -1.25,
+    "open_short": 1.25,
+    "close_long": -0.5,
+    "close_short": 0.75,
+    "min_positions_per_side": 10,
+    "side_weight": 1.0
+  },
+  "pairs": {
+    "formation": 252,
+    "trading_months": 6,
+    "open_sigma": 2.0,
+    "max_return_correlation": 0.95
+  },
+  "controls": {"seeds": 20, "residual": "fixed random relabelling of scores",
+               "pairs": "random pairs from the same eligible stocks"},
+  "pass": {
+    "min_validation_stress_sharpe": 0.5,
+    "validation_stress_net_pnl_positive": true,
+    "max_abs_spy_correlation": 0.3,
+    "gross_sharpe_beats_every_control": true
+  },
+  "costs": {
+    "slippage_bps": {"base": 2.0, "stress": 5.0},
+    "commission_per_share": 0.0035,
+    "minimum_commission": 0.35,
+    "service_tax_rate": 0.09,
+    "other_fees_per_share": 0.001
+  },
+  "portfolio": {
+    "initial_equity": 100000,
+    "min_trade_notional": 100,
+    "borrow_rate": 0.005,
+    "max_gross": 2.0
+  }
+}

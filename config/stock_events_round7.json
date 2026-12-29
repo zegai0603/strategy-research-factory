@@ -1,0 +1,183 @@
+{
+  "name": "single-stock factory round 7: momentum and down-day strength, rebalanced monthly",
+  "registered": "2026-10-27",
+  "why": "ZK asked whether the stocks that keep rising when the S&P falls can be picked systematically. Momentum has never been tested here as a rule on its own, only as one input of the round 2 and round 4 learned rankers; down-day strength is our own variant. Both rebalance monthly, so turnover stays low, the lesson of every earlier round",
+  "known": "momentum (Jegadeesh and Titman 1993) is widely known and has been weaker since the 2000s; it crashes in sharp rebounds after falls (2009; Daniel and Moskowitz 2016), and the March-April 2020 rebound is in development. Long-only books carry market beta, so alpha against SPY matters more than return",
+  "universes": {
+    "sp500": {
+      "definition": "S&P 500 members as in rounds 1-3: the membership history, bars by membership ticker spliced across renames (stock_universe.splice); round 3b's identity fixes map tickers to SEC companies for filings only and change no price or member",
+      "eligible": "member, has a bar, close above 5, and bars on at least 240 of the last 252 sessions (as stock_rsi2)",
+      "membership": {
+        "path": "data/sp500-membership/history-20261019.csv",
+        "sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+      },
+      "data": {
+        "bars": "data/sp500-daily-2015-2025-all",
+        "bars_sha256": "f2cbd46b228c26139674f3c30d0975eec349e6a9debe2565b48d2d254fb93bac",
+        "spy": "data/daily-2016-2025/SPY.parquet",
+        "hashes": {
+          "membership": "data/sp500-membership/history-20261019.csv",
+          "bars": "data/sp500-daily-2015-2025-all/bars.parquet",
+          "spy": "data/daily-2016-2025/SPY.parquet",
+          "round1_code": "intraday_research/stock_events.py",
+          "round4_code": "intraday_research/stock_events4.py",
+          "universe_code": "intraday_research/listed_universe.py",
+          "sp500_universe_code": "intraday_research/stock_universe.py"
+        },
+        "sha256": {
+          "membership": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54",
+          "bars": "f2cbd46b228c26139674f3c30d0975eec349e6a9debe2565b48d2d254fb93bac",
+          "spy": "2415586f552c360dbc52d84098b937317150a534dac21ee93ea98379fb6d48b3",
+          "round1_code": "baf3e376ae3090eaff8920fc00b71f28a649ce0c3cb007bb624a927cb01c6c0a",
+          "round4_code": "51e07260517cab22ff463f803b472549cfbb83e190645a6b6486a3d89305e139",
+          "universe_code": "650e7e322ad1bd37efcf092dc369b58633dd23a24cfce16b0482369aa9c59c0f",
+          "sp500_universe_code": "07a6cba2c8b30e09febaf4d5c49afd0c6c139efec1344d641bbd6e4c215572c1"
+        }
+      }
+    },
+    "smaller": {
+      "definition": "the listed universe, ranks 501-1,500, as in rounds 4-6",
+      "universe": {
+        "definition": "docs/listed-universe.md, commit e2d5987: US common stocks that are common on the session by the latest Nasdaq Trader snapshot, raw close at least 5 dollars, traded bars on 240 of the last 252 sessions, 60-session daily return standard deviation at least 0.3%, ranked by the 60-session median of raw close times raw volume",
+        "first_rank": 501,
+        "last_rank": 1500
+      },
+      "eligible": "member, has a bar and has a spread estimate (rounds 4-6)",
+      "data": {
+        "snapshots": "data/symbol-directory-2015-2025",
+        "bars": "data/listed-daily-2016-2025b",
+        "changes": "data/alpaca-corporate-actions-2015-2025",
+        "spy": "data/daily-2016-2025/SPY.parquet",
+        "hashes": {
+          "snapshots_manifest": "data/symbol-directory-2015-2025/manifest.json",
+          "bars_manifest": "data/listed-daily-2016-2025b/manifest.json",
+          "bars": "data/listed-daily-2016-2025b/bars.parquet",
+          "changes_manifest": "data/alpaca-corporate-actions-2015-2025/manifest.json",
+          "name_changes": "data/alpaca-corporate-actions-2015-2025/name_changes.parquet",
+          "splits": "data/alpaca-corporate-actions-2015-2025/splits.parquet",
+          "spy": "data/daily-2016-2025/SPY.parquet",
+          "round1_code": "intraday_research/stock_events.py",
+          "round4_code": "intraday_research/stock_events4.py",
+          "universe_code": "intraday_research/listed_universe.py",
+          "sp500_universe_code": "intraday_research/stock_universe.py"
+        },
+        "sha256": {
+          "snapshots_manifest": "a6de21244ebf62fe9c9a90191f536c3046a1a49b364ffe6484acb12d785508ff",
+          "bars_manifest": "eaa08dd11447323f49326b5ec65175d40e2bdd1ae0ec354335813e981d35a743",
+          "bars": "20005a1ce793c2ebf3eb5df2e1f4dd97cf54aeddf358f275065478b5790e4db7",
+          "changes_manifest": "8be4107296d9a241e1bdefbe29a3e52e53ea4bfa4c2b30696068f64c8e2288a8",
+          "name_changes": "a4c112fafcab31010a86c2f4047d0d36e1597dae6fa61022788646b1e1f30dfb",
+          "splits": "fc1bcdb76546751f0c6818f752d0a85d0f559393f782c9b65e217aa0f0d23fea",
+          "spy": "2415586f552c360dbc52d84098b937317150a534dac21ee93ea98379fb6d48b3",
+          "round1_code": "baf3e376ae3090eaff8920fc00b71f28a649ce0c3cb007bb624a927cb01c6c0a",
+          "round4_code": "51e07260517cab22ff463f803b472549cfbb83e190645a6b6486a3d89305e139",
+          "universe_code": "650e7e322ad1bd37efcf092dc369b58633dd23a24cfce16b0482369aa9c59c0f",
+          "sp500_universe_code": "07a6cba2c8b30e09febaf4d5c49afd0c6c139efec1344d641bbd6e4c215572c1"
+        }
+      }
+    }
+  },
+  "periods": {
+    "first_session": "2016-01-04",
+    "development": [
+      "2017-01-03",
+      "2020-12-31"
+    ],
+    "heldout": [
+      "2021-01-04",
+      "2025-12-31"
+    ],
+    "final_check": {
+      "window": [
+        "2026-01-01",
+        "2026-09-30"
+      ],
+      "status": "reserved, not downloaded"
+    }
+  },
+  "decision": "at the 15:40 New York decision on the last session of each month, from returns through the previous close; filled at that session's close. Both universes start on 2016-01-04. Momentum's first list is on 2016-12-30 (220 of its 231 returns); down-day strength needs 252 sessions for beta, so its first list is on 2017-01-31 and M3 and M4 hold cash in January 2017, as do their controls",
+  "scores": {
+    "momentum": {
+      "look": 252,
+      "skip": 21,
+      "min_obs": 220,
+      "text": "the compounded split- and dividend-adjusted return from the close 252 sessions before the decision to the close 21 sessions before; at least 220 of its 231 daily returns present, so about 252 sessions of history"
+    },
+    "down_day_strength": {
+      "beta_sessions": 252,
+      "down_sessions": 126,
+      "min_down_days": 40,
+      "min_obs": 220,
+      "text": "beta = OLS beta of the stock's daily return on SPY's over the previous 252 sessions (at least 220 returns, so about 252 sessions of history); down days = the previous 126 sessions with SPY's close-to-close return below 0; score = the mean over down days with a stock return (at least 40) of (stock return - beta x SPY return): how much better it held up than its beta predicts, which takes out the plain low-beta effect"
+    }
+  },
+  "variants": {
+    "M1-momentum-sp500": {
+      "universe": "sp500",
+      "score": "momentum"
+    },
+    "M2-momentum-smaller": {
+      "universe": "smaller",
+      "score": "momentum"
+    },
+    "M3-down-day-strength-sp500": {
+      "universe": "sp500",
+      "score": "down_day_strength"
+    },
+    "M4-down-day-strength-smaller": {
+      "universe": "smaller",
+      "score": "down_day_strength"
+    }
+  },
+  "positions": {
+    "top_share": 0.1,
+    "max_positions": 50,
+    "weight": 0.02,
+    "text": "hold the top 10% of eligible members with a score (rounded), at most 50, best first, 2% of equity each at purchase, long only; at each rebalance names off the new list are sold and new names bought at the close; names that stay are not traded or resized"
+  },
+  "control": "20 seeds: at each rebalance the scores are shuffled among the eligible members with a score, then the same portfolio rule and account at gross costs. It tests the ranking, not stock selection or the market",
+  "costs": {
+    "half_spread": "Abdi and Ranaldo (2017) close-high-low estimator: s^2 = 4 x mean over the 60 sessions through the close (at least 48) of (c[t-1] - eta[t-1]) (c[t-1] - eta[t]), c the log close and eta the mean of log high and log low; negative means as zero; half-spread s/2, capped at 5%",
+    "slippage": {
+      "base": {
+        "floor_bps": 5.0,
+        "half_spread_multiple": 1.0
+      },
+      "stress": {
+        "floor_bps": 10.0,
+        "half_spread_multiple": 1.5
+      },
+      "harsh": {
+        "floor_bps": 20.0,
+        "half_spread_multiple": 2.0
+      }
+    },
+    "commission": 0.0,
+    "sell_fee_bps": 0.3,
+    "borrow": {
+      "base": 0.01,
+      "stress": 0.05,
+      "harsh": 0.1
+    },
+    "delisting_haircut": {
+      "base": 0.0,
+      "stress": 0.1,
+      "harsh": 0.2
+    },
+    "delisting": "a position whose security has no later bar is closed at its last close on the next session; longs lose the haircut. Of 388 member exits in 2017-2025 none was a distressed failure (docs/listed-universe.md); most were takeovers, and a few were renames from before late 2019 that could not be joined",
+    "delay": "the same decisions filled at the next session's open with base costs, reported for every variant",
+    "floor_note": "floors raised from round 4's 2, 5 and 10 bp: the spread estimate was 0 on most member-sessions in 2023-2024, so round 4's floor set most costs; quoted spreads in ranks 501-1500 are rarely under 5 bp a side"
+  },
+  "gates": {
+    "development": "2017-01-03 to 2020-12-31: gross mean daily return above every one of its 20 controls; a variant that fails stops here",
+    "heldout": {
+      "scenario": "stress",
+      "sharpe_above_spy": 0.2,
+      "alpha_t_min": 2.0,
+      "alpha_t_method": "daily OLS on SPY returns, Newey-West standard errors with 5 lags",
+      "alpha_positive_each_half": "2021-01-04 to 2023-06-30 and 2023-07-01 to 2025-12-31"
+    },
+    "final_check": "January-September 2026, downloaded only if a variant passes the held-out gates: then a watch book or a paper account",
+    "multiple_tests": "4 variants in this round; with rounds 1-6 and 3b that makes 34 variant runs (30 distinct rules) across the single-stock rounds. At alpha t >= 2, one or two false passes among them are plausible, so a pass here needs the 2026 check before any money"
+  }
+}

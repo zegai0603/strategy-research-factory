@@ -1,0 +1,150 @@
+{
+  "id": "readable-layout-2026-09-11",
+  "purpose": "User-authorized file relocation and import/provenance plumbing; no strategy, accounting, policy or data changes. Only the captured pre-move implementation is covered.",
+  "files": {
+    "research.py": {
+      "path": "intraday_research/backtest.py",
+      "before_sha256": "ff540d26a9a9750de665fd7aa115ff03f299403ccbc8c18afca552eeb60d857c",
+      "after_sha256": "e0ee645a55c2fd97bce4e5f14c93b46678cf0feaee953c8d5d8847019ae93e83"
+    },
+    "engine.py": {
+      "path": "intraday_research/baseline_execution.py",
+      "before_sha256": "13766fcb2b5796aaf87e0a75b7b6e555242c827105587b749eea3b907435f50a",
+      "after_sha256": "13766fcb2b5796aaf87e0a75b7b6e555242c827105587b749eea3b907435f50a"
+    },
+    "catalogue_engine.py": {
+      "path": "intraday_research/liquidity_execution.py",
+      "before_sha256": "76607a8e1de5a291c02ab33fb6cf9e947cb50e6f4cba30af0ab4b50486c4bd36",
+      "after_sha256": "0a1bdf813a7dc5ee9660996e18ee5a0a4dd993ffbe5733a2eef5a00f8611daa2"
+    },
+    "catalogue.py": {
+      "path": "intraday_research/strategy_catalogue.py",
+      "before_sha256": "f0fc8c9c7f407140cb431e10fc24c2e43440cb8bbcb71197baa4eda9f124245f",
+      "after_sha256": "bb8a64ab83ec47b3b3b096c195f29f6c3ad164bb6b2d600a1d9ad4c3639e4c4f"
+    },
+    "catalogue2.py": {
+      "path": "intraday_research/context_catalogue.py",
+      "before_sha256": "3d0aa455a2ff8c9d0970571cbb3ffbb81eb463e11e67fca12273e02355898d46",
+      "after_sha256": "bc230df6e04e5aaadc79b41ff0e7fb3f0ee5fd6cc086c09283203f11b12e299f"
+    },
+    "volume_extension.py": {
+      "path": "intraday_research/relative_volume_study.py",
+      "before_sha256": "2e6ac27b4b452c715f3d26ff1b731b18c7dff18e274cce6df97a2a96c7d797e7",
+      "after_sha256": "7d54679011d6b7a87ae458d8f876cfba8e73d388be34345b2c39202adf3696ae"
+    },
+    "discovery.py": {
+      "path": "intraday_research/agent_workflow.py",
+      "before_sha256": "c9cf5aa24df1c18ccf2889d6ab147e6b5456d64c2627f8f9a3a6e3a948ee2eea",
+      "after_sha256": "958a62ac49dd312d52c05e45c5c9c47f380c6caa8c41cfb66901243e43ce825c"
+    },
+    "diagnose.py": {
+      "path": "intraday_research/trade_diagnostics.py",
+      "before_sha256": "90f9472810f41865b77e926d975a42ef3af3c2909ec34b87e89d2bef6687a9fa",
+      "after_sha256": "505ec1be87c228668cfc880a013f5c82f9b4c5a9c25fd345193511288680b91f"
+    },
+    "cost_review.py": {
+      "path": "intraday_research/execution_cost_review.py",
+      "before_sha256": "991ed2e06881347ff0285cc57029e9cf756018c9e4975987222c0ae12ef324df",
+      "after_sha256": "ec027f6e0073baeca3751365f539d461475872ad071e0bcca493ec141967e99b"
+    },
+    "recent_data.py": {
+      "path": "intraday_research/annual_data_import.py",
+      "before_sha256": "fb6c6c30bd987013c49e1b40c47ba17ae72f44621c4e21f01f42df1a683ac989",
+      "after_sha256": "e6a6caca86e156e8298ac80e8eb39615502c0a492a00ddfdbb13e66a2d896ec9"
+    },
+    "market_data.py": {
+      "path": "intraday_research/market_data.py",
+      "before_sha256": "ce332cdbe244f6860ad2a9d4742d53db382c0f2758fb74122fd932e269769443",
+      "after_sha256": "ce332cdbe244f6860ad2a9d4742d53db382c0f2758fb74122fd932e269769443"
+    },
+    "tests/test_research.py": {
+      "path": "tests/test_backtest.py",
+      "before_sha256": "4f90fed1c89d3ffdf1557d90c615b0064fa6f980a037224ae54e22739f891a61",
+      "after_sha256": "a34af8537f51ea9045c5615cb7baf6c22580b49166d98a2b66aa86fa84ce4000"
+    },
+    "test_catalogue.py": {
+      "path": "tests/test_strategy_catalogue.py",
+      "before_sha256": "358d9013efc25bde805c24bc0062dc5aa5417b102393626f2beb4a09ff68f0ae",
+      "after_sha256": "d217af2bca60f9edfa8dabfc27c8cc0211e75a718d668482212668a89826d214"
+    },
+    "test_catalogue2.py": {
+      "path": "tests/test_context_catalogue.py",
+      "before_sha256": "e86e420f126274693c958e855f27061b2e9249d3033676af3484f9f7216ba121",
+      "after_sha256": "e048d95708d051389332f7fd268c7bd21ab57bb8a7036b4db5f8e2721ed8ddcb"
+    },
+    "test_volume_extension.py": {
+      "path": "tests/test_relative_volume_study.py",
+      "before_sha256": "07282fb61b7649e0762f93b8579cd656bad0e63c6d4d62dc54a5f93867ab5b6c",
+      "after_sha256": "7c15cdf2319c71441afdebe0708755c5eb33829d6ad85bb3ae8a5c6e104ac633"
+    },
+    "test_discovery.py": {
+      "path": "tests/test_agent_workflow.py",
+      "before_sha256": "9591467e44be9c16a7ad586381070d950c192d11e8eaf3ac84b4f6f6f7902713",
+      "after_sha256": "4241ee812ff8405ab1bd814cd6ccef0492adf15a46d4d9a4c5353431ae65b2d3"
+    },
+    "tests/test_cost_review.py": {
+      "path": "tests/test_execution_cost_review.py",
+      "before_sha256": "23c9653de5557fc46f5e2e24e15be1497b0d9172b77ec5ba0b03b9f39bda52f0",
+      "after_sha256": "0845b21881c542aa14899ea6036817831d9ab4699535704dd6f5ae22fef961b5"
+    },
+    "tests/test_recent_data.py": {
+      "path": "tests/test_annual_data_import.py",
+      "before_sha256": "341777e388dc41ac3d165b7ee6bcc50f813c5656afa8ced551ca14ddcb7d362d",
+      "after_sha256": "47d1693a1d9ee2d86f28ea01e02f19e4209a3e80a1a069933bb9234af934eb84"
+    },
+    "config.json": {
+      "path": "config/baseline.json",
+      "before_sha256": "cf2f7c2be317dd1e45a87b76eef35e98093624134e8aeae60cffa167268b6abb",
+      "after_sha256": "cf2f7c2be317dd1e45a87b76eef35e98093624134e8aeae60cffa167268b6abb"
+    },
+    "catalogue_plan.json": {
+      "path": "config/strategy_catalogue.json",
+      "before_sha256": "9e46764cc57b54519d6f946a06e0fad8850ae3bd95bcea69d9833dd51112a5ce",
+      "after_sha256": "9e46764cc57b54519d6f946a06e0fad8850ae3bd95bcea69d9833dd51112a5ce"
+    },
+    "catalogue2_plan.json": {
+      "path": "config/context_catalogue.json",
+      "before_sha256": "f46b7e3ca599874be5dfeeb14b5224fb86fdb59244a9b324cc6cd9b136f84053",
+      "after_sha256": "f46b7e3ca599874be5dfeeb14b5224fb86fdb59244a9b324cc6cd9b136f84053"
+    },
+    "volume_extension_plan.json": {
+      "path": "config/relative_volume.json",
+      "before_sha256": "d9aadf2e764c8314194dcf62569ac2fd4e9862db4b0401ec5d83ed2a890b2bbf",
+      "after_sha256": "d9aadf2e764c8314194dcf62569ac2fd4e9862db4b0401ec5d83ed2a890b2bbf"
+    },
+    "discovery_policy.json": {
+      "path": "config/discovery_policy.json",
+      "before_sha256": "930b3d5b103a3656c906954ff682541c48f709ef77c3fffd66b88d8fbd95f350",
+      "after_sha256": "930b3d5b103a3656c906954ff682541c48f709ef77c3fffd66b88d8fbd95f350"
+    },
+    "discovery_proposal.json": {
+      "path": "config/discovery_proposal.json",
+      "before_sha256": "28abb80500aa37e6220cf579027b19bd3b511a9719c8c29fb70e47f4f9a000ab",
+      "after_sha256": "28abb80500aa37e6220cf579027b19bd3b511a9719c8c29fb70e47f4f9a000ab"
+    },
+    "CATALOGUE.md": {
+      "path": "docs/protocols/strategy-catalogue.md",
+      "before_sha256": "6d0a39ad421046666fc1debe02dc05e19114d17bd16fbb4e10598219cfc6f256",
+      "after_sha256": "6d0a39ad421046666fc1debe02dc05e19114d17bd16fbb4e10598219cfc6f256"
+    },
+    "CATALOGUE2.md": {
+      "path": "docs/protocols/context-catalogue.md",
+      "before_sha256": "ed001fd01e2f2fc98d6cfe2e06d8e3897ca8b789d57d5b3300a692f5b146057c",
+      "after_sha256": "ed001fd01e2f2fc98d6cfe2e06d8e3897ca8b789d57d5b3300a692f5b146057c"
+    },
+    "VOLUME_EXTENSION.md": {
+      "path": "docs/protocols/relative-volume.md",
+      "before_sha256": "9404232d4d14801bc648e296648a5b55c51641c270fd0cc91cb5409e3a1c197e",
+      "after_sha256": "9404232d4d14801bc648e296648a5b55c51641c270fd0cc91cb5409e3a1c197e"
+    },
+    "NASDAQ_EXPERIMENT.md": {
+      "path": "docs/protocols/nasdaq-futures.md",
+      "before_sha256": "57778bb70e9b6d9ee0cbe73423eecdebc846d1aec482a47310e05d3bbf5fef50",
+      "after_sha256": "57778bb70e9b6d9ee0cbe73423eecdebc846d1aec482a47310e05d3bbf5fef50"
+    }
+  },
+  "support_sha256": {
+    "intraday_research/__init__.py": "3098745cdeb5d40592e0e492d2b8db76b5ced983cecf07f707070cd4fadde880",
+    "intraday_research/project.py": "3e0f18ed7f0064c6d4e5f18233ca56e557b86c0cafa1ef4c1a60da350af0997f"
+  }
+}

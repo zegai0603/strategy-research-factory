@@ -1,0 +1,606 @@
+{
+  "name": "noise-band round 3 (post hoc): round 2's X3 and X1 with wider bands",
+  "registered": "2026-10-27",
+  "post_hoc": "this round is post hoc. It was proposed after round 1 failed the 2024-06 to 2025-12 window and after round 2 lost to costs in development (runs/noise-band-round2/development.json, commit 67e9c45). The two widths are round numbers chosen without any search, and no other parameter changes",
+  "reason": "a wider band waits for a larger move from the open, so it should take fewer, larger breakouts: less turnover, lower costs and possibly fewer false signals. ZK was told the band should be wider than the paper's",
+  "multiple_tests": "4 variants here after 2 in round 1 and 5 in round 2: 11 in this family. At t >= 2, at least one false pass among them is plausible, so the blind tests (gate 2b, then January-September 2026) carry the most weight",
+  "round2": "config/noise_band_round2.json and intraday_research/noise_band2.py, unchanged; round 2's registered results are not rerun or changed",
+  "blind": "the 2024-06 to 2025-12 window is not blind for this family: round 1 showed the base rule failed there and that its alpha turned negative from March 2025. The blind tests are the sector SPDRs (gate 2b, never used in development) and January-September 2026 (gate 3), then a paper account",
+  "data": {
+    "spy_daily": "data/daily-2016-2025/SPY.parquet",
+    "vix": "data/vix-fred-2014-2025/VIXCLS.csv",
+    "hashes": {
+      "minutes_manifest": "data/factory-2016-2025/manifest.json",
+      "dividends": "data/noise-band2-dividends/dividends.parquet",
+      "sector_manifest": "data/sector-2016-2025/manifest.json",
+      "sector_dividends": "data/noise-band2-sector-dividends/dividends.parquet",
+      "spy_daily": "data/daily-2016-2025/SPY.parquet",
+      "vix": "data/vix-fred-2014-2025/VIXCLS.csv",
+      "quotes_manifest": "data/noise-band2-quotes-2016-2025/manifest.json",
+      "costs": "runs/noise-band-round2/costs.json",
+      "round1_code": "intraday_research/noise_band.py",
+      "round2_code": "intraday_research/noise_band2.py",
+      "round2_registration": "config/noise_band_round2.json",
+      "round2_development": "runs/noise-band-round2/development.json"
+    },
+    "sha256": {
+      "minutes_manifest": "f9871d852de19db7300bc509a34c4e95a17f45413516dd1700d64eddfd8c8839",
+      "dividends": "e672746f362fd5a33d9ac1385f2c3334e204ea73c56c1c8fc62a0c9ae7f4230b",
+      "sector_manifest": "4fdf82200b3c254b3a8ea4ac59c6f813c2e969296b9544f433de79cbd4afa138",
+      "sector_dividends": "307430b3c5b3df07acc6c4e50a3640aa89cce611e2d5a937d1bb1a3920a3f922",
+      "spy_daily": "2415586f552c360dbc52d84098b937317150a534dac21ee93ea98379fb6d48b3",
+      "vix": "78d947280bf92ab100e3ce93ee18ad29f726a86098893ea4dd55115334f57f13",
+      "quotes_manifest": "c20c772e2c24789d20ef42ef630842cf85e6b6fc3e58b26476b5009008e77557",
+      "costs": "2ccb435a7d09544620f975679fa95803a62e64ec06f7a358f6564d1d353fc697",
+      "round1_code": "f58f8e6e70269f770b786e6d34c79bb8bc148e6d33c72093a8d97673fc7b011d",
+      "round2_code": "3705cf282317c6a6a54f81de83a2e0e4d2e4f213b1efb2a6fb479e928333cb16",
+      "round2_registration": "227a8a23be6f85e72b9aa827eecd4c00465c2dc1d79a03e6cbd1ee4d8cbde639",
+      "round2_development": "4214cbff7b4a8ed306e88d43ac2e9004ff234fed5c9523019be0351dbacd81ec"
+    },
+    "dividends_rule": "cash dividends from Alpaca's corporate actions (noise_band.save_dividends), saved once per market set before registration; Alpaca's records for most of these funds start in June 2016, so the few earlier ex-dates are missing and those sessions' bounds use the unadjusted previous close (round 1's known gap for SPY); not guessed"
+  },
+  "sessions": {
+    "rule": "a session counts for a symbol if at most 5% of its scheduled regular minutes have no bar and its first and last regular minutes have one",
+    "missing_minutes": "a missing minute carries the previous minute's close as its open, close and VWAP with zero volume, so moves, bounds, VWAP and checks use the last traded price",
+    "fills": "an order due at a minute without a bar fills at the open of the next minute that has one, and pays the registered friction; the number of moved orders is reported per symbol",
+    "round1_difference": "SPY and QQQ gain a handful of sessions compared with round 1, which needed every minute"
+  },
+  "markets": {
+    "development": {
+      "minutes": "data/factory-2016-2025",
+      "dividends": "data/noise-band2-dividends/dividends.parquet",
+      "candidates": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "DIA",
+        "EFA",
+        "EEM",
+        "TLT",
+        "IEF",
+        "HYG",
+        "LQD",
+        "GLD",
+        "SLV",
+        "USO",
+        "UNG",
+        "UUP",
+        "XLE"
+      ],
+      "membership": "a candidate is a member if at least 95% of its 2016-2018 regular sessions count under the session rule; set by data coverage only, recorded here before any return",
+      "coverage_2016_2018": {
+        "SPY": 1.0,
+        "QQQ": 0.996,
+        "IWM": 1.0,
+        "DIA": 1.0,
+        "EFA": 1.0,
+        "EEM": 1.0,
+        "TLT": 0.9947,
+        "IEF": 0.3886,
+        "HYG": 0.9973,
+        "LQD": 0.9788,
+        "GLD": 1.0,
+        "SLV": 0.9881,
+        "USO": 0.9867,
+        "UNG": 0.4363,
+        "UUP": 0.0159,
+        "XLE": 1.0
+      },
+      "members": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "DIA",
+        "EFA",
+        "EEM",
+        "TLT",
+        "HYG",
+        "LQD",
+        "GLD",
+        "SLV",
+        "USO",
+        "XLE"
+      ],
+      "strict_every_minute_2016_2018": {
+        "SPY": 0.9987,
+        "QQQ": 0.9947,
+        "IWM": 0.9987,
+        "DIA": 0.4721,
+        "EFA": 0.9138,
+        "EEM": 0.9934,
+        "TLT": 0.561,
+        "IEF": 0.0186,
+        "HYG": 0.4377,
+        "LQD": 0.1804,
+        "GLD": 0.7891,
+        "SLV": 0.191,
+        "USO": 0.4257,
+        "UNG": 0.0836,
+        "UUP": 0.0027,
+        "XLE": 0.992
+      },
+      "strict_note": "share of sessions with every regular minute (round 1's rule), shown before the 5% rule was chosen; under it only SPY, QQQ, IWM, EEM and XLE would pass"
+    },
+    "new": {
+      "minutes": "data/sector-2016-2025",
+      "dividends": "data/noise-band2-sector-dividends/dividends.parquet",
+      "candidates": [
+        "XLK",
+        "XLF",
+        "XLV",
+        "XLI",
+        "XLY",
+        "XLP",
+        "XLU",
+        "XLB"
+      ],
+      "membership": "the same coverage test; never used in development; no return on them is computed before gate 2b",
+      "note": "the sector SPDRs are US equities correlated with SPY, so gate 2b is blind to this rule but not independent of the US market",
+      "coverage_2016_2018": {
+        "XLK": 1.0,
+        "XLF": 1.0,
+        "XLV": 1.0,
+        "XLI": 1.0,
+        "XLY": 1.0,
+        "XLP": 1.0,
+        "XLU": 1.0,
+        "XLB": 1.0
+      },
+      "members": [
+        "XLK",
+        "XLF",
+        "XLV",
+        "XLI",
+        "XLY",
+        "XLP",
+        "XLU",
+        "XLB"
+      ],
+      "strict_every_minute_2016_2018": {
+        "XLK": 0.894,
+        "XLF": 0.999,
+        "XLV": 0.897,
+        "XLI": 0.897,
+        "XLY": 0.776,
+        "XLP": 0.816,
+        "XLU": 0.911,
+        "XLB": 0.527
+      },
+      "downloaded": "2026-10-26 with intraday_research.backtest download, split-adjusted, 2016-01-01 to 2025-12-31; no return computed"
+    }
+  },
+  "periods": {
+    "warmup_from": "2016-01-04",
+    "development": [
+      "2016-02-01",
+      "2024-05-31"
+    ],
+    "heldout": [
+      "2024-06-03",
+      "2025-12-31"
+    ],
+    "heldout_halves": [
+      [
+        "2024-06-03",
+        "2025-02-28"
+      ],
+      [
+        "2025-03-03",
+        "2025-12-31"
+      ]
+    ],
+    "new_markets": [
+      "2016-02-01",
+      "2025-12-31"
+    ],
+    "new_markets_halves": [
+      [
+        "2016-02-01",
+        "2020-12-31"
+      ],
+      [
+        "2021-01-04",
+        "2025-12-31"
+      ]
+    ],
+    "final_check": {
+      "window": [
+        "2026-01-01",
+        "2026-09-30"
+      ],
+      "status": "reserved; no 2026 minute bars or VIX are downloaded unless a variant reaches gate 3"
+    }
+  },
+  "rule": {
+    "base": "round 1's rule exactly (config/noise_band.json rule): 14-session noise, bounds from the open and dividend-adjusted previous close, checks every 30 minutes from 10:00, state-free entries and exits against max(upper, VWAP) and min(lower, VWAP), the forced close at the final minute's open, 2% volatility target from 14 daily returns capped at 4x, whole shares fixed for the session",
+    "basket": "one sleeve per member; at each open every sleeve is sized with the round-1 sizing from the account's equity / number of members, so the book stays within 4x; a sleeve whose session does not count stays in cash; P&L and costs are summed into one compounding $100,000 account",
+    "filters": "each filter may block a new side (an entry or a reversal; a blocked reversal goes flat); exits are never blocked; no parameter was searched",
+    "width": "the one new parameter, k: upper = max(open, previous close) x (1 + k sigma), lower = min(open, previous close) x (1 - k sigma); entries and exits still use max(upper, VWAP) and min(lower, VWAP) with these bounds; k = 1 is round 2"
+  },
+  "variants": {
+    "W1-x3-k1.5": {
+      "filter": "agreement",
+      "k": 1.5,
+      "members": [
+        "SPY",
+        "QQQ"
+      ],
+      "text": "round 2's X3 (SPY-QQQ agreement) with the band width multiplier k = 1.5",
+      "gate_2b": "no new-market analogue; relies on gates 2 and 3 only"
+    },
+    "W2-x3-k2": {
+      "filter": "agreement",
+      "k": 2.0,
+      "members": [
+        "SPY",
+        "QQQ"
+      ],
+      "text": "round 2's X3 (SPY-QQQ agreement) with the band width multiplier k = 2",
+      "gate_2b": "no new-market analogue; relies on gates 2 and 3 only"
+    },
+    "W3-basket-k1.5": {
+      "filter": "none",
+      "k": 1.5,
+      "text": "round 2's X1 (the 13-ETF development basket) with the band width multiplier k = 1.5"
+    },
+    "W4-basket-k2": {
+      "filter": "none",
+      "k": 2.0,
+      "text": "round 2's X1 (the 13-ETF development basket) with the band width multiplier k = 2"
+    }
+  },
+  "account": {
+    "equity": 100000,
+    "compounding": true,
+    "max_leverage": 4
+  },
+  "costs": {
+    "schedule": {
+      "commission_per_share": 0.0035,
+      "commission_min": 0.35,
+      "commission_tax": 0.09,
+      "other_fees_per_share": 0.001,
+      "fee_multiple": {
+        "gross": 0.0,
+        "base": 1.0,
+        "stress": 2.0,
+        "harsh": 2.0
+      },
+      "borrow_annual": {
+        "gross": 0.0,
+        "base": 0.03,
+        "stress": 0.06,
+        "harsh": 0.06
+      }
+    },
+    "friction_rule": "per symbol, base = max(measured, 0.5 bp), stress = 2 x base, harsh = 3 x base; delay uses base. SPY and QQQ use round 1's measurement (config/noise_band_costs.json); a member whose quotes cannot be measured is dropped from its basket for that reason, recorded before any return",
+    "measurement": {
+      "method": "as round 1 (noise_band_quotes.py: NBBO records as delivered, last valid quote within 5 seconds before the fill else the first after, the touch then a cent per touch-size block); fills are a seeded random sample of 500 orders per symbol from the round-1 rule's orders, each sized from a fixed sleeve of $100,000 / members, so no return is computed; a symbol with more than 5% of sampled fills lacking a valid quote is dropped",
+      "why_sampled": "one request per fill; all orders of 21 symbols would take about 7 hours",
+      "seed": 20261026,
+      "sample_per_symbol": 500,
+      "markets": {
+        "development": {
+          "symbols": [
+            "IWM",
+            "DIA",
+            "EFA",
+            "EEM",
+            "TLT",
+            "HYG",
+            "LQD",
+            "GLD",
+            "SLV",
+            "USO",
+            "XLE"
+          ],
+          "window": [
+            "2016-02-01",
+            "2024-05-31"
+          ]
+        },
+        "new": {
+          "symbols": [
+            "XLK",
+            "XLF",
+            "XLV",
+            "XLI",
+            "XLY",
+            "XLP",
+            "XLU",
+            "XLB"
+          ],
+          "window": [
+            "2016-02-01",
+            "2025-10-31"
+          ],
+          "why_end": "Alpaca's quote sizes stop being round lots in November 2025"
+        }
+      },
+      "quotes": "data/noise-band2-quotes-2016-2025",
+      "result": "runs/noise-band-round2/costs.json"
+    },
+    "friction_bps_per_side": {
+      "DIA": {
+        "measured": 0.3786,
+        "base": 0.5,
+        "stress": 1.0,
+        "harsh": 1.5
+      },
+      "EEM": {
+        "measured": 1.179,
+        "base": 1.179,
+        "stress": 2.358,
+        "harsh": 3.537
+      },
+      "EFA": {
+        "measured": 0.7445,
+        "base": 0.7445,
+        "stress": 1.489,
+        "harsh": 2.2335
+      },
+      "GLD": {
+        "measured": 0.4083,
+        "base": 0.5,
+        "stress": 1.0,
+        "harsh": 1.5
+      },
+      "HYG": {
+        "measured": 0.6031,
+        "base": 0.6031,
+        "stress": 1.2062,
+        "harsh": 1.8093
+      },
+      "IWM": {
+        "measured": 0.3577,
+        "base": 0.5,
+        "stress": 1.0,
+        "harsh": 1.5
+      },
+      "LQD": {
+        "measured": 0.4427,
+        "base": 0.5,
+        "stress": 1.0,
+        "harsh": 1.5
+      },
+      "QQQ": {
+        "measured": 0.5106,
+        "base": 0.5106,
+        "stress": 1.0212,
+        "harsh": 1.5318
+      },
+      "SLV": {
+        "measured": 2.9138,
+        "base": 2.9138,
+        "stress": 5.8276,
+        "harsh": 8.7414
+      },
+      "SPY": {
+        "measured": 0.2596,
+        "base": 0.5,
+        "stress": 1.0,
+        "harsh": 1.5
+      },
+      "TLT": {
+        "measured": 0.4373,
+        "base": 0.5,
+        "stress": 1.0,
+        "harsh": 1.5
+      },
+      "USO": {
+        "measured": 1.527,
+        "base": 1.527,
+        "stress": 3.054,
+        "harsh": 4.581
+      },
+      "XLB": {
+        "measured": 0.9782,
+        "base": 0.9782,
+        "stress": 1.9564,
+        "harsh": 2.9346
+      },
+      "XLE": {
+        "measured": 0.7997,
+        "base": 0.7997,
+        "stress": 1.5994,
+        "harsh": 2.3991
+      },
+      "XLF": {
+        "measured": 1.6257,
+        "base": 1.6257,
+        "stress": 3.2514,
+        "harsh": 4.8771
+      },
+      "XLI": {
+        "measured": 0.648,
+        "base": 0.648,
+        "stress": 1.296,
+        "harsh": 1.944
+      },
+      "XLK": {
+        "measured": 0.756,
+        "base": 0.756,
+        "stress": 1.512,
+        "harsh": 2.268
+      },
+      "XLP": {
+        "measured": 0.8002,
+        "base": 0.8002,
+        "stress": 1.6004,
+        "harsh": 2.4006
+      },
+      "XLU": {
+        "measured": 0.9579,
+        "base": 0.9579,
+        "stress": 1.9158,
+        "harsh": 2.8737
+      },
+      "XLV": {
+        "measured": 0.548,
+        "base": 0.548,
+        "stress": 1.096,
+        "harsh": 1.644
+      },
+      "XLY": {
+        "measured": 0.7051,
+        "base": 0.7051,
+        "stress": 1.4102,
+        "harsh": 2.1153
+      }
+    },
+    "measured": {
+      "result": "runs/noise-band-round2/costs.json",
+      "dropped": [],
+      "summary": {
+        "DIA": {
+          "cost_bp_weighted_mean": 0.3786,
+          "cost_bp_median": 0.3324,
+          "half_spread_bp_median": 0.3174,
+          "share_missing": 0.0,
+          "share_past_touch": 0.044
+        },
+        "EEM": {
+          "cost_bp_weighted_mean": 1.179,
+          "cost_bp_median": 1.2029,
+          "half_spread_bp_median": 1.2029,
+          "share_missing": 0.0,
+          "share_past_touch": 0.0
+        },
+        "EFA": {
+          "cost_bp_weighted_mean": 0.7445,
+          "cost_bp_median": 0.743,
+          "half_spread_bp_median": 0.743,
+          "share_missing": 0.0,
+          "share_past_touch": 0.002
+        },
+        "GLD": {
+          "cost_bp_weighted_mean": 0.4083,
+          "cost_bp_median": 0.3751,
+          "half_spread_bp_median": 0.3599,
+          "share_missing": 0.0,
+          "share_past_touch": 0.054
+        },
+        "HYG": {
+          "cost_bp_weighted_mean": 0.6031,
+          "cost_bp_median": 0.5846,
+          "half_spread_bp_median": 0.5844,
+          "share_missing": 0.008,
+          "share_past_touch": 0.0081
+        },
+        "IWM": {
+          "cost_bp_weighted_mean": 0.3577,
+          "cost_bp_median": 0.322,
+          "half_spread_bp_median": 0.32,
+          "share_missing": 0.0,
+          "share_past_touch": 0.03
+        },
+        "LQD": {
+          "cost_bp_weighted_mean": 0.4427,
+          "cost_bp_median": 0.4223,
+          "half_spread_bp_median": 0.4203,
+          "share_missing": 0.002,
+          "share_past_touch": 0.0381
+        },
+        "SLV": {
+          "cost_bp_weighted_mean": 2.9138,
+          "cost_bp_median": 2.881,
+          "half_spread_bp_median": 2.881,
+          "share_missing": 0.002,
+          "share_past_touch": 0.0
+        },
+        "TLT": {
+          "cost_bp_weighted_mean": 0.4373,
+          "cost_bp_median": 0.4086,
+          "half_spread_bp_median": 0.4058,
+          "share_missing": 0.0,
+          "share_past_touch": 0.028
+        },
+        "USO": {
+          "cost_bp_weighted_mean": 1.527,
+          "cost_bp_median": 2.6259,
+          "half_spread_bp_median": 2.4895,
+          "share_missing": 0.0,
+          "share_past_touch": 0.032
+        },
+        "XLB": {
+          "cost_bp_weighted_mean": 0.9782,
+          "cost_bp_median": 0.843,
+          "half_spread_bp_median": 0.7957,
+          "share_missing": 0.002,
+          "share_past_touch": 0.1844
+        },
+        "XLE": {
+          "cost_bp_weighted_mean": 0.7997,
+          "cost_bp_median": 0.7432,
+          "half_spread_bp_median": 0.7323,
+          "share_missing": 0.0,
+          "share_past_touch": 0.064
+        },
+        "XLF": {
+          "cost_bp_weighted_mean": 1.6257,
+          "cost_bp_median": 1.6236,
+          "half_spread_bp_median": 1.6221,
+          "share_missing": 0.0,
+          "share_past_touch": 0.002
+        },
+        "XLI": {
+          "cost_bp_weighted_mean": 0.648,
+          "cost_bp_median": 0.6383,
+          "half_spread_bp_median": 0.6123,
+          "share_missing": 0.0,
+          "share_past_touch": 0.074
+        },
+        "XLK": {
+          "cost_bp_weighted_mean": 0.756,
+          "cost_bp_median": 0.6122,
+          "half_spread_bp_median": 0.5289,
+          "share_missing": 0.0,
+          "share_past_touch": 0.206
+        },
+        "XLP": {
+          "cost_bp_weighted_mean": 0.8002,
+          "cost_bp_median": 0.7521,
+          "half_spread_bp_median": 0.7434,
+          "share_missing": 0.0,
+          "share_past_touch": 0.024
+        },
+        "XLU": {
+          "cost_bp_weighted_mean": 0.9579,
+          "cost_bp_median": 0.8241,
+          "half_spread_bp_median": 0.7947,
+          "share_missing": 0.0,
+          "share_past_touch": 0.138
+        },
+        "XLV": {
+          "cost_bp_weighted_mean": 0.548,
+          "cost_bp_median": 0.539,
+          "half_spread_bp_median": 0.4877,
+          "share_missing": 0.0,
+          "share_past_touch": 0.098
+        },
+        "XLY": {
+          "cost_bp_weighted_mean": 0.7051,
+          "cost_bp_median": 0.5606,
+          "half_spread_bp_median": 0.4503,
+          "share_missing": 0.0,
+          "share_past_touch": 0.376
+        }
+      },
+      "spy_qqq": "round 1's measurement on every development order at full size (config/noise_band_costs.json)"
+    }
+  },
+  "control": "20 seeds per variant: every rule spell (entry minute, exit minute, shares) in every sleeve given a side by a fair coin, resized to the control's own equity, then the same account at gross costs; filters carry over because the controls copy the rule's spells",
+  "gates": {
+    "development": "gross mean daily return above every one of its 20 controls, and stress Sharpe above SPY's over the same days",
+    "heldout": {
+      "scenario": "stress",
+      "sharpe_above_spy": 0.2,
+      "alpha_t_min": 2.0,
+      "alpha_t_method": "daily OLS on SPY total returns, Newey-West standard errors with 5 lags",
+      "alpha_positive_each_half": "the window's two halves in periods"
+    },
+    "gate_2": "2024-06-03 to 2025-12-31 on each variant's development members, run once behind runs/noise-band-round3/heldout-receipt.json: the heldout criteria. This window is not blind for this family: round 1 failed there",
+    "gate_2b": "W3 and W4 only: the same variant on the sector-SPDR basket, 2016-02-01 to 2025-12-31, run once behind runs/noise-band-round3/new_markets-receipt.json: the heldout criteria with halves 2016-02 to 2020-12 and 2021-01 to 2025-12. No variant of this family has been run on these ETFs",
+    "gate_3": "only for variants passing gate 2 and, for W3 and W4, gate 2b: January-September 2026, run once: stress Sharpe at or above SPY's and alpha positive; then a watch book or a paper account"
+  }
+}

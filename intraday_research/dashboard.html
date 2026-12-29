@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="900">
+<meta name="refresh-token" content="">
+<title>Paper Accounts</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%232a78d6%22/%3E%3Cpath%20d%3D%22M7%2021.5%2012%2016l4%203.5%208.5-9%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224.5%22%20cy%3D%2210.5%22%20r%3D%222.4%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--bg:#f5f5f3;--surface:#fcfcfb;--line:#e4e3df;--text:#0b0b0b;
+--muted:#6b6a65;--acct:#2a78d6;--spy:#9a9992;--pos:#0a7f0a;--neg:#c23434;
+--good:#0ca30c;--serious:#ec835a;--critical:#d03b3b;--track:#ecebe7;--n2:#c27a1a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+--bg:#111110;--surface:#1a1a19;--line:#2e2e2b;--text:#f0efec;--muted:#a3a29a;--acct:#3987e5;
+--spy:#8a8981;--pos:#3fbf3f;--neg:#e66767;--track:#2a2a27;--n2:#e3a24a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111110;--surface:#1a1a19;--line:#2e2e2b;
+--text:#f0efec;--muted:#a3a29a;--acct:#3987e5;--spy:#8a8981;--pos:#3fbf3f;--neg:#e66767;
+--track:#2a2a27;--n2:#e3a24a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{max-width:1280px;margin:0 auto;padding:20px 16px 4px;display:flex;
+justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+h1{font-size:20px;margin:0}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:30px;height:30px;flex:none}
+.logo rect{fill:var(--acct)}
+main{max-width:1280px;margin:0 auto;padding:12px 16px 32px;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;
+min-width:0}
+.panel.full{grid-column:1/-1}
+.panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;
+flex-wrap:wrap}
+h2{font-size:17px;margin:0}
+h3{font-size:13px;font-weight:600;margin:22px 0 8px;text-transform:uppercase;
+letter-spacing:.04em;color:var(--muted)}
+.muted{color:var(--muted)}.small{font-size:12px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:12px}
+.tile.wide{grid-column:1/-1}
+.label{font-size:12px;color:var(--muted)}
+.value{font-size:26px;font-weight:600;font-variant-numeric:tabular-nums;margin:2px 0}
+.sub{font-size:12px;color:var(--muted)}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.dd{margin-top:6px}
+.dd-track{position:relative;height:10px;border-radius:5px;background:var(--track);
+margin:6px 0 26px}
+.dd-fill{position:absolute;left:0;top:0;bottom:0;border-radius:5px;min-width:3px}
+.dd-fill.good,.badge.good{background:var(--good)}
+.dd-fill.serious,.badge.serious{background:var(--serious)}
+.dd-fill.critical,.badge.critical{background:var(--critical)}
+.tick{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--text);opacity:.6}
+.tick.review{background:var(--critical);opacity:1}
+.tick-label{position:absolute;top:16px;transform:translateX(-50%);font-size:11px;
+white-space:nowrap;color:var(--muted)}
+.tick-label.review{color:var(--critical)}
+.dd-state{font-size:13px;margin-bottom:2px}
+.badge{display:inline-block;width:16px;height:16px;border-radius:50%;color:#fff;
+font-size:11px;line-height:16px;text-align:center;font-weight:700}
+.chart{position:relative;height:220px}
+.chart svg{display:block;width:100%;height:100%;overflow:visible}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart .zero{stroke:var(--muted);stroke-width:1}
+.chart text{fill:var(--muted);font-size:11px}
+.chart .acct{stroke:var(--acct);fill:none;stroke-width:2}
+.chart .spy{stroke:var(--spy);fill:none;stroke-width:2;stroke-dasharray:5 4}
+.chart .dot-acct{fill:var(--acct);stroke:var(--surface);stroke-width:2}
+.chart .dot-spy{fill:var(--spy);stroke:var(--surface);stroke-width:2}
+.chart .cross{stroke:var(--muted);stroke-width:1}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);
+border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.12);
+white-space:nowrap;display:none}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--muted);margin-top:6px}
+.sw{display:inline-block;width:14px;height:0;border-top:2px solid;vertical-align:middle;
+margin-right:6px}
+.sw.acct{border-color:var(--acct)}.sw.spy{border-color:var(--spy);border-top-style:dashed}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:12px;font-weight:500;color:var(--muted);text-align:left;padding:4px 6px;
+border-bottom:1px solid var(--line)}
+td{padding:5px 6px;border-bottom:1px solid var(--line)}
+.num{text-align:right}
+.tag{font-size:11px;padding:1px 5px;border-radius:4px;background:var(--track);color:var(--muted)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:7px 2px}
+details table{margin:4px 0 10px}
+.error{color:var(--neg)}
+.scroll{overflow-x:auto}
+nav.tabs{max-width:1280px;margin:0 auto;padding:8px 16px 0;display:flex;gap:6px}
+nav.tabs button{font:inherit;font-size:13px;padding:6px 14px;border-radius:8px;cursor:pointer;
+border:1px solid var(--line);background:var(--surface);color:var(--muted)}
+nav.tabs button[aria-selected="true"]{color:var(--text);border-color:var(--acct);
+box-shadow:inset 0 -2px 0 var(--acct)}
+main[hidden]{display:none}
+.nchart svg{display:block;width:100%;height:auto}
+.nchart .grid{stroke:var(--line);stroke-width:1}.nchart .zero{stroke:var(--muted);stroke-width:1}
+.nchart text{fill:var(--muted);font-size:11px}
+.nchart .mark{stroke:var(--critical);stroke-width:1;stroke-dasharray:3 3}
+.nchart path{fill:none;stroke-width:1.6}
+.nchart path.n1{stroke:var(--acct)}.nchart path.n2{stroke:var(--n2)}
+.nchart path.spy{stroke:var(--spy);stroke-dasharray:5 4}
+.nchart rect.n1{fill:var(--acct)}.nchart rect.n2{fill:var(--n2)}
+.legend .sw{display:inline-block;width:14px;height:0;border-top:2px solid;vertical-align:middle;
+margin-right:6px}
+.legend .sw.n1{border-color:var(--acct)}.legend .sw.n2{border-color:var(--n2)}
+.legend .sw.spy{border-color:var(--spy);border-top-style:dashed}
+.refresh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.refresh button{font:inherit;font-size:13px;padding:6px 14px;border-radius:8px;cursor:pointer;
+background:var(--acct);color:#fff;border:0}.refresh button:disabled{opacity:.6;cursor:wait}
+#refresh-note{max-width:46ch;text-align:right}
+</style></head>
+<body>
+<header><div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2a78d6"/><path d="M7 21.5 12 16l4 3.5 8.5-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="10.5" r="2.4" fill="#fff"/></svg><h1>Paper accounts</h1></div><div class="refresh"><span class="muted">Last refreshed {{stamp}}</span><button id="refresh" type="button">Refresh</button><span id="refresh-note" class="muted small" role="status"></span></div></header>
+<nav class="tabs" role="tablist">
+<button role="tab" data-tab="paper" aria-selected="true">Paper accounts</button>
+<button role="tab" data-tab="noise" aria-selected="false">Noise band</button>
+</nav>
+<main id="tab-paper" role="tabpanel">{{panels}}</main>
+<main id="tab-noise" role="tabpanel" hidden>{{noise}}</main>
+<script>
+// Refresh: only through the local server (intraday_research/dashboard_server.py), which runs
+// the ledger catch-up, the X3 watch book and this page's build; it never trades.
+(function () {
+  var btn = document.getElementById("refresh"), note = document.getElementById("refresh-note");
+  var token = document.querySelector('meta[name="refresh-token"]').content;
+  var FILE_NOTE = "Refresh needs the local dashboard server. Open http://127.0.0.1:8777/ " +
+    "instead of this file. The server starts at login; to start it now, run " +
+    "launchctl kickstart gui/$(id -u)/com.zk.dashboard-server";
+  btn.addEventListener("click", function () {
+    if (location.protocol === "file:" || !token) { note.textContent = FILE_NOTE; return; }
+    btn.disabled = true;
+    note.textContent = "Refreshing: ledger, X3 watch book, then this page (about a minute)…";
+    fetch("/refresh", {method: "POST", headers: {"X-Refresh-Token": token}})
+      .then(function (r) { return r.json().then(function (b) { return [r.status, b]; }); })
+      .then(function (res) {
+        var b = res[1];
+        if (res[0] !== 200) { note.textContent = b.message || b.error; btn.disabled = false; return; }
+        var failed = b.steps.filter(function (s) { return !s.ok; }).map(function (s) { return s.step; });
+        note.textContent = failed.length ? "Done, but failed: " + failed.join(", ") : "Done.";
+        setTimeout(function () { location.reload(); }, failed.length ? 4000 : 300);
+      })
+      .catch(function (e) { note.textContent = "Refresh failed: " + e; btn.disabled = false; });
+  });
+})();
+// Tabs: Paper accounts is the default; the choice is remembered in this browser if allowed.
+var drawCharts = null;
+(function () {
+  var buttons = document.querySelectorAll("nav.tabs button"), drawn = false;
+  function show(name) {
+    buttons.forEach(function (b) {
+      var on = b.dataset.tab === name;
+      b.setAttribute("aria-selected", on ? "true" : "false");
+      document.getElementById("tab-" + b.dataset.tab).hidden = !on;
+    });
+    if (name === "paper" && !drawn && drawCharts) { drawn = true; drawCharts(); }
+    try { localStorage.setItem("dashboard-tab", name); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.tab); }); });
+  var saved = null;
+  try { saved = localStorage.getItem("dashboard-tab"); } catch (e) {}
+  window.addEventListener("DOMContentLoaded", function () {
+    show(saved === "noise" ? "noise" : "paper");
+  });
+  var pending = null;
+  window.addEventListener("resize", function () {  // charts are drawn to the page's width
+    clearTimeout(pending);
+    pending = setTimeout(function () {
+      if (!document.getElementById("tab-paper").hidden && drawCharts) { drawn = true; drawCharts(); }
+    }, 150);
+  });
+})();
+// Line chart of return since start, account against SPY, with a hover crosshair.
+drawCharts = function () {
+  function fmt(v, digits) {
+    if (v == null) return "–";
+    if (Math.abs(v) < 1e-12) return "0%";
+    return (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(digits == null ? 2 : digits) + "%";
+  }
+  function day(iso) {
+    var p = iso.split("-");
+    return new Date(+p[0], p[1] - 1, +p[2])
+      .toLocaleDateString(undefined, { day: "numeric", month: "short" });
+  }
+  document.querySelectorAll(".chart").forEach(function (el) {
+    el.querySelectorAll("svg,.tip").forEach(function (old) { old.remove(); });  // a redraw
+    if (el.clientWidth < 100) return;  // not laid out yet; the resize handler draws it
+    var c = JSON.parse(el.dataset.chart), n = c.dates.length;
+    var W = el.clientWidth, H = el.clientHeight, L = 48, R = 12, T = 10, B = 24;
+    var vals = c.account.concat(c.spy).filter(function (v) { return v != null; });
+    var lo = Math.min(0, Math.min.apply(null, vals)), hi = Math.max(0, Math.max.apply(null, vals));
+    var raw = Math.max((hi - lo) / 4, 0.0005), mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    var m = raw / mag, step = mag * (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10);
+    lo = Math.floor(lo / step - 1e-9) * step;
+    hi = Math.ceil(hi / step + 1e-9) * step;
+    var pct = step * 100, digits = 0;
+    while (digits < 3 && Math.abs(pct * Math.pow(10, digits) - Math.round(pct * Math.pow(10, digits))) > 1e-6) digits++;
+    function x(i) { return n < 2 ? L + (W - L - R) / 2 : L + i * (W - L - R) / (n - 1); }
+    function y(v) { return T + (hi - v) * (H - T - B) / (hi - lo); }
+    var ns = "http://www.w3.org/2000/svg", svg = document.createElementNS(ns, "svg");
+    function add(tag, attrs, text) {
+      var e = document.createElementNS(ns, tag);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (text != null) e.textContent = text;
+      svg.appendChild(e);
+      return e;
+    }
+    for (var g = 0; g <= Math.round((hi - lo) / step); g++) {
+      var v = lo + g * step;
+      add("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), "class": "grid" });
+      add("text", { x: L - 6, y: y(v) + 4, "text-anchor": "end" }, fmt(v, digits));
+    }
+    add("line", { x1: L, x2: W - R, y1: y(0), y2: y(0), "class": "zero" });
+    var ticks = Math.min(n, 6);
+    for (var t = 0; t < ticks; t++) {
+      var i = ticks < 2 ? 0 : Math.round(t * (n - 1) / (ticks - 1));
+      var anchor = n < 2 ? "middle" : i == 0 ? "start" : i == n - 1 ? "end" : "middle";
+      add("text", { x: x(i), y: H - 6, "text-anchor": anchor }, day(c.dates[i]));
+    }
+    ["spy", "account"].forEach(function (k) {
+      var d = "", pts = [];
+      c[k].forEach(function (v, i) {
+        if (v == null) return;
+        d += (d ? "L" : "M") + x(i) + "," + y(v);
+        pts.push(i);
+      });
+      add("path", { d: d, "class": k == "account" ? "acct" : "spy" });
+      if (n <= 40) pts.forEach(function (i) {
+        add("circle", { cx: x(i), cy: y(c[k][i]), r: 4, "class": k == "account" ? "dot-acct" : "dot-spy" });
+      });
+    });
+    var cross = add("line", { y1: T, y2: H - B, "class": "cross", visibility: "hidden" });
+    el.appendChild(svg);
+    var tip = document.createElement("div");
+    tip.className = "tip";
+    el.appendChild(tip);
+    svg.addEventListener("mousemove", function (ev) {
+      var px = ev.clientX - svg.getBoundingClientRect().left;
+      var i = n < 2 ? 0 : Math.max(0, Math.min(n - 1, Math.round((px - L) * (n - 1) / (W - L - R))));
+      cross.setAttribute("x1", x(i));
+      cross.setAttribute("x2", x(i));
+      cross.setAttribute("visibility", "visible");
+      tip.innerHTML = "<b>" + day(c.dates[i]) + "</b><br>Account " + fmt(c.account[i]) +
+        "<br>SPY " + fmt(c.spy[i]);
+      tip.style.display = "block";
+      var left = x(i) + 12;
+      if (left + tip.offsetWidth > W) left = x(i) - 12 - tip.offsetWidth;
+      tip.style.left = left + "px";
+      tip.style.top = T + "px";
+    });
+    svg.addEventListener("mouseleave", function () {
+      tip.style.display = "none";
+      cross.setAttribute("visibility", "hidden");
+    });
+  });
+};
+</script>
+</body></html>

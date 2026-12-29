@@ -1,0 +1,457 @@
+{
+  "registration": "config/stock_groups.json",
+  "registration_sha256": "c04937a97a3eb36cd33bbf47f44f35efd6f23bccb814939fae8fa2ae24d4ce14",
+  "code_sha256": "3f5a3095ac10ac188923b2ccffbd945d22d6af3cd9363874ff32a33bbba9c31a",
+  "bars_sha256": "f2cbd46b228c26139674f3c30d0975eec349e6a9debe2565b48d2d254fb93bac",
+  "candidates": 542,
+  "share_classes_dropped": [
+    "CCE",
+    "DISCK",
+    "FOX",
+    "GOOG",
+    "JEC"
+  ],
+  "groups": [
+    {
+      "tickers": [
+        "AEE",
+        "AEP",
+        "ATO",
+        "AWK",
+        "CMS",
+        "CNP",
+        "D",
+        "DTE",
+        "DUK",
+        "ED",
+        "ES",
+        "ETR",
+        "EXC",
+        "FE",
+        "KO",
+        "LNT",
+        "NEE",
+        "NI",
+        "PEG",
+        "PNW",
+        "PPL",
+        "SO",
+        "SRE",
+        "WEC",
+        "XEL"
+      ],
+      "mean_correlation": 0.603,
+      "yearly_mean_correlation": {
+        "2016": 0.723,
+        "2017": 0.643,
+        "2018": 0.683,
+        "2019": 0.625,
+        "2020": 0.531
+      },
+      "median_dollar_volume_m": 122.0,
+      "name": "group-01"
+    },
+    {
+      "tickers": [
+        "AAL",
+        "ALK",
+        "CCL",
+        "DAL",
+        "LUV",
+        "NCLH",
+        "RCL",
+        "UAL"
+      ],
+      "mean_correlation": 0.534,
+      "yearly_mean_correlation": {
+        "2016": 0.413,
+        "2017": 0.335,
+        "2018": 0.371,
+        "2019": 0.291,
+        "2020": 0.625
+      },
+      "median_dollar_volume_m": 313.0,
+      "name": "group-02"
+    },
+    {
+      "tickers": [
+        "AIV",
+        "ARE",
+        "AVB",
+        "DRE",
+        "EQR",
+        "ESS",
+        "EXR",
+        "MAA",
+        "PLD",
+        "PSA",
+        "UDR"
+      ],
+      "mean_correlation": 0.532,
+      "yearly_mean_correlation": {
+        "2016": 0.585,
+        "2017": 0.499,
+        "2018": 0.729,
+        "2019": 0.678,
+        "2020": 0.462
+      },
+      "median_dollar_volume_m": 83.1,
+      "name": "group-03"
+    },
+    {
+      "tickers": [
+        "BXP",
+        "FRT",
+        "KIM",
+        "MAC",
+        "O",
+        "REG",
+        "SLG",
+        "SPG",
+        "VNO",
+        "VTR",
+        "WELL"
+      ],
+      "mean_correlation": 0.523,
+      "yearly_mean_correlation": {
+        "2016": 0.586,
+        "2017": 0.475,
+        "2018": 0.643,
+        "2019": 0.51,
+        "2020": 0.509
+      },
+      "median_dollar_volume_m": 68.0,
+      "name": "group-04"
+    },
+    {
+      "tickers": [
+        "BAC",
+        "BK",
+        "C",
+        "CFG",
+        "CMA",
+        "FITB",
+        "GS",
+        "HBAN",
+        "JPM",
+        "KEY",
+        "MS",
+        "MTB",
+        "NTRS",
+        "PBCT",
+        "PNC",
+        "RF",
+        "RJF",
+        "SCHW",
+        "SIVB",
+        "STT",
+        "TFC",
+        "USB",
+        "WFC",
+        "ZION"
+      ],
+      "mean_correlation": 0.503,
+      "yearly_mean_correlation": {
+        "2016": 0.619,
+        "2017": 0.591,
+        "2018": 0.508,
+        "2019": 0.519,
+        "2020": 0.441
+      },
+      "median_dollar_volume_m": 149.1,
+      "name": "group-05"
+    },
+    {
+      "tickers": [
+        "APA",
+        "COP",
+        "CVX",
+        "CXO",
+        "DVN",
+        "EOG",
+        "FANG",
+        "HAL",
+        "HES",
+        "HP",
+        "KMI",
+        "MRO",
+        "MUR",
+        "NOV",
+        "OKE",
+        "OXY",
+        "PSX",
+        "PXD",
+        "RIG",
+        "SLB",
+        "WMB",
+        "XEC",
+        "XOM"
+      ],
+      "mean_correlation": 0.467,
+      "yearly_mean_correlation": {
+        "2016": 0.451,
+        "2017": 0.466,
+        "2018": 0.462,
+        "2019": 0.403,
+        "2020": 0.513
+      },
+      "median_dollar_volume_m": 192.4,
+      "name": "group-06"
+    },
+    {
+      "tickers": [
+        "CAG",
+        "CHD",
+        "CL",
+        "CLX",
+        "CPB",
+        "GIS",
+        "HRL",
+        "HSY",
+        "K",
+        "KMB",
+        "MDLZ",
+        "MKC",
+        "PEP",
+        "PG",
+        "SJM"
+      ],
+      "mean_correlation": 0.44,
+      "yearly_mean_correlation": {
+        "2016": 0.46,
+        "2017": 0.355,
+        "2018": 0.408,
+        "2019": 0.329,
+        "2020": 0.553
+      },
+      "median_dollar_volume_m": 125.0,
+      "name": "group-07"
+    },
+    {
+      "tickers": [
+        "ADI",
+        "AMAT",
+        "AVGO",
+        "INTC",
+        "KLAC",
+        "LRCX",
+        "MCHP",
+        "MU",
+        "MXIM",
+        "NVDA",
+        "QRVO",
+        "SWKS",
+        "TER",
+        "TXN",
+        "XLNX"
+      ],
+      "mean_correlation": 0.412,
+      "yearly_mean_correlation": {
+        "2016": 0.297,
+        "2017": 0.426,
+        "2018": 0.347,
+        "2019": 0.414,
+        "2020": 0.515
+      },
+      "median_dollar_volume_m": 259.4,
+      "name": "group-08"
+    },
+    {
+      "tickers": [
+        "DHI",
+        "FBHS",
+        "HD",
+        "LEN",
+        "LOW",
+        "MAS",
+        "NVR",
+        "PHM"
+      ],
+      "mean_correlation": 0.366,
+      "yearly_mean_correlation": {
+        "2016": 0.277,
+        "2017": 0.278,
+        "2018": 0.295,
+        "2019": 0.279,
+        "2020": 0.464
+      },
+      "median_dollar_volume_m": 140.7,
+      "name": "group-09"
+    },
+    {
+      "tickers": [
+        "AAPL",
+        "ADBE",
+        "AMZN",
+        "ATVI",
+        "CDNS",
+        "CRM",
+        "EA",
+        "FB",
+        "GOOGL",
+        "GPN",
+        "INTU",
+        "MA",
+        "MSFT",
+        "PAYC",
+        "PYPL",
+        "SNPS",
+        "TTWO",
+        "V",
+        "VRSN"
+      ],
+      "mean_correlation": 0.351,
+      "yearly_mean_correlation": {
+        "2016": 0.217,
+        "2017": 0.307,
+        "2018": 0.351,
+        "2019": 0.316,
+        "2020": 0.445
+      },
+      "median_dollar_volume_m": 751.7,
+      "name": "group-10"
+    },
+    {
+      "tickers": [
+        "AIZ",
+        "CB",
+        "CINF",
+        "HIG",
+        "L",
+        "RE",
+        "TRV",
+        "WRB"
+      ],
+      "mean_correlation": 0.348,
+      "yearly_mean_correlation": {
+        "2016": 0.334,
+        "2017": 0.434,
+        "2018": 0.402,
+        "2019": 0.415,
+        "2020": 0.325
+      },
+      "median_dollar_volume_m": 65.5,
+      "name": "group-11"
+    },
+    {
+      "tickers": [
+        "A",
+        "ABT",
+        "BAX",
+        "BDX",
+        "DHR",
+        "ILMN",
+        "MTD",
+        "PKI",
+        "TMO",
+        "WAT"
+      ],
+      "mean_correlation": 0.337,
+      "yearly_mean_correlation": {
+        "2016": 0.314,
+        "2017": 0.282,
+        "2018": 0.292,
+        "2019": 0.32,
+        "2020": 0.386
+      },
+      "median_dollar_volume_m": 218.5,
+      "name": "group-12"
+    },
+    {
+      "tickers": [
+        "AME",
+        "CAT",
+        "CMI",
+        "DOV",
+        "EMR",
+        "ETN",
+        "ITW",
+        "PCAR",
+        "PH",
+        "ROK",
+        "URI"
+      ],
+      "mean_correlation": 0.323,
+      "yearly_mean_correlation": {
+        "2016": 0.359,
+        "2017": 0.253,
+        "2018": 0.348,
+        "2019": 0.368,
+        "2020": 0.312
+      },
+      "median_dollar_volume_m": 184.8,
+      "name": "group-13"
+    },
+    {
+      "tickers": [
+        "CPRI",
+        "FL",
+        "GPS",
+        "HBI",
+        "JWN",
+        "KSS",
+        "LB",
+        "M",
+        "PVH",
+        "RL",
+        "TPR",
+        "URBN"
+      ],
+      "mean_correlation": 0.315,
+      "yearly_mean_correlation": {
+        "2016": 0.297,
+        "2017": 0.286,
+        "2018": 0.255,
+        "2019": 0.3,
+        "2020": 0.368
+      },
+      "median_dollar_volume_m": 124.8,
+      "name": "group-14"
+    },
+    {
+      "tickers": [
+        "BSX",
+        "COO",
+        "ISRG",
+        "MDT",
+        "STE",
+        "SYK",
+        "TFX",
+        "ZBH"
+      ],
+      "mean_correlation": 0.296,
+      "yearly_mean_correlation": {
+        "2016": 0.294,
+        "2017": 0.247,
+        "2018": 0.207,
+        "2019": 0.366,
+        "2020": 0.326
+      },
+      "median_dollar_volume_m": 195.8,
+      "name": "group-15"
+    },
+    {
+      "tickers": [
+        "AJG",
+        "ALL",
+        "AON",
+        "CBOE",
+        "CME",
+        "ICE",
+        "MMC",
+        "NDAQ",
+        "PGR"
+      ],
+      "mean_correlation": 0.276,
+      "yearly_mean_correlation": {
+        "2016": 0.236,
+        "2017": 0.273,
+        "2018": 0.26,
+        "2019": 0.375,
+        "2020": 0.267
+      },
+      "median_dollar_volume_m": 167.0,
+      "name": "group-16"
+    }
+  ]
+}

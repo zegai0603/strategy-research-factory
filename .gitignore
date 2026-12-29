@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.ruff_cache/
+.env
+data/
+runs/
+.codex/
+.DS_Store
+
+# Reproducible local artifacts
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Keys for the separate dip + ETF mix paper account
+.env.paper-mix
